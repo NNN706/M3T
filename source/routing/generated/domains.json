@@ -37,6 +37,7 @@
       "ruleTag": "afisha.mail.ru",
       "domain": [
         "domain:vk9-1.vkuser.net",
+        "domain:vk9-14.vkuser.net",
         "domain:vk9-5.vkuser.net"
       ]
     },
@@ -113,6 +114,7 @@
         "domain:const.uno",
         "domain:criteo.com",
         "domain:crm.allclient.ru",
+        "domain:crm.bdataitplus.ru",
         "domain:crm.bigtehshop.ru",
         "domain:crm.elama-partner.ru",
         "domain:crm.greatresult.ru",
