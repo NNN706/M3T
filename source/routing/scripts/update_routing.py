@@ -335,7 +335,7 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
     full_refresh = getattr(args, 'full_refresh', False)
     # Share the scan budget with Chromium and reserve time for ASN export and
     # writing partial results before the workflow's hard timeout.
-    deadline = time.monotonic() + (13800 if full_refresh else 5400)
+    deadline = time.monotonic() + (41400 if full_refresh else 5400)
     # Reserve time inside the scanner budget as well as the workflow's outer margin.
     work_deadline = deadline - (600 if full_refresh else 300)
     outputs = {'IP.json': args.output, 'domains.json': args.domains_output, 'sources.json': args.sources_output}
