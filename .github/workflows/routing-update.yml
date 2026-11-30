@@ -34,7 +34,7 @@ jobs:
   update:
     if: (github.ref == 'refs/heads/test' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/test_400k') && !inputs.report_only
     runs-on: [self-hosted, Linux, X64]
-    timeout-minutes: ${{ inputs.full_refresh && 720 || 120 }}
+    timeout-minutes: ${{ inputs.full_refresh && 2880 || 120 }}
     outputs:
       checkout_ref: ${{ steps.publish.outputs.published_sha }}
     steps:
@@ -140,7 +140,7 @@ jobs:
           scan_timeout=105m
           if [ "$FULL_REFRESH" = true ]; then
             refresh=(--full-refresh)
-            scan_timeout=705m
+            scan_timeout=2865m
           fi
           timeout --verbose --kill-after=10s "$scan_timeout" python3 source/routing/scripts/update_routing.py --incremental --exclude-asns --verbose --allow-partial --evidence "$ROUTING_EVIDENCE" "${resume[@]}" "${refresh[@]}" 2>&1 | tee "$ROUTING_EVIDENCE/scan.log"
           if ! python3 -c 'import json,sys; sys.exit(not json.load(open(sys.argv[1]))["complete"])' "$ROUTING_EVIDENCE/completeness.json"; then
