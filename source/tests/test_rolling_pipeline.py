@@ -26,7 +26,7 @@ with tempfile.TemporaryDirectory() as directory:
                              'errors':[{'check_host':'n','error':'No A records'}]})
             else:
                 rows.append({'domain':host,'complete':True,'results':[{'prefix':'11.0.0.0/24','asn':'AS1'}],'errors':[]})
-        if dns_count[0]==3:clock[0]=13201
+        if dns_count[0]==3:clock[0]+=kwargs['timeout']+1
         return subprocess.CompletedProcess(command,0,json.dumps({'domains':rows}))
     with patch('update_routing.time.monotonic',side_effect=lambda:clock[0]),patch('update_routing.subprocess.run',side_effect=run),contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()):
         incremental_update(args,entries,set(),lambda *_:([],[],''))
