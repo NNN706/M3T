@@ -54,6 +54,12 @@
       ]
     },
     {
+      "ruleTag": "aviasales.ru",
+      "domain": [
+        "domain:chat-assistant.aviasales.com"
+      ]
+    },
+    {
       "ruleTag": "avito.ru",
       "domain": [
         "domain:avito.ru"
@@ -605,6 +611,7 @@
       "ruleTag": "timeweb.cloud",
       "domain": [
         "domain:cloud.roistat.com",
+        "domain:node-sber1-az3-21.jivosite.com",
         "domain:twcstorage.ru",
         "full:roistat.com"
       ]
