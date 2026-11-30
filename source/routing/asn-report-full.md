@@ -10,7 +10,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 
 | ASN | Название | Затронуто / всего |
 | --- | --- | ---: |
-| AS174 | Cogent Communications, LLC | 1 / 4379 |
+| AS174 | Cogent Communications, LLC | 1 / 4378 |
 | AS2854 | LLC Orange Business Services | 1 / 44 |
 | AS3168 | Dityatev Sergey Yurievich | 2 / 8 |
 | AS3175 | Citytelecom LLC | 5 / 45 |
@@ -28,7 +28,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS6789 | CRELCOM LLC | 1 / 70 |
 | AS6878 | T-Systems International GmbH | 1 / 51 |
 | AS7377 | University of California, San Diego | 1 / 20 |
-| AS7979 | Servers.com, Inc. | 11 / 1943 |
+| AS7979 | Servers.com, Inc. | 11 / 1944 |
 | AS8193 | "Uzbektelekom" Joint Stock Company | 1 / 105 |
 | AS8263 | PJSC MegaFon | 3 / 3 |
 | AS8291 | The Federal Guard Service of the Russian Federation | 15 / 15 |
@@ -51,7 +51,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS9068 | JSC Comcor | 1 / 1 |
 | AS9123 | JSC "TIMEWEB" | 68 / 975 |
 | AS9198 | JSC Kazakhtelecom | 23 / 1126 |
-| AS12389 | PJSC Rostelecom | 171 / 3507 |
+| AS12389 | PJSC Rostelecom | 171 / 3534 |
 | AS12406 | Business Network Ltd | 2 / 20 |
 | AS12516 | WEBORAMA SA | 2 / 2 |
 | AS12555 | Data-center IMAQLIQ Ltd. | 1 / 28 |
@@ -67,7 +67,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS15943 | wilhelm.tel GmbH | 1 / 67 |
 | AS16003 | Fornex Hosting S.L. | 1 / 43 |
 | AS16249 | Open Joint Stock Company HLEBPROM | 1 / 1 |
-| AS16276 | OVH SAS | 2 / 805 |
+| AS16276 | OVH SAS | 2 / 806 |
 | AS16321 | Petersburg Internet Network ltd. | 1 / 8 |
 | AS16345 | PJSC "Vimpelcom" | 22 / 201 |
 | AS16509 | Amazon.com, Inc. | 3 / 23622 |
@@ -163,7 +163,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS39684 | OOO Mango Telecom | 2 / 12 |
 | AS39832 | Opera Norway AS | 1 / 21 |
 | AS39850 | Public Joint Stock Company National Bank "TRUST" | 1 / 1 |
-| AS40676 | Psychz Networks | 1 / 579 |
+| AS40676 | Psychz Networks | 1 / 580 |
 | AS41127 | LLC "Soro Telecom" | 1 / 2 |
 | AS41185 | National system of payment cards Joint-stock Society | 3 / 3 |
 | AS41268 | Sesameware FZ-LLC | 1 / 4 |
@@ -229,7 +229,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS47478 | MSTN CJSC | 1 / 5 |
 | AS47541 | LLC VK | 29 / 29 |
 | AS47542 | LLC VK | 8 / 8 |
-| AS47583 | Hostinger Operations UAB | 98 / 4812 |
+| AS47583 | Hostinger Operations UAB | 98 / 4865 |
 | AS47626 | Timer, LLC | 1 / 18 |
 | AS47723 | SOFTLINE PJSC | 3 / 48 |
 | AS47724 | Limited Liability Company HeadHunter | 3 / 6 |
@@ -391,11 +391,11 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS62268 | Joint Stock Company "Electronic Moscow" | 3 / 3 |
 | AS62272 | OblTelecomService LLC | 1 / 1 |
 | AS62422 | Federal Antimonopoly Service | 1 / 1 |
-| AS63023 | GTHost | 3 / 375 |
+| AS63023 | GTHost | 3 / 376 |
 | AS63199 | CDS Global Cloud Co., Ltd | 2 / 522 |
 | AS64419 | Ecotel, Ltd. | 5 / 17 |
 | AS64432 | Variti+ LLC | 1 / 6 |
-| AS64999 | — | 3 / 10 |
+| AS64999 | — | 3 / 3 |
 | AS134351 | Leaseweb Japan K.K. | 1 / 55 |
 | AS136907 | Huawei Cloud | 2 / 676 |
 | AS142113 | eServer | 1 / 5 |
@@ -609,7 +609,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS215272 | Yedinyye Resheniya LLC | 1 / 13 |
 | AS215307 | Movetel LTD | 1 / 6 |
 | AS215445 | NK-NET Ltd. | 1 / 2 |
-| AS215540 | GLOBAL CONNECTIVITY SOLUTIONS LLP | 1 / 279 |
+| AS215540 | GLOBAL CONNECTIVITY SOLUTIONS LLP | 1 / 285 |
 | AS215977 | TUBITAK MAM | 1 / 1 |
 | AS216139 | Iron Hosting Centre LTD | 1 / 68 |
 | AS216206 | Aphrodite Group Ltd | 1 / 3 |
@@ -620,7 +620,7 @@ SHA-256 файла IP.json: `573561478d28c17199ba8c63fcf9be6fd03cfe030c9505bed29
 | AS216379 | Joint Stock Company "CifraBeat" | 1 / 1 |
 | AS218342 | LTD "GOODNET" | 1 / 1 |
 | AS218397 | Gebze Technical University | 1 / 1 |
-| AS218626 | Ahmad Bayat | 1 / 3 |
+| AS218626 | Ahmad Bayat | 1 / 4 |
 | AS219061 | "Fritato Group" Limited Liability Company | 1 / 3 |
 | AS219407 | German Khanin | 1 / 4 |
 | AS400672 | PhoenixNAP LLC | 1 / 4 |
