@@ -54,12 +54,6 @@
       ]
     },
     {
-      "ruleTag": "aviasales.ru",
-      "domain": [
-        "domain:chat-assistant.aviasales.com"
-      ]
-    },
-    {
       "ruleTag": "avito.ru",
       "domain": [
         "domain:avito.ru"
@@ -103,7 +97,6 @@
         "domain:adkernel.com",
         "domain:adriver.ru",
         "domain:adsp.io",
-        "domain:adspector.io",
         "domain:adspend.space",
         "domain:adtec.ru",
         "domain:adx.com.ru",
@@ -126,6 +119,7 @@
         "domain:crm.greatresult.ru",
         "domain:crm.lead-fixer.ru",
         "domain:crm.sigmatraffic.ru",
+        "domain:crm.target-lead.ru",
         "domain:datadrivenpromotion.com",
         "domain:deepcall.ru",
         "domain:digitaltarget.ru",
@@ -184,7 +178,8 @@
         "domain:videonow.ru",
         "domain:viva-lead.ru",
         "domain:voxexchange.io",
-        "domain:xdeep.space"
+        "domain:xdeep.space",
+        "full:adspector.io"
       ]
     },
     {
@@ -591,6 +586,7 @@
       "ruleTag": "tbank-online.com",
       "domain": [
         "domain:2w.ru",
+        "domain:api-common.web-cabinet-online.com",
         "domain:cdn-tinkoff.ru",
         "domain:skcrtxr.com",
         "domain:statad.ru",
@@ -611,7 +607,6 @@
       "ruleTag": "timeweb.cloud",
       "domain": [
         "domain:cloud.roistat.com",
-        "domain:node-sber1-az3-21.jivosite.com",
         "domain:twcstorage.ru",
         "full:roistat.com"
       ]
