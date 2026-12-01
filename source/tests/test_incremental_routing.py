@@ -189,7 +189,7 @@ with tempfile.TemporaryDirectory() as directory:
                               evidence=tmp / 'evidence')
     write_json(args.sources_output, {'rules': [{'ruleTag': 'legacy', 'ip': ['198.51.100.0/24']}]})
     discovery = {'pages': [{'site': 'site.example', 'domains': [], 'errors': []}]}
-    with patch('update_routing.time.monotonic', side_effect=[0, 1, 13801]), patch(
+    with patch('update_routing.time.monotonic', side_effect=[0, 1, float('inf')]), patch(
         'update_routing.subprocess.run',
         return_value=subprocess.CompletedProcess([], 0, json.dumps(discovery)),
     ) as run:
