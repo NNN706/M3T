@@ -113,26 +113,6 @@
       ]
     },
     {
-      "ruleTag": "chromecast.ott.yandex.ru",
-      "domain": [
-        "domain:ajax.googleapis.com"
-      ]
-    },
-    {
-      "ruleTag": "clickhouse.yandex.ru",
-      "domain": [
-        "domain:analytics.ahrefs.com",
-        "domain:app.securiti.ai",
-        "domain:cdn-prod.securiti.ai",
-        "domain:cdn.growthbook.io",
-        "domain:clickhouse.com",
-        "domain:clickhouse.design",
-        "domain:clickhouse.tech",
-        "domain:join.slack.com",
-        "domain:marketo.clearbit.com"
-      ]
-    },
-    {
       "ruleTag": "cloud.ru",
       "domain": [
         "domain:acint.net",
@@ -141,7 +121,6 @@
         "domain:adkernel.com",
         "domain:adriver.ru",
         "domain:adsp.io",
-        "domain:adspector.io",
         "domain:adspend.space",
         "domain:adtec.ru",
         "domain:adx.com.ru",
@@ -190,7 +169,6 @@
         "domain:nrich.ai",
         "domain:ohmy.bid",
         "domain:opendsp.ru",
-        "domain:otclick-adv.ru",
         "domain:otm-r.com",
         "domain:prodmp.ru",
         "domain:programmatica.com",
@@ -221,7 +199,8 @@
         "domain:videonow.ru",
         "domain:viva-lead.ru",
         "domain:voxexchange.io",
-        "domain:xdeep.space"
+        "domain:xdeep.space",
+        "full:adspector.io"
       ]
     },
     {
@@ -232,18 +211,6 @@
         "domain:vk.team",
         "domain:vkcloud-static.ru",
         "domain:vktech-static.ru"
-      ]
-    },
-    {
-      "ruleTag": "cloud.yandex.ru",
-      "domain": [
-        "domain:www.facebook.com"
-      ]
-    },
-    {
-      "ruleTag": "cms.education.yandex.ru",
-      "domain": [
-        "domain:cdnjs.cloudflare.com"
       ]
     },
     {
@@ -352,8 +319,7 @@
     {
       "ruleTag": "english.yandex.ru",
       "domain": [
-        "domain:neo.tildacdn.com",
-        "domain:unpkg.com"
+        "domain:neo.tildacdn.com"
       ]
     },
     {
@@ -405,12 +371,6 @@
         "domain:ihc.ru",
         "domain:tophosts.net",
         "domain:webvisor.org"
-      ]
-    },
-    {
-      "ruleTag": "internet.yandex.ru",
-      "domain": [
-        "domain:pool.liftdsp.com"
       ]
     },
     {
@@ -533,12 +493,6 @@
       ]
     },
     {
-      "ruleTag": "music.yandex.ru",
-      "domain": [
-        "domain:analytics.tiktok.com"
-      ]
-    },
-    {
       "ruleTag": "mws.ru",
       "domain": [
         "domain:abdm.ru",
@@ -594,12 +548,6 @@
       "ruleTag": "raiffeisen.ru",
       "domain": [
         "domain:facct.ru"
-      ]
-    },
-    {
-      "ruleTag": "rasp.yandex.ru",
-      "domain": [
-        "domain:adx.bid"
       ]
     },
     {
