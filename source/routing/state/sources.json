@@ -3269,7 +3269,9 @@
         "138.16.240.0/20",
         "146.185.208.0/22",
         "146.185.240.0/22",
+        "154.86.123.0/24",
         "154.90.70.0/23",
+        "154.200.0.0/24",
         "155.212.192.0/20",
         "160.5.208.0/20",
         "161.104.104.0/21",
@@ -3322,6 +3324,8 @@
         "178.248.232.0/21",
         "185.65.148.0/22",
         "185.94.108.0/22",
+        "191.133.147.0/24",
+        "191.133.168.0/24",
         "2a03:70c0::/32"
       ]
     },
@@ -34807,6 +34811,12 @@
       ]
     },
     {
+      "ruleTag": "api.partner.bikes.yandex.ru",
+      "ip": [
+        "213.180.192.0/19"
+      ]
+    },
+    {
       "ruleTag": "api.partner.goods.yandex.ru",
       "ip": [
         "213.180.192.0/19"
@@ -55347,7 +55357,8 @@
       "ip": [
         "5.255.192.0/18",
         "77.88.0.0/18",
-        "87.250.224.0/19"
+        "87.250.224.0/19",
+        "93.158.128.0/18"
       ]
     },
     {
@@ -71592,7 +71603,8 @@
     {
       "ruleTag": "business.yandex.ru",
       "ip": [
-        "87.250.224.0/19"
+        "87.250.224.0/19",
+        "93.158.128.0/18"
       ]
     },
     {
@@ -84455,6 +84467,7 @@
         "77.88.0.0/18",
         "87.250.224.0/19",
         "93.158.128.0/18",
+        "185.65.148.0/22",
         "213.180.192.0/19"
       ]
     },
@@ -109615,6 +109628,7 @@
         "95.213.0.0/17",
         "141.8.128.0/18",
         "155.212.192.0/20",
+        "178.237.16.0/20",
         "185.16.148.0/22",
         "185.180.200.0/22",
         "213.180.192.0/19",
@@ -116520,6 +116534,7 @@
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
+        "185.226.52.0/22",
         "213.180.192.0/19",
         "217.20.144.0/20"
       ]
@@ -134696,6 +134711,8 @@
         "95.213.0.0/17",
         "141.8.128.0/18",
         "155.212.192.0/20",
+        "176.112.168.0/21",
+        "178.237.16.0/20",
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
@@ -153333,6 +153350,7 @@
         "95.163.216.0/22",
         "95.213.0.0/17",
         "155.212.192.0/20",
+        "178.237.16.0/20",
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
@@ -154830,7 +154848,8 @@
         "37.9.64.0/18",
         "77.88.0.0/18",
         "87.250.224.0/19",
-        "93.158.128.0/18"
+        "93.158.128.0/18",
+        "185.65.148.0/22"
       ]
     },
     {
@@ -156148,7 +156167,8 @@
       "ip": [
         "5.255.192.0/18",
         "77.88.0.0/18",
-        "87.250.224.0/19"
+        "87.250.224.0/19",
+        "93.158.128.0/18"
       ]
     },
     {
@@ -156902,7 +156922,9 @@
         "37.9.64.0/18",
         "77.88.0.0/18",
         "87.250.224.0/19",
-        "93.158.128.0/18"
+        "93.158.128.0/18",
+        "185.65.148.0/22",
+        "217.66.144.0/22"
       ]
     },
     {
@@ -158153,6 +158175,7 @@
         "95.163.216.0/22",
         "95.213.0.0/17",
         "155.212.192.0/20",
+        "176.112.168.0/21",
         "178.237.16.0/20",
         "185.16.148.0/22",
         "185.32.248.0/22",
@@ -158550,7 +158573,8 @@
       "ip": [
         "5.255.192.0/18",
         "77.88.0.0/18",
-        "87.250.224.0/19"
+        "87.250.224.0/19",
+        "93.158.128.0/18"
       ]
     },
     {
@@ -159801,6 +159825,7 @@
         "77.88.0.0/18",
         "87.250.224.0/19",
         "93.158.128.0/18",
+        "188.72.103.0/24",
         "213.180.192.0/19"
       ]
     },
@@ -159881,7 +159906,8 @@
         "37.9.64.0/18",
         "77.88.0.0/18",
         "87.250.224.0/19",
-        "93.158.128.0/18"
+        "93.158.128.0/18",
+        "185.65.148.0/22"
       ]
     },
     {
@@ -160954,6 +160980,7 @@
     {
       "ruleTag": "reklama.yandex.ru",
       "ip": [
+        "5.45.192.0/18",
         "37.9.64.0/18",
         "77.88.0.0/18",
         "87.250.224.0/19",
@@ -161607,7 +161634,8 @@
         "37.9.64.0/18",
         "77.88.0.0/18",
         "87.250.224.0/19",
-        "93.158.128.0/18"
+        "93.158.128.0/18",
+        "188.72.103.0/24"
       ]
     },
     {
@@ -165157,6 +165185,8 @@
         "95.213.0.0/17",
         "141.8.128.0/18",
         "155.212.192.0/20",
+        "176.112.168.0/21",
+        "178.237.16.0/20",
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
@@ -165179,7 +165209,9 @@
         "87.250.224.0/19",
         "93.158.128.0/18",
         "141.8.128.0/18",
-        "213.180.192.0/19"
+        "185.65.148.0/22",
+        "213.180.192.0/19",
+        "217.66.144.0/22"
       ]
     },
     {
@@ -165740,7 +165772,9 @@
         "77.88.0.0/18",
         "87.250.224.0/19",
         "93.158.128.0/18",
-        "213.180.192.0/19"
+        "185.65.148.0/22",
+        "213.180.192.0/19",
+        "217.66.144.0/22"
       ]
     },
     {
@@ -166698,6 +166732,8 @@
         "95.163.216.0/22",
         "95.213.0.0/17",
         "155.212.192.0/20",
+        "176.112.168.0/21",
+        "178.237.16.0/20",
         "185.16.148.0/22",
         "185.180.200.0/22",
         "185.226.52.0/22",
@@ -166771,9 +166807,11 @@
         "95.213.0.0/17",
         "141.8.128.0/18",
         "155.212.192.0/20",
+        "176.112.168.0/21",
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
+        "185.226.52.0/22",
         "213.180.192.0/19",
         "217.20.144.0/20"
       ]
@@ -167312,9 +167350,11 @@
         "95.163.216.0/22",
         "95.213.0.0/17",
         "155.212.192.0/20",
+        "176.112.168.0/21",
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
+        "185.226.52.0/22",
         "213.180.192.0/19",
         "217.20.144.0/20"
       ]
@@ -167338,6 +167378,7 @@
         "95.163.216.0/22",
         "95.213.0.0/17",
         "155.212.192.0/20",
+        "178.237.16.0/20",
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
@@ -167400,6 +167441,7 @@
         "95.213.0.0/17",
         "155.212.192.0/20",
         "176.112.168.0/21",
+        "178.237.16.0/20",
         "185.16.148.0/22",
         "185.32.248.0/22",
         "185.180.200.0/22",
@@ -178348,6 +178390,7 @@
       {
         "ruleTag": "afisha.yandex.ru",
         "domain": [
+          "domain:1640635511796344368428.cm.a.mts.ru",
           "domain:8618223351795796681848.cm.a.mts.ru",
           "domain:afisha.yandex.ru",
           "domain:widget.afisha.yandex.ru",
@@ -225206,7 +225249,8 @@
       {
         "ruleTag": "beta.maps.yandex.ru",
         "domain": [
-          "domain:beta.maps.yandex.ru"
+          "domain:beta.maps.yandex.ru",
+          "domain:mobile-maps-common.s3.yandex.net"
         ]
       },
       {
@@ -246860,7 +246904,9 @@
       {
         "ruleTag": "business.yandex.ru",
         "domain": [
-          "domain:business.yandex.ru"
+          "domain:business.yandex.ru",
+          "domain:cdnn.k50.ru",
+          "domain:collect.k50.ru"
         ]
       },
       {
@@ -256971,6 +257017,7 @@
         "ruleTag": "coderun.yandex.ru",
         "domain": [
           "domain:coderun.yandex.ru",
+          "domain:contest.s3-private.mds.yandex.net",
           "domain:yastatic-net.ru"
         ]
       },
@@ -261125,7 +261172,8 @@
       {
         "ruleTag": "crowd.yandex.ru",
         "domain": [
-          "domain:crowd.yandex.ru"
+          "domain:crowd.yandex.ru",
+          "domain:dreamjob.ru"
         ]
       },
       {
@@ -288417,7 +288465,8 @@
           "domain:vd237.okcdn.ru",
           "domain:vd292.okcdn.ru",
           "domain:vd517.okcdn.ru",
-          "domain:vd568.okcdn.ru"
+          "domain:vd568.okcdn.ru",
+          "domain:vd757.okcdn.ru"
         ]
       },
       {
@@ -295957,7 +296006,9 @@
           "domain:probe8-8.supercdn.ru",
           "domain:probe9-9.supercdn.ru",
           "domain:probe999-9.supercdn.ru",
-          "domain:vd360.okcdn.ru"
+          "domain:strm-spbmiran-42.strm.yandex.net",
+          "domain:vd360.okcdn.ru",
+          "domain:vd586.okcdn.ru"
         ]
       },
       {
@@ -315567,7 +315618,9 @@
           "domain:ok9-7.vkuser.net",
           "domain:strm-spbmiran-24.strm.yandex.net",
           "domain:strm-spbmiran-38.strm.yandex.net",
-          "domain:vd351.okcdn.ru"
+          "domain:vd238.okcdn.ru",
+          "domain:vd351.okcdn.ru",
+          "domain:vd688.okcdn.ru"
         ]
       },
       {
@@ -315582,6 +315635,7 @@
           "domain:games-sdk.yandex.ru",
           "domain:games.yandex.ru",
           "domain:runtime.strm.yandex.ru",
+          "domain:strm-mar-229.strm.yandex.net",
           "domain:strm-spbmiran-29.strm.yandex.net",
           "domain:strm-spbmiran-31.strm.yandex.net",
           "domain:strm-spbmiran-34.strm.yandex.net",
@@ -330814,6 +330868,7 @@
           "domain:hghltd.yandex.ru",
           "domain:strm-mar-163.strm.yandex.net",
           "domain:strm-mar-214.strm.yandex.net",
+          "domain:strm-mar-225.strm.yandex.net",
           "domain:strm-spbmiran-32.strm.yandex.net"
         ]
       },
@@ -336335,7 +336390,8 @@
         "ruleTag": "igrotok.yandex.ru",
         "domain": [
           "domain:igrotok.yandex.ru",
-          "domain:ok9-2.vkuser.net"
+          "domain:ok9-2.vkuser.net",
+          "domain:vd659.okcdn.ru"
         ]
       },
       {
@@ -336667,6 +336723,7 @@
         "ruleTag": "inet.yandex.ru",
         "domain": [
           "domain:3297027821795796692032.cm.a.mts.ru",
+          "domain:9813273481796344388407.cm.a.mts.ru",
           "domain:inet.yandex.ru",
           "domain:ipv6-internet.yandex.net"
         ]
@@ -336839,6 +336896,7 @@
         "ruleTag": "internet.yandex.ru",
         "domain": [
           "domain:6918489511795796692185.cm.a.mts.ru",
+          "domain:8273753211796344388422.cm.a.mts.ru",
           "domain:internet.yandex.ru",
           "domain:ipv6-internet.yandex.net"
         ]
@@ -336847,6 +336905,8 @@
         "ruleTag": "internetometr.yandex.ru",
         "domain": [
           "domain:3d25e4a1-b7fe-4e12-ae5b-8ba330854f0b.dsp.mts.ru",
+          "domain:4135354c-9f4e-42b0-9007-86397222147a.dsp.mts.ru",
+          "domain:6946670761796346994957.cm.a.mts.ru",
           "domain:9082002151795798904168.cm.a.mts.ru",
           "domain:dbb56caa-938a-474d-a593-8c7c4c5122dc.dsp.mts.ru",
           "domain:internetometr.yandex.ru",
@@ -336887,7 +336947,9 @@
         "ruleTag": "ip.yandex.ru",
         "domain": [
           "domain:4495553681795797258971.cm.a.mts.ru",
+          "domain:6818527381796345069616.cm.a.mts.ru",
           "domain:bf473aa2-1323-42c5-a17a-fddd3a7f6070.dsp.mts.ru",
+          "domain:c1997df1-67b7-4912-8dc9-8ec0872dd3c2.dsp.mts.ru",
           "domain:ip.yandex.ru",
           "domain:ipv6-internet.yandex.net"
         ]
@@ -336957,8 +337019,10 @@
           "domain:strm-mar-193.strm.yandex.net",
           "domain:strm-mar-205.strm.yandex.net",
           "domain:strm-mar-212.strm.yandex.net",
+          "domain:strm-mar-222.strm.yandex.net",
           "domain:strm-spbmiran-23.strm.yandex.net",
-          "domain:strm-spbmiran-25.strm.yandex.net"
+          "domain:strm-spbmiran-25.strm.yandex.net",
+          "domain:strm-spbmiran-42.strm.yandex.net"
         ]
       },
       {
@@ -337026,13 +337090,17 @@
         "domain": [
           "domain:2091233471795797145554.cm.a.mts.ru",
           "domain:2f52fabe-fe46-4c37-9d12-0229861a544b.dsp.mts.ru",
+          "domain:9084323851796344943721.cm.a.mts.ru",
           "domain:api.weather.yandex.ru",
           "domain:e42d036f-4a45-4150-91ba-5ec5a466811a.dsp.mts.ru",
+          "domain:e58b71bc-06c7-4c5e-abbd-816e06e91219.dsp.mts.ru",
           "domain:iweather.yandex.ru",
           "domain:pogoda.yandex.ru",
           "domain:runtime.strm.yandex.ru",
           "domain:static-maps.yandex.ru",
           "domain:strm-mar-204.strm.yandex.net",
+          "domain:strm-mar-222.strm.yandex.net",
+          "domain:strm-spbmiran-37.strm.yandex.net",
           "domain:weather.yastatic.net"
         ]
       },
@@ -337409,6 +337477,7 @@
       {
         "ruleTag": "komanda.yandex.ru",
         "domain": [
+          "domain:dreamjob.ru",
           "domain:komanda.yandex.ru"
         ]
       },
@@ -338301,7 +338370,9 @@
       {
         "ruleTag": "m.internet.yandex.ru",
         "domain": [
+          "domain:604f359e-b090-4b86-b04b-1245eedb34b4.dsp.mts.ru",
           "domain:9603895351795798517486.cm.a.mts.ru",
+          "domain:9702269851796346575689.cm.a.mts.ru",
           "domain:9aa94b7a-55a2-4a45-b580-147defd37a0c.dsp.mts.ru",
           "domain:ipv6-internet.yandex.net",
           "domain:m.internet.yandex.ru"
@@ -338324,7 +338395,8 @@
       {
         "ruleTag": "m.maps.yandex.ru",
         "domain": [
-          "domain:m.maps.yandex.ru"
+          "domain:m.maps.yandex.ru",
+          "domain:mobile-maps-common.s3.yandex.net"
         ]
       },
       {
@@ -338396,6 +338468,8 @@
           "domain:runtime.strm.yandex.ru",
           "domain:static-maps.yandex.ru",
           "domain:strm-mar-189.strm.yandex.net",
+          "domain:strm-spbmiran-27.strm.yandex.net",
+          "domain:strm-spbmiran-42.strm.yandex.net",
           "domain:weather.yastatic.net"
         ]
       },
@@ -338485,6 +338559,8 @@
       {
         "ruleTag": "m.tv.yandex.ru",
         "domain": [
+          "domain:2812b193-cdbe-4913-aa9b-b72a54f16db4.dsp.mts.ru",
+          "domain:5480434541796344602036.cm.a.mts.ru",
           "domain:9800894011795796838138.cm.a.mts.ru",
           "domain:m.tv.yandex.ru",
           "domain:strm-spbmiran-25.strm.yandex.net",
@@ -339049,6 +339125,8 @@
       {
         "ruleTag": "masterpiecer.yandex.ru",
         "domain": [
+          "domain:5534139061796346399530.cm.a.mts.ru",
+          "domain:c07d62c5-6b64-49c3-9f45-58f08020aebd.dsp.mts.ru",
           "domain:masterpiecer-videos.s3.yandex.net",
           "domain:masterpiecer.yandex.ru",
           "domain:masterpiecer.yastatic.net",
@@ -339988,6 +340066,8 @@
         "ruleTag": "myip.yandex.ru",
         "domain": [
           "domain:13c13f2b-acef-4185-915c-231fd35432d5.dsp.mts.ru",
+          "domain:39d2dd06-62c3-40da-9881-ac586d52a0c5.dsp.mts.ru",
+          "domain:6231559961796345215369.cm.a.mts.ru",
           "domain:8212746261795797372951.cm.a.mts.ru",
           "domain:ipv6-internet.yandex.net",
           "domain:myip.yandex.ru"
@@ -340191,7 +340271,8 @@
         "domain": [
           "domain:new.yandex.ru",
           "domain:ok9-2.vkuser.net",
-          "domain:vd197.okcdn.ru"
+          "domain:vd197.okcdn.ru",
+          "domain:vd688.okcdn.ru"
         ]
       },
       {
@@ -340629,6 +340710,7 @@
       {
         "ruleTag": "old.maps.yandex.ru",
         "domain": [
+          "domain:mobile-maps-common.s3.yandex.net",
           "domain:old.maps.yandex.ru"
         ]
       },
@@ -341088,6 +341170,7 @@
       {
         "ruleTag": "partner.market.yandex.ru",
         "domain": [
+          "domain:market-b2c-export-static.s3.yandex.net",
           "domain:partner.market.yandex.ru"
         ]
       },
@@ -341549,6 +341632,7 @@
         "ruleTag": "pda.tv.yandex.ru",
         "domain": [
           "domain:15e4d948-79a5-4b99-83ab-d8c824eb5757.dsp.mts.ru",
+          "domain:4066851051796344790553.cm.a.mts.ru",
           "domain:7454447901795796990384.cm.a.mts.ru",
           "domain:pda.tv.yandex.ru",
           "domain:strm-spbmiran-25.strm.yandex.net",
@@ -341794,6 +341878,7 @@
       {
         "ruleTag": "play.yandex.ru",
         "domain": [
+          "domain:ourcdn-ext.prod.yb.yandex.net",
           "domain:pay.yandex.ru",
           "domain:play.yandex.ru"
         ]
@@ -341861,6 +341946,7 @@
       {
         "ruleTag": "pmlconf.yandex.ru",
         "domain": [
+          "domain:8570658181796345678685.cm.a.mts.ru",
           "domain:pmlconf.yandex.ru"
         ]
       },
@@ -341883,6 +341969,8 @@
           "domain:pogoda.yandex.ru",
           "domain:runtime.strm.yandex.ru",
           "domain:static-maps.yandex.ru",
+          "domain:strm-spbmiran-27.strm.yandex.net",
+          "domain:strm-spbmiran-37.strm.yandex.net",
           "domain:weather.yastatic.net"
         ]
       },
@@ -342596,6 +342684,7 @@
       {
         "ruleTag": "radio.yandex.ru",
         "domain": [
+          "domain:9444234591796344792302.cm.a.mts.ru",
           "domain:9753491881795796995882.cm.a.mts.ru",
           "domain:c8ccb2a6-592c-401d-9a81-e7808d6ae984.dsp.mts.ru",
           "domain:chat-static.s3.yandex.net",
@@ -342868,7 +342957,8 @@
       {
         "ruleTag": "reklama.yandex.ru",
         "domain": [
-          "domain:reklama.yandex.ru"
+          "domain:reklama.yandex.ru",
+          "domain:www.yareklama.ru"
         ]
       },
       {
@@ -343213,9 +343303,12 @@
           "domain:strm-mar-149.strm.yandex.net",
           "domain:strm-mar-156.strm.yandex.net",
           "domain:strm-mar-180.strm.yandex.net",
+          "domain:strm-mar-191.strm.yandex.net",
           "domain:strm-mar-204.strm.yandex.net",
           "domain:strm-mar-212.strm.yandex.net",
-          "domain:strm-mar-218.strm.yandex.net"
+          "domain:strm-mar-218.strm.yandex.net",
+          "domain:strm-spbmiran-27.strm.yandex.net",
+          "domain:strm-spbmiran-40.strm.yandex.net"
         ]
       },
       {
@@ -343364,6 +343457,7 @@
       {
         "ruleTag": "sandbox.split.yandex.ru",
         "domain": [
+          "domain:ourcdn-ext.prod.yb.yandex.net",
           "domain:pay.yandex.ru",
           "domain:sandbox.split.yandex.ru"
         ]
@@ -343607,6 +343701,7 @@
       {
         "ruleTag": "security.yandex.ru",
         "domain": [
+          "domain:hacktivity.s3.yandex.net",
           "domain:security.yandex.ru"
         ]
       },
@@ -343760,7 +343855,10 @@
           "domain:strm-mar-163.strm.yandex.net",
           "domain:strm-mar-171.strm.yandex.net",
           "domain:strm-mar-202.strm.yandex.net",
+          "domain:strm-mar-203.strm.yandex.net",
+          "domain:strm-mar-206.strm.yandex.net",
           "domain:strm-mar-215.strm.yandex.net",
+          "domain:strm-mar-220.strm.yandex.net",
           "domain:strm-mar-226.strm.yandex.net",
           "domain:strm-mar-230.strm.yandex.net",
           "domain:strm-mar-237.strm.yandex.net",
@@ -344061,8 +344159,11 @@
           "domain:snews.yandex.ru",
           "domain:strm-spbmiran-25.strm.yandex.net",
           "domain:vd197.okcdn.ru",
+          "domain:vd223.okcdn.ru",
+          "domain:vd238.okcdn.ru",
           "domain:vd366.okcdn.ru",
-          "domain:vd709.okcdn.ru"
+          "domain:vd709.okcdn.ru",
+          "domain:vd752.okcdn.ru"
         ]
       },
       {
@@ -344356,6 +344457,8 @@
       {
         "ruleTag": "split.yandex.ru",
         "domain": [
+          "domain:fintech-frontend.s3.yandex.net",
+          "domain:landing-resources.s3.yandex.net",
           "domain:split.yandex.ru",
           "domain:splitbnpl.yandex.ru"
         ]
@@ -344363,6 +344466,8 @@
       {
         "ruleTag": "splitbnpl.yandex.ru",
         "domain": [
+          "domain:fintech-frontend.s3.yandex.net",
+          "domain:landing-resources.s3.yandex.net",
           "domain:splitbnpl.yandex.ru"
         ]
       },
@@ -344376,6 +344481,8 @@
         "ruleTag": "sprav.yandex.ru",
         "domain": [
           "domain:business.yandex.ru",
+          "domain:cdnn.k50.ru",
+          "domain:collect.k50.ru",
           "domain:sprav.yandex.ru"
         ]
       },
@@ -346099,6 +346206,7 @@
       {
         "ruleTag": "tv.yandex.ru",
         "domain": [
+          "domain:3617494001796344421388.cm.a.mts.ru",
           "domain:7294471601795796722126.cm.a.mts.ru",
           "domain:strm-spbmiran-25.strm.yandex.net",
           "domain:tv.yandex.ru"
@@ -346834,7 +346942,10 @@
         "ruleTag": "wdgt.yandex.ru",
         "domain": [
           "domain:ok9-10.vkuser.net",
+          "domain:strm-spbmiran-37.strm.yandex.net",
           "domain:strm-spbmiran-41.strm.yandex.net",
+          "domain:vd436.okcdn.ru",
+          "domain:vd714.okcdn.ru",
           "domain:wdgt.yandex.ru"
         ]
       },
@@ -346853,12 +346964,17 @@
       {
         "ruleTag": "weather.yandex.ru",
         "domain": [
+          "domain:712380ef-e42a-4b00-922b-df2dabeaf523.dsp.mts.ru",
+          "domain:8871907671796344181210.cm.a.mts.ru",
           "domain:api.weather.yandex.ru",
           "domain:runtime.strm.yandex.ru",
           "domain:static-maps.yandex.ru",
           "domain:strm-mar-137.strm.yandex.net",
           "domain:strm-mar-211.strm.yandex.net",
+          "domain:strm-mar-217.strm.yandex.net",
+          "domain:strm-spbmiran-26.strm.yandex.net",
           "domain:strm-spbmiran-29.strm.yandex.net",
+          "domain:strm-spbmiran-37.strm.yandex.net",
           "domain:strm-spbmiran-38.strm.yandex.net",
           "domain:weather.yandex.ru",
           "domain:weather.yastatic.net"
@@ -347421,6 +347537,8 @@
       {
         "ruleTag": "www.afisha.yandex.ru",
         "domain": [
+          "domain:309b0d05-f5aa-4248-a1b2-f1bbc5c3a3f3.dsp.mts.ru",
+          "domain:8646264341796347291242.cm.a.mts.ru",
           "domain:afisha.yandex.ru",
           "domain:widget.afisha.yandex.ru",
           "domain:www.afisha.yandex.ru",
@@ -347864,9 +347982,12 @@
           "domain:strm-mar-198.strm.yandex.net",
           "domain:strm-mar-200.strm.yandex.net",
           "domain:strm-mar-204.strm.yandex.net",
+          "domain:strm-mar-206.strm.yandex.net",
           "domain:strm-mar-213.strm.yandex.net",
           "domain:strm-mar-214.strm.yandex.net",
           "domain:strm-mar-218.strm.yandex.net",
+          "domain:strm-mar-225.strm.yandex.net",
+          "domain:strm-spbmiran-42.strm.yandex.net",
           "domain:www.m.yandex.ru"
         ]
       },
@@ -347891,6 +348012,7 @@
       {
         "ruleTag": "www.market-delivery.yandex.ru",
         "domain": [
+          "domain:em.market.ya.ru",
           "domain:www.market-delivery.yandex.ru"
         ]
       },
@@ -348029,6 +348151,8 @@
         "domain": [
           "domain:0c8c3cee-32f8-49f0-93ce-63aa149cc1ce.dsp.mts.ru",
           "domain:2396389251795799052856.cm.a.mts.ru",
+          "domain:7192130341796347288773.cm.a.mts.ru",
+          "domain:86dc1361-1ab7-4ba2-8717-0c52c0647f9d.dsp.mts.ru",
           "domain:pda.tv.yandex.ru",
           "domain:www.pda.tv.yandex.ru"
         ]
@@ -348102,10 +348226,13 @@
       {
         "ruleTag": "www.radio.yandex.ru",
         "domain": [
+          "domain:6963921161796346823930.cm.a.mts.ru",
           "domain:8976811051795798913896.cm.a.mts.ru",
           "domain:c0bcb845-eb00-4aaf-b45c-a3a02b0768a4.dsp.mts.ru",
+          "domain:c7b76685-4d6e-408c-98a9-cebb8eccb465.dsp.mts.ru",
           "domain:chat-static.s3.yandex.net",
           "domain:radio.api.music.yandex.ru",
+          "domain:strm-spbmiran-42.strm.yandex.net",
           "domain:www.radio.yandex.ru"
         ]
       },
@@ -348251,7 +348378,9 @@
       {
         "ruleTag": "www.tv.yandex.ru",
         "domain": [
+          "domain:1d99e0e7-f886-4253-b999-de947b8993d4.dsp.mts.ru",
           "domain:4146971681795799052966.cm.a.mts.ru",
+          "domain:5998719481796347289285.cm.a.mts.ru",
           "domain:fc1d3c68-1003-4a6c-a0b1-1cdc77524068.dsp.mts.ru",
           "domain:tv.yandex.ru",
           "domain:www.tv.yandex.ru"
@@ -348303,6 +348432,8 @@
       {
         "ruleTag": "www.yandex.ru",
         "domain": [
+          "domain:vd586.okcdn.ru",
+          "domain:vd688.okcdn.ru",
           "domain:vd754.okcdn.ru",
           "domain:www.yandex.ru"
         ]
@@ -348310,6 +348441,7 @@
       {
         "ruleTag": "wwww.yandex.ru",
         "domain": [
+          "domain:strm-spbmiran-37.strm.yandex.net",
           "domain:wwww.yandex.ru"
         ]
       },
@@ -348351,6 +348483,8 @@
           "domain:ok9-10.vkuser.net",
           "domain:strm-spbmiran-29.strm.yandex.net",
           "domain:strm-spbmiran-39.strm.yandex.net",
+          "domain:vd287.okcdn.ru",
+          "domain:vd586.okcdn.ru",
           "domain:xmlsearch.yandex.ru"
         ]
       },
@@ -348606,8 +348740,10 @@
           "domain:strm-mar-138.strm.yandex.net",
           "domain:strm-mar-187.strm.yandex.net",
           "domain:strm-mar-210.strm.yandex.net",
+          "domain:strm-spbmiran-42.strm.yandex.net",
           "domain:strm.yandex.ru",
           "domain:suggest.sso.dzen.ru",
+          "domain:vd287.okcdn.ru",
           "domain:vd334.okcdn.ru",
           "domain:vd340.okcdn.ru",
           "domain:vd439.okcdn.ru",
@@ -348615,6 +348751,7 @@
           "domain:vd545.okcdn.ru",
           "domain:vd582.okcdn.ru",
           "domain:vd669.okcdn.ru",
+          "domain:vd688.okcdn.ru",
           "domain:vd711.okcdn.ru"
         ]
       },
@@ -348870,12 +349007,18 @@
         "domain": [
           "domain:ok9-10.vkuser.net",
           "domain:ok9-2.vkuser.net",
+          "domain:probe999-29.supercdn.ru",
+          "domain:strm-mar-225.strm.yandex.net",
+          "domain:vd287.okcdn.ru",
+          "domain:vd586.okcdn.ru",
           "domain:ze.yandex.ru"
         ]
       },
       {
         "ruleTag": "zem.yandex.ru",
         "domain": [
+          "domain:probe999-17.supercdn.ru",
+          "domain:strm-mar-191.strm.yandex.net",
           "domain:vd540.okcdn.ru",
           "domain:zem.yandex.ru"
         ]
@@ -348932,7 +349075,9 @@
           "domain:probe8-8.supercdn.ru",
           "domain:probe9-9.supercdn.ru",
           "domain:probe999-8.supercdn.ru",
+          "domain:vd238.okcdn.ru",
           "domain:vd289.okcdn.ru",
+          "domain:vd445.okcdn.ru",
           "domain:zen.yandex.ru"
         ]
       },
@@ -349425,7 +349570,6 @@
     "api.metr.yandex.ru",
     "api.mindbox.ru",
     "api.okcdn.ru",
-    "api.partner.bikes.yandex.ru",
     "api.partner.yandex.ru",
     "api.pdd.yandex.ru",
     "api.rabota.yandex.ru",
@@ -352332,7 +352476,6 @@
     "matching.mobilebanner.ru",
     "mb.vtb.ru",
     "mbro.yandex.ru",
-    "mc.acint.net",
     "mc.kinopoisk.ru",
     "mc.webvisor.org",
     "mc.yango.com",
@@ -352417,7 +352560,6 @@
     "official.contest2.yandex.ru",
     "ok-ping-test.ruvds.com",
     "ok.ru",
-    "ok9-9.vkuser.net",
     "old.metrika.yandex.ru",
     "old.n.maps.yandex.ru",
     "omicron.rustore.ru",
@@ -352478,6 +352620,7 @@
     "private.541121.ms.dzen.ru",
     "private.551121.ms.dzen.ru",
     "probe.mddc.t-j.ru",
+    "probe999-29.supercdn.ru",
     "probki.yandex.ru",
     "prod-kz.vkcloud-static.kz",
     "prod-msk.vkcloud-static.ru",
@@ -352624,7 +352767,6 @@
     "sso.kinopoisk.ru",
     "ssp-statistics.ntsistema.ru",
     "ssp.afp.ai",
-    "ssp.bidster.net",
     "ssp.bidvol.com",
     "st-ok-pts.cdn-vk.ru",
     "st-ok.cdn-vk.ru",
@@ -352658,8 +352800,6 @@
     "status.531211.ms.dzen.ru",
     "stream.551211.ms.dzen.ru",
     "stream.clck.dzen.ru",
-    "strm-mar-138.strm.yandex.net",
-    "strm-mar-173.strm.yandex.net",
     "strm-rad-23.strm.yandex.net",
     "suburban-widget.rasp.yandex.ru",
     "suburban-widget2.rasp.yandex.ru",
@@ -352804,31 +352944,22 @@
     "v3.551311.ms.dzen.ru",
     "v6.ipinfo.io",
     "vashkontrol.ru",
-    "vd237.okcdn.ru",
     "vd252.okcdn.ru",
-    "vd292.okcdn.ru",
-    "vd334.okcdn.ru",
-    "vd340.okcdn.ru",
     "vd381.okcdn.ru",
     "vd405.okcdn.ru",
     "vd408.okcdn.ru",
     "vd434.okcdn.ru",
     "vd435.okcdn.ru",
     "vd440.okcdn.ru",
-    "vd447.okcdn.ru",
     "vd469.okcdn.ru",
-    "vd476.okcdn.ru",
     "vd483.okcdn.ru",
     "vd507.okcdn.ru",
     "vd512.okcdn.ru",
-    "vd517.okcdn.ru",
     "vd519.okcdn.ru",
     "vd524.okcdn.ru",
     "vd534.okcdn.ru",
     "vd537.okcdn.ru",
     "vd564.okcdn.ru",
-    "vd568.okcdn.ru",
-    "vd582.okcdn.ru",
     "vd613.okcdn.ru",
     "vd623.okcdn.ru",
     "vd635.okcdn.ru",
@@ -352836,17 +352967,14 @@
     "vd645.okcdn.ru",
     "vd665.okcdn.ru",
     "vd668.okcdn.ru",
-    "vd669.okcdn.ru",
     "vd676.okcdn.ru",
     "vd678.okcdn.ru",
     "vd680.okcdn.ru",
     "vd710.okcdn.ru",
-    "vd711.okcdn.ru",
     "vd717.okcdn.ru",
     "vd719.okcdn.ru",
     "vd734.okcdn.ru",
     "vd737.okcdn.ru",
-    "vd740.okcdn.ru",
     "vd751.okcdn.ru",
     "vd756.okcdn.ru",
     "vec01.maps.yandex.ru",

@@ -90,6 +90,13 @@
       ]
     },
     {
+      "ruleTag": "business.yandex.ru",
+      "domain": [
+        "domain:cdnn.k50.ru",
+        "domain:collect.k50.ru"
+      ]
+    },
+    {
       "ruleTag": "cdek.ru",
       "domain": [
         "domain:cdek.ru",
@@ -226,6 +233,12 @@
       "domain": [
         "domain:corp.vkcdn.ru",
         "domain:vk.company"
+      ]
+    },
+    {
+      "ruleTag": "crowd.yandex.ru",
+      "domain": [
+        "domain:dreamjob.ru"
       ]
     },
     {
@@ -558,6 +571,12 @@
       ]
     },
     {
+      "ruleTag": "reklama.yandex.ru",
+      "domain": [
+        "domain:www.yareklama.ru"
+      ]
+    },
+    {
       "ruleTag": "rostelecom.ru",
       "domain": [
         "domain:rostelecom.ru"
@@ -761,6 +780,18 @@
         "domain:cdn0.youla.io",
         "domain:cdn1.youla.io",
         "domain:youla.ru"
+      ]
+    },
+    {
+      "ruleTag": "ze.yandex.ru",
+      "domain": [
+        "domain:probe999-29.supercdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "zem.yandex.ru",
+      "domain": [
+        "domain:probe999-17.supercdn.ru"
       ]
     },
     {
