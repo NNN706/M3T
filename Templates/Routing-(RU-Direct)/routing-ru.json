@@ -508,7 +508,9 @@
           "128.140.168.0/21",
           "130.49.224.0/19",
           "146.185.240.0/22",
+          "154.86.123.0/24",
           "154.90.70.0/23",
+          "154.200.0.0/24",
           "160.5.208.0/20",
           "161.104.104.0/21",
           "178.22.88.0/21",
@@ -551,6 +553,8 @@
           "177.122.96.0/24",
           "178.248.232.0/21",
           "185.94.108.0/22",
+          "191.133.147.0/24",
+          "191.133.168.0/24",
           "2a03:70c0::/32"
         ],
         "outboundTag": "direct"
@@ -874,6 +878,7 @@
       {
         "ruleTag": "ipinfo.io",
         "ip": [
+          "58.27.0.0/17",
           "193.140.0.0/16",
           "193.192.102.0/23"
         ],
@@ -1424,6 +1429,7 @@
       //   "domain": [
       //     "domain:vk9-1.vkuser.net",
       //     "domain:vk9-14.vkuser.net",
+      //     "domain:vk9-4.vkuser.net",
       //     "domain:vk9-5.vkuser.net"
       //   ],
       //   "outboundTag": "direct"
@@ -1485,6 +1491,7 @@
       // {
       //   "ruleTag": "cloud.ru",
       //   "domain": [
+      //     "domain:a.utraff.info",
       //     "domain:acint.net",
       //     "domain:adhigh.net",
       //     "domain:adiam.tech",
@@ -1542,6 +1549,7 @@
       //     "domain:nrich.ai",
       //     "domain:ohmy.bid",
       //     "domain:opendsp.ru",
+      //     "domain:openssp.net",
       //     "domain:otm-r.com",
       //     "domain:prodmp.ru",
       //     "domain:programmatica.com",

@@ -38,6 +38,7 @@
       "domain": [
         "domain:vk9-1.vkuser.net",
         "domain:vk9-14.vkuser.net",
+        "domain:vk9-4.vkuser.net",
         "domain:vk9-5.vkuser.net"
       ]
     },
@@ -91,6 +92,7 @@
     {
       "ruleTag": "cloud.ru",
       "domain": [
+        "domain:a.utraff.info",
         "domain:acint.net",
         "domain:adhigh.net",
         "domain:adiam.tech",
@@ -148,6 +150,7 @@
         "domain:nrich.ai",
         "domain:ohmy.bid",
         "domain:opendsp.ru",
+        "domain:openssp.net",
         "domain:otm-r.com",
         "domain:prodmp.ru",
         "domain:programmatica.com",
