@@ -93,6 +93,7 @@
     {
       "ruleTag": "cloud.ru",
       "domain": [
+        "domain:a.udsp.io",
         "domain:a.utraff.info",
         "domain:acint.net",
         "domain:adhigh.net",
@@ -118,6 +119,7 @@
         "domain:crm.allclient.ru",
         "domain:crm.bdataitplus.ru",
         "domain:crm.bigtehshop.ru",
+        "domain:crm.dsleadsplus.ru",
         "domain:crm.elama-partner.ru",
         "domain:crm.greatresult.ru",
         "domain:crm.lead-fixer.ru",

@@ -887,8 +887,13 @@
       {
         "ruleTag": "kinopoisk.ru",
         "ip": [
+          "62.109.0.0/20",
+          "62.181.53.0/24",
           "62.212.253.0/24",
+          "80.87.192.0/22",
           "80.249.131.0/24",
+          "82.146.40.0/21",
+          "185.146.156.0/23",
           "193.169.128.0/24"
         ],
         "outboundTag": "direct"
@@ -1176,7 +1181,6 @@
         "ip": [
           "23.111.96.0/19",
           "23.111.192.0/19",
-          "80.87.192.0/22",
           "83.222.4.0/23",
           "83.222.12.0/22",
           "88.218.240.0/22",
@@ -1494,6 +1498,7 @@
       // {
       //   "ruleTag": "cloud.ru",
       //   "domain": [
+      //     "domain:a.udsp.io",
       //     "domain:a.utraff.info",
       //     "domain:acint.net",
       //     "domain:adhigh.net",
@@ -1519,6 +1524,7 @@
       //     "domain:crm.allclient.ru",
       //     "domain:crm.bdataitplus.ru",
       //     "domain:crm.bigtehshop.ru",
+      //     "domain:crm.dsleadsplus.ru",
       //     "domain:crm.elama-partner.ru",
       //     "domain:crm.greatresult.ru",
       //     "domain:crm.lead-fixer.ru",
