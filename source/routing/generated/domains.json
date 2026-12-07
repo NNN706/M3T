@@ -56,6 +56,13 @@
       ]
     },
     {
+      "ruleTag": "aviasales.ru",
+      "domain": [
+        "domain:static.terratraf.io",
+        "domain:telegram.org"
+      ]
+    },
+    {
       "ruleTag": "avito.ru",
       "domain": [
         "domain:avito.ru"
@@ -123,6 +130,7 @@
         "domain:crm.elama-partner.ru",
         "domain:crm.greatresult.ru",
         "domain:crm.lead-fixer.ru",
+        "domain:crm.rostmarketingcentr.ru",
         "domain:crm.sigmatraffic.ru",
         "domain:crm.target-lead.ru",
         "domain:datadrivenpromotion.com",

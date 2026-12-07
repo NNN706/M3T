@@ -626,6 +626,7 @@
           "94.131.80.0/20",
           "135.106.192.0/18",
           "136.234.0.0/18",
+          "149.154.164.0/22",
           "158.160.0.0/16",
           "161.104.32.0/19",
           "188.72.103.0/24"
@@ -1456,6 +1457,14 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "aviasales.ru",
+      //   "domain": [
+      //     "domain:static.terratraf.io",
+      //     "domain:telegram.org"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "avito.ru",
       //   "domain": [
       //     "domain:avito.ru"
@@ -1528,6 +1537,7 @@
       //     "domain:crm.elama-partner.ru",
       //     "domain:crm.greatresult.ru",
       //     "domain:crm.lead-fixer.ru",
+      //     "domain:crm.rostmarketingcentr.ru",
       //     "domain:crm.sigmatraffic.ru",
       //     "domain:crm.target-lead.ru",
       //     "domain:datadrivenpromotion.com",
