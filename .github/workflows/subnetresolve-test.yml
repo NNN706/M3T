@@ -1,7 +1,7 @@
 name: SubnetResolve local browser tests
 on:
   push:
-    branches: [main, test, test_400k]
+    branches: [main, test]
     paths:
       - 'source/SubnetResolve.sh'
       - 'source/tests/**'
@@ -23,6 +23,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   browser-integration:
+    if: github.ref != 'refs/heads/test_400k'
     runs-on: [self-hosted, Linux, X64]
     timeout-minutes: 15
     steps:
