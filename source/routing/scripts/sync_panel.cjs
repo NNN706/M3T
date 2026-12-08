@@ -21,6 +21,12 @@ function mergeTemplate(template, source) {
   return result;
 }
 
+function isAutoTemplate(template) {
+  return template.templateType === 'XRAY_JSON'
+    && typeof template.name === 'string'
+    && /^auto/i.test(template.name);
+}
+
 async function main() {
   const base = process.env.PANEL_URL;
   const token = process.env.PANEL_TOKEN;
@@ -47,8 +53,9 @@ async function main() {
   const listing = await api('GET', '');
   const plans = [];
   for (const item of listing.templates) {
-    if (item.templateType !== 'XRAY_JSON') continue;
+    if (!isAutoTemplate(item)) continue;
     const current = await api('GET', '/' + item.uuid);
+    if (!isAutoTemplate(current)) continue;
     const updated = mergeTemplate(current.templateJson, source);
     if (!isDeepStrictEqual(updated, current.templateJson)) plans.push({current, updated});
   }
@@ -57,6 +64,7 @@ async function main() {
     if (!apply) continue;
     // Refuse to overwrite edits made after preflight.
     const latest = await api('GET', '/' + current.uuid);
+    if (!isAutoTemplate(latest)) throw Error('Template no longer matches Auto prefix');
     if (!isDeepStrictEqual(latest.templateJson, current.templateJson)) throw Error('Template changed during preflight');
     await api('PATCH', '', {uuid: current.uuid, templateJson: updated});
     const saved = await api('GET', '/' + current.uuid);
@@ -65,7 +73,7 @@ async function main() {
   }
   console.log(apply ? 'Panel sync completed' : 'Preview completed');
 }
-module.exports = {mergeTemplate};
+module.exports = {mergeTemplate, isAutoTemplate};
 if (require.main === module) main().catch(error => {
   console.error(error.message);
   process.exitCode = 1;

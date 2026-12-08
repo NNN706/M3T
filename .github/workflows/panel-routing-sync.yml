@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       apply:
-        description: Apply DNS and routing rules to all XRAY_JSON templates
+        description: Apply DNS and routing rules to Auto-prefixed XRAY_JSON templates
         type: boolean
         default: false
   workflow_call:

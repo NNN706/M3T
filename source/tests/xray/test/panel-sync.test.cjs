@@ -14,3 +14,14 @@ test('sync changes only DNS and rules and converts proxy to BalancerTCP', () => 
   assert.deepEqual(mergeTemplate(result, source), result);
   assert.throws(() => mergeTemplate({...target, routing: {}}, source), /BalancerTCP/);
 });
+
+test('only Auto-prefixed XRAY_JSON templates are eligible', () => {
+  const {isAutoTemplate} = require('../../../routing/scripts/sync_panel.cjs');
+  for (const name of ['AutoRU', 'AutoNL', 'AutoGame', 'autoFIN', 'AUTOUSA']) {
+    assert.equal(isAutoTemplate({name, templateType: 'XRAY_JSON'}), true);
+  }
+  for (const name of ['Default', 'Custom', 'LocalTest', 'TelegramJSON', 'For V2RayTun', 'zoha', 'MyAutoRU', '', undefined]) {
+    assert.equal(isAutoTemplate({name, templateType: 'XRAY_JSON'}), false);
+  }
+  assert.equal(isAutoTemplate({name: 'AutoRU', templateType: 'MIHOMO'}), false);
+});
