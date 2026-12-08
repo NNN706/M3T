@@ -1,0 +1,3 @@
+# Домены торрент-сервисов. Эти правила включаются в direct.
+# Формат записей: domain:example.org, full:host.example.org, keyword:example
+#### torrent

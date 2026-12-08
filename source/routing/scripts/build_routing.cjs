@@ -38,12 +38,12 @@ function compactDomains(template, domains, manual = {rules: []}, excluded = []) 
     .map(({outboundTag, ...rule}) => rule)};
 }
 
-function build(template, ips, domains) {
+function build(template, ips, domains, torrents = {rules: []}) {
   const array = parseTemplate(template);
   const nodes = array.children || [];
   const values = nodes.map(node => jsonc.getNodeValue(node));
-  const managed = values.map(rule => rule.outboundTag === 'direct' && Array.isArray(rule.ip)
-    && Object.keys(rule).every(key => ['type', 'ruleTag', 'ip', 'outboundTag'].includes(key)));
+  const managed = values.map(rule => rule.outboundTag === 'direct' && (Array.isArray(rule.ip) || rule.ruleTag === 'torrent')
+    && Object.keys(rule).every(key => ['type', 'ruleTag', 'ip', 'domain', 'outboundTag'].includes(key)));
   let insertion = managed.indexOf(true);
   if (insertion < 0) {
     // Keep generated rules before an existing catch-all routing rule.
@@ -54,7 +54,7 @@ function build(template, ips, domains) {
   const ipRules = fragments(ips, 'ip');
   const domainRules = fragments(compactDomains(template, domains), 'domain');
   const render = value => JSON.stringify(value, null, 2).split('\n').map(line => '      ' + line).join('\n');
-  const active = ipRules.map(render);
+  const active = [...ipRules, ...fragments(torrents, 'domain')].map(render);
   const commented = domainRules.map(render).join(',\n').split('\n').map(line => '      // ' + line.slice(6));
   const generated = active.join(',\n');
   const domainBlock = domainRules.length ? commented.join('\n') : '';
@@ -89,9 +89,12 @@ if (require.main === module && process.argv[2] === '--compact-domains') {
   fs.writeFileSync(domainPath + '.tmp', JSON.stringify(result, null, 2) + '\n');
   fs.renameSync(domainPath + '.tmp', domainPath);
 } else if (require.main === module) {
-  const [templatePath, ipPath, domainPath] = process.argv.slice(2);
+  const [templatePath, ipPath, domainPath, torrentPath] = process.argv.slice(2);
+  const torrents = torrentPath && fs.existsSync(torrentPath)
+    ? readManual(fs.readFileSync(torrentPath, 'utf8'), torrentPath) : {rules: []};
+  if (torrents.rules.some(rule => rule.ruleTag !== 'torrent')) throw Error('torrent.txt требует группу #### torrent');
   const result = build(fs.readFileSync(templatePath, 'utf8'),
-    JSON.parse(fs.readFileSync(ipPath, 'utf8')), JSON.parse(fs.readFileSync(domainPath, 'utf8')));
+    JSON.parse(fs.readFileSync(ipPath, 'utf8')), JSON.parse(fs.readFileSync(domainPath, 'utf8')), torrents);
   fs.writeFileSync(templatePath + '.tmp', result);
   fs.renameSync(templatePath + '.tmp', templatePath);
 }
