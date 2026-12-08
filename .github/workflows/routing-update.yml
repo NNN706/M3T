@@ -187,6 +187,17 @@ jobs:
     permissions:
       contents: read
 
+  panel-sync:
+    needs: update
+    if: github.ref == 'refs/heads/main' && needs.update.result == 'success'
+    uses: ./.github/workflows/panel-routing-sync.yml
+    with:
+      checkout_ref: ${{ needs.update.outputs.checkout_ref }}
+      apply: true
+    secrets:
+      PANEL_URL: ${{ secrets.PANEL_URL }}
+      PANEL_TOKEN: ${{ secrets.PANEL_TOKEN }}
+
   routing-report:
     needs: [update, curl-diagnostic]
     if: >-

@@ -1,0 +1,48 @@
+name: Sync routing to panel templates
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: Apply DNS and routing rules to Auto-prefixed XRAY_JSON templates
+        type: boolean
+        default: false
+  workflow_call:
+    inputs:
+      checkout_ref:
+        type: string
+        required: true
+      apply:
+        type: boolean
+        default: false
+    secrets:
+      PANEL_URL:
+        required: true
+      PANEL_TOKEN:
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: panel-routing-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: [self-hosted, Linux, X64]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          ref: ${{ inputs.checkout_ref || github.sha }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: source/tests/xray
+      - name: Sync DNS and routing rules
+        env:
+          PANEL_URL: ${{ secrets.PANEL_URL }}
+          PANEL_TOKEN: ${{ secrets.PANEL_TOKEN }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          args=()
+          if [ "$APPLY" = true ]; then args+=(--apply); fi
+          node source/routing/scripts/sync_panel.cjs 'Templates/Routing-(RU-Direct)/routing-ru.json' "${args[@]}"
