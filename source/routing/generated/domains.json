@@ -56,6 +56,12 @@
       ]
     },
     {
+      "ruleTag": "app.check-checkclub.ru",
+      "domain": [
+        "domain:app.check-checkclub.ru"
+      ]
+    },
+    {
       "ruleTag": "aviasales.ru",
       "domain": [
         "domain:static.terratraf.io",
@@ -65,7 +71,8 @@
     {
       "ruleTag": "avito.ru",
       "domain": [
-        "domain:avito.ru"
+        "domain:avito.ru",
+        "domain:www.avito.st"
       ]
     },
     {
@@ -86,6 +93,18 @@
       "domain": [
         "domain:cdek.ru",
         "domain:servicepipe.tech"
+      ]
+    },
+    {
+      "ruleTag": "cdn.t-bank-app.su",
+      "domain": [
+        "domain:cdn.t-bank-app.su"
+      ]
+    },
+    {
+      "ruleTag": "cdnnew.video-mech.ru",
+      "domain": [
+        "domain:cdnnew.video-mech.ru"
       ]
     },
     {
@@ -204,6 +223,12 @@
         "domain:vk.team",
         "domain:vkcloud-static.ru",
         "domain:vktech-static.ru"
+      ]
+    },
+    {
+      "ruleTag": "consultant.ru",
+      "domain": [
+        "domain:consultant.ru"
       ]
     },
     {
@@ -333,6 +358,14 @@
       ]
     },
     {
+      "ruleTag": "itms.ru",
+      "domain": [
+        "domain:bft-group.ru",
+        "domain:dreamjob.ru",
+        "domain:itms.ru"
+      ]
+    },
+    {
       "ruleTag": "kinopoisk.ru",
       "domain": [
         "domain:banners.adfox.ru",
@@ -433,6 +466,12 @@
       ]
     },
     {
+      "ruleTag": "mtsretail.ru",
+      "domain": [
+        "domain:mtsretail.ru"
+      ]
+    },
+    {
       "ruleTag": "mws.ru",
       "domain": [
         "domain:abdm.ru",
@@ -474,6 +513,18 @@
       ]
     },
     {
+      "ruleTag": "nomotex.bmstu.ru",
+      "domain": [
+        "domain:nomotex.bmstu.ru"
+      ]
+    },
+    {
+      "ruleTag": "ntusru.bidsetech.ru",
+      "domain": [
+        "domain:ntusru.bidsetech.ru"
+      ]
+    },
+    {
       "ruleTag": "ok.ru",
       "domain": [
         "domain:cdn-vk.ru"
@@ -483,6 +534,18 @@
       "ruleTag": "oneme.ru",
       "domain": [
         "domain:oneme.ru"
+      ]
+    },
+    {
+      "ruleTag": "ozone.ru",
+      "domain": [
+        "domain:ozone.ru"
+      ]
+    },
+    {
+      "ruleTag": "pushv2.devtek.ru",
+      "domain": [
+        "domain:pushv2.devtek.ru"
       ]
     },
     {
@@ -544,6 +607,16 @@
       "ruleTag": "rzd.ru",
       "domain": [
         "domain:rzd.ru"
+      ]
+    },
+    {
+      "ruleTag": "santa-secret.ru",
+      "domain": [
+        "domain:a.adlook.tech",
+        "domain:s.a-traffic.net",
+        "domain:santa-secret.ru",
+        "domain:sdk.adlook.tech",
+        "domain:viadata.store"
       ]
     },
     {
@@ -650,6 +723,12 @@
       "ruleTag": "wildberries.ru",
       "domain": [
         "domain:wildberries.ru"
+      ]
+    },
+    {
+      "ruleTag": "xn----ctbjfkqf4amni5i5a.xn--p1ai",
+      "domain": [
+        "domain:xn----ctbjfkqf4amni5i5a.xn--p1ai"
       ]
     },
     {

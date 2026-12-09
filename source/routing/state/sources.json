@@ -367,6 +367,7 @@
       "ip": [
         "31.77.71.0/24",
         "37.235.241.0/24",
+        "48.103.130.0/24",
         "48.103.149.0/24",
         "78.17.98.0/24",
         "78.17.181.0/24",
@@ -569,6 +570,7 @@
         "132.243.176.0/22",
         "132.243.180.0/24",
         "177.122.6.0/24",
+        "177.122.26.0/24",
         "177.122.76.0/24",
         "177.122.96.0/24",
         "178.248.232.0/21",
@@ -772,6 +774,12 @@
       ]
     },
     {
+      "ruleTag": "app.check-checkclub.ru",
+      "ip": [
+        "111.88.128.0/22"
+      ]
+    },
+    {
       "ruleTag": "async-online4.vtb.ru",
       "ip": [
         "185.179.144.0/22"
@@ -830,7 +838,19 @@
     {
       "ruleTag": "avito.ru",
       "ip": [
-        "176.114.120.0/21"
+        "31.222.226.0/24",
+        "85.92.120.0/23",
+        "88.210.36.0/23",
+        "91.240.170.0/24",
+        "95.181.182.0/24",
+        "151.236.68.0/24",
+        "151.236.71.0/24",
+        "151.236.83.0/24",
+        "151.236.84.0/24",
+        "151.236.103.0/24",
+        "176.114.120.0/21",
+        "185.31.113.0/24",
+        "216.152.144.0/24"
       ]
     },
     {
@@ -844,6 +864,12 @@
         "185.151.240.0/22",
         "188.68.208.0/20",
         "212.41.0.0/19"
+      ]
+    },
+    {
+      "ruleTag": "banner.consultant.ru",
+      "ip": [
+        "194.105.130.0/23"
       ]
     },
     {
@@ -889,6 +915,20 @@
       ]
     },
     {
+      "ruleTag": "cdn.3dnews.ru",
+      "ip": [
+        "23.82.136.0/21",
+        "46.234.96.0/19",
+        "64.120.40.0/22",
+        "130.117.0.0/16",
+        "178.176.0.0/14",
+        "195.3.244.0/22",
+        "212.109.208.0/21",
+        "212.134.240.0/24",
+        "213.244.128.0/18"
+      ]
+    },
+    {
       "ruleTag": "cdn.connect.mail.ru",
       "ip": [
         "94.100.176.0/20",
@@ -900,6 +940,18 @@
       "ip": [
         "5.101.71.0/24",
         "178.176.0.0/14"
+      ]
+    },
+    {
+      "ruleTag": "cdn.t-bank-app.su",
+      "ip": [
+        "193.17.93.0/24"
+      ]
+    },
+    {
+      "ruleTag": "cdnnew.video-mech.ru",
+      "ip": [
+        "185.40.28.0/22"
       ]
     },
     {
@@ -1055,6 +1107,7 @@
         "153.51.32.0/19",
         "153.51.96.0/19",
         "153.92.12.0/24",
+        "155.212.128.0/21",
         "158.160.0.0/16",
         "170.23.114.0/24",
         "172.240.127.0/24",
@@ -1103,6 +1156,7 @@
         "193.232.148.0/22",
         "194.5.92.0/23",
         "194.67.71.0/24",
+        "194.156.116.0/22",
         "194.190.76.0/23",
         "195.35.60.0/24",
         "195.200.8.0/22",
@@ -1166,6 +1220,12 @@
         "185.32.248.0/22",
         "185.71.67.0/24",
         "217.20.144.0/20"
+      ]
+    },
+    {
+      "ruleTag": "consultant.ru",
+      "ip": [
+        "194.105.130.0/23"
       ]
     },
     {
@@ -1362,6 +1422,12 @@
       ]
     },
     {
+      "ruleTag": "e-mail.mtsretail.ru",
+      "ip": [
+        "91.216.167.0/24"
+      ]
+    },
+    {
       "ruleTag": "egress.yandex.net",
       "ip": [
         "5.45.192.0/18"
@@ -1516,6 +1582,27 @@
         "193.192.102.0/23",
         "195.234.80.0/24",
         "212.188.0.0/17"
+      ]
+    },
+    {
+      "ruleTag": "ir-15.ozone.ru",
+      "ip": [
+        "212.119.192.0/18"
+      ]
+    },
+    {
+      "ruleTag": "ir-28.ozone.ru",
+      "ip": [
+        "195.239.0.0/16"
+      ]
+    },
+    {
+      "ruleTag": "itms.ru",
+      "ip": [
+        "84.201.128.0/18",
+        "91.185.92.0/24",
+        "176.118.16.0/20",
+        "185.65.148.0/22"
       ]
     },
     {
@@ -1891,7 +1978,6 @@
         "194.85.61.0/24",
         "194.85.126.0/24",
         "194.146.43.0/24",
-        "194.156.119.0/24",
         "194.190.139.0/24",
         "194.226.0.0/16",
         "194.247.51.0/24",
@@ -1916,7 +2002,6 @@
         "200.169.178.0/24",
         "203.0.113.0/24",
         "212.11.128.0/19",
-        "212.109.214.0/23",
         "212.176.213.0/24",
         "212.193.144.0/20",
         "212.233.80.0/22",
@@ -2149,6 +2234,12 @@
       ]
     },
     {
+      "ruleTag": "mtsretail.ru",
+      "ip": [
+        "91.216.167.0/24"
+      ]
+    },
+    {
       "ruleTag": "mvideo.ru",
       "ip": [
         "95.181.182.0/24",
@@ -2253,6 +2344,12 @@
       ]
     },
     {
+      "ruleTag": "myrtk.mstaff.mtsretail.ru",
+      "ip": [
+        "213.87.0.0/16"
+      ]
+    },
+    {
       "ruleTag": "nalog.gov.ru",
       "ip": [
         "5.143.224.0/24",
@@ -2272,6 +2369,18 @@
         "212.193.155.0/24",
         "212.193.156.0/23",
         "213.24.0.0/16"
+      ]
+    },
+    {
+      "ruleTag": "nomotex.bmstu.ru",
+      "ip": [
+        "195.19.32.0/20"
+      ]
+    },
+    {
+      "ruleTag": "ntusru.bidsetech.ru",
+      "ip": [
+        "170.23.218.0/24"
       ]
     },
     {
@@ -2324,9 +2433,42 @@
       ]
     },
     {
+      "ruleTag": "ozone.ru",
+      "ip": [
+        "185.73.192.0/22"
+      ]
+    },
+    {
       "ruleTag": "portfolio.gosuslugi.ru",
       "ip": [
         "82.202.191.0/24"
+      ]
+    },
+    {
+      "ruleTag": "post.itms.ru",
+      "ip": [
+        "91.185.88.0/24"
+      ]
+    },
+    {
+      "ruleTag": "pushv2.devtek.ru",
+      "ip": [
+        "201.51.6.0/24"
+      ]
+    },
+    {
+      "ruleTag": "qcdnfront.winline.ru",
+      "ip": [
+        "23.82.136.0/21",
+        "46.234.96.0/19",
+        "64.120.40.0/22",
+        "108.62.48.0/21",
+        "130.117.0.0/16",
+        "194.186.0.0/16",
+        "195.3.244.0/22",
+        "212.109.208.0/21",
+        "212.134.240.0/24",
+        "213.244.128.0/18"
       ]
     },
     {
@@ -2588,6 +2730,25 @@
       "ruleTag": "s2.vtb.ru",
       "ip": [
         "185.179.144.0/22"
+      ]
+    },
+    {
+      "ruleTag": "santa-secret.ru",
+      "ip": [
+        "23.111.32.0/19",
+        "23.111.96.0/19",
+        "23.111.192.0/19",
+        "78.24.180.0/23",
+        "87.228.0.0/17",
+        "89.169.128.0/18",
+        "94.126.204.0/22",
+        "153.51.96.0/19",
+        "153.51.160.0/19",
+        "185.184.128.0/22",
+        "194.85.16.0/24",
+        "195.208.24.0/21",
+        "212.41.0.0/19",
+        "213.171.16.0/21"
       ]
     },
     {
@@ -3099,6 +3260,7 @@
     {
       "ruleTag": "warface.mail.ru",
       "ip": [
+        "185.180.200.0/22",
         "195.211.128.0/22"
       ]
     },
@@ -3118,6 +3280,12 @@
       "ruleTag": "ws-api.oneme.ru",
       "ip": [
         "155.212.192.0/20"
+      ]
+    },
+    {
+      "ruleTag": "xn----ctbjfkqf4amni5i5a.xn--p1ai",
+      "ip": [
+        "2.56.204.0/22"
       ]
     },
     {
@@ -3542,7 +3710,6 @@
         "194.85.61.0/24",
         "194.85.126.0/24",
         "194.146.43.0/24",
-        "194.156.119.0/24",
         "194.190.139.0/24",
         "194.226.0.0/16",
         "194.247.51.0/24",
@@ -3567,7 +3734,6 @@
         "200.169.178.0/24",
         "203.0.113.0/24",
         "212.11.128.0/19",
-        "212.109.214.0/23",
         "212.176.213.0/24",
         "212.193.144.0/20",
         "212.233.80.0/22",
@@ -3713,7 +3879,8 @@
       {
         "ruleTag": "2gis.ru",
         "domain": [
-          "domain:2gis.ru"
+          "domain:2gis.ru",
+          "domain:captcha.2gis.ru"
         ]
       },
       {
@@ -3808,6 +3975,12 @@
         ]
       },
       {
+        "ruleTag": "app.check-checkclub.ru",
+        "domain": [
+          "domain:app.check-checkclub.ru"
+        ]
+      },
+      {
         "ruleTag": "async-online4.vtb.ru",
         "domain": [
           "domain:async-online4.vtb.ru"
@@ -3836,13 +4009,22 @@
       {
         "ruleTag": "avito.ru",
         "domain": [
-          "domain:avito.ru"
+          "domain:avito.ru",
+          "domain:www.avito.st"
         ]
       },
       {
         "ruleTag": "back.vtb.fp.f6.security",
         "domain": [
           "domain:back.vtb.fp.f6.security"
+        ]
+      },
+      {
+        "ruleTag": "banner.consultant.ru",
+        "domain": [
+          "domain:banner.consultant.ru",
+          "domain:storage.consultant.ru",
+          "domain:www.consultant.ru"
         ]
       },
       {
@@ -3895,6 +4077,18 @@
         "ruleTag": "cdn.newyear.mail.ru",
         "domain": [
           "domain:cdn.newyear.mail.ru"
+        ]
+      },
+      {
+        "ruleTag": "cdn.t-bank-app.su",
+        "domain": [
+          "domain:cdn.t-bank-app.su"
+        ]
+      },
+      {
+        "ruleTag": "cdnnew.video-mech.ru",
+        "domain": [
+          "domain:cdnnew.video-mech.ru"
         ]
       },
       {
@@ -4079,6 +4273,15 @@
         ]
       },
       {
+        "ruleTag": "consultant.ru",
+        "domain": [
+          "domain:banner.consultant.ru",
+          "domain:consultant.ru",
+          "domain:storage.consultant.ru",
+          "domain:www.consultant.ru"
+        ]
+      },
+      {
         "ruleTag": "contell.ru",
         "domain": [
           "domain:admin.verbox.ru",
@@ -4251,6 +4454,12 @@
         ]
       },
       {
+        "ruleTag": "e-mail.mtsretail.ru",
+        "domain": [
+          "domain:e-mail.mtsretail.ru"
+        ]
+      },
+      {
         "ruleTag": "egress.yandex.net",
         "domain": [
           "domain:egress.yandex.net"
@@ -4356,6 +4565,27 @@
           "domain:infra.mail.ru",
           "domain:msk.cloud.vk.com",
           "domain:msk.cloud.vk.ru"
+        ]
+      },
+      {
+        "ruleTag": "ir-15.ozone.ru",
+        "domain": [
+          "domain:ir-15.ozone.ru"
+        ]
+      },
+      {
+        "ruleTag": "ir-28.ozone.ru",
+        "domain": [
+          "domain:ir-28.ozone.ru"
+        ]
+      },
+      {
+        "ruleTag": "itms.ru",
+        "domain": [
+          "domain:bft-group.ru",
+          "domain:dreamjob.ru",
+          "domain:itms.ru",
+          "domain:smartcaptcha.yandexcloud.net"
         ]
       },
       {
@@ -4569,6 +4799,7 @@
           "domain:vd381.okcdn.ru",
           "domain:vd405.okcdn.ru",
           "domain:vd434.okcdn.ru",
+          "domain:vd438.okcdn.ru",
           "domain:vd440.okcdn.ru",
           "domain:vd469.okcdn.ru",
           "domain:vd476.okcdn.ru",
@@ -4682,6 +4913,12 @@
         ]
       },
       {
+        "ruleTag": "mtsretail.ru",
+        "domain": [
+          "domain:mtsretail.ru"
+        ]
+      },
+      {
         "ruleTag": "mvideo.ru",
         "domain": [
           "domain:mvideo.ru",
@@ -4725,6 +4962,7 @@
           "domain:6790708701793721784494.cm.a.mts.ru",
           "domain:6982539211794400180415.cm.a.mts.ru",
           "domain:7171557751794467275581.cm.a.mts.ru",
+          "domain:7244036941796780508242.cm.a.mts.ru",
           "domain:8008582281796247227319.cm.a.mts.ru",
           "domain:8009731741794377404982.cm.a.mts.ru",
           "domain:8165313691795114995081.cm.a.mts.ru",
@@ -4792,6 +5030,12 @@
         ]
       },
       {
+        "ruleTag": "myrtk.mstaff.mtsretail.ru",
+        "domain": [
+          "domain:myrtk.mstaff.mtsretail.ru"
+        ]
+      },
+      {
         "ruleTag": "nalog.gov.ru",
         "domain": [
           "domain:chat-bot.nalog.ru",
@@ -4802,6 +5046,18 @@
           "domain:stat.sputnik.ru",
           "domain:vashkontrol.ru",
           "domain:www.nalog.gov.ru"
+        ]
+      },
+      {
+        "ruleTag": "nomotex.bmstu.ru",
+        "domain": [
+          "domain:nomotex.bmstu.ru"
+        ]
+      },
+      {
+        "ruleTag": "ntusru.bidsetech.ru",
+        "domain": [
+          "domain:ntusru.bidsetech.ru"
         ]
       },
       {
@@ -4855,9 +5111,28 @@
         ]
       },
       {
+        "ruleTag": "ozone.ru",
+        "domain": [
+          "domain:ozone.ru"
+        ]
+      },
+      {
         "ruleTag": "portfolio.gosuslugi.ru",
         "domain": [
           "domain:portfolio.gosuslugi.ru"
+        ]
+      },
+      {
+        "ruleTag": "post.itms.ru",
+        "domain": [
+          "domain:adfs.itms.ru",
+          "domain:post.itms.ru"
+        ]
+      },
+      {
+        "ruleTag": "pushv2.devtek.ru",
+        "domain": [
+          "domain:pushv2.devtek.ru"
         ]
       },
       {
@@ -4875,6 +5150,12 @@
           "domain:raiffeisen.ru",
           "domain:ru.id.facct.ru",
           "domain:www.raiffeisen.ru"
+        ]
+      },
+      {
+        "ruleTag": "rebus-dg.rustore.ru",
+        "domain": [
+          "domain:rebus-dg.rustore.ru"
         ]
       },
       {
@@ -5016,6 +5297,23 @@
         ]
       },
       {
+        "ruleTag": "santa-secret.ru",
+        "domain": [
+          "domain:a.adlook.tech",
+          "domain:analytics.santa-secret.ru",
+          "domain:data.videonow.ru",
+          "domain:l.viadata.store",
+          "domain:ru.viadata.store",
+          "domain:rucdn.viadata.store",
+          "domain:s.a-traffic.net",
+          "domain:santa-secret.ru",
+          "domain:sdk.adlook.tech",
+          "domain:tg.viadata.store",
+          "domain:uid.ssp.bidvol.com",
+          "domain:viadata.store"
+        ]
+      },
+      {
         "ruleTag": "sber.ru",
         "domain": [
           "domain:sber.ru",
@@ -5135,6 +5433,7 @@
           "domain:7937829981794420137567.cm.a.mts.ru",
           "domain:8230726771794400191606.cm.a.mts.ru",
           "domain:8731599421795318702216.cm.a.mts.ru",
+          "domain:8757176791796780532260.cm.a.mts.ru",
           "domain:9071633211794437681600.cm.a.mts.ru",
           "domain:9819268601795937025811.cm.a.mts.ru",
           "domain:9847219361794446014709.cm.a.mts.ru",
@@ -5240,6 +5539,7 @@
           "domain:5263165521794467294407.cm.a.mts.ru",
           "domain:5275941411794477869556.cm.a.mts.ru",
           "domain:5281484761796630684096.cm.a.mts.ru",
+          "domain:6106095491796780547608.cm.a.mts.ru",
           "domain:6129678961795428905524.cm.a.mts.ru",
           "domain:6655435111794306084179.cm.a.mts.ru",
           "domain:6690927101795117599376.cm.a.mts.ru",
@@ -5394,6 +5694,7 @@
       {
         "ruleTag": "warface.mail.ru",
         "domain": [
+          "domain:vd615.okcdn.ru",
           "domain:warface.mail.ru"
         ]
       },
@@ -5413,6 +5714,12 @@
         "ruleTag": "ws-api.oneme.ru",
         "domain": [
           "domain:ws-api.oneme.ru"
+        ]
+      },
+      {
+        "ruleTag": "xn----ctbjfkqf4amni5i5a.xn--p1ai",
+        "domain": [
+          "domain:xn----ctbjfkqf4amni5i5a.xn--p1ai"
         ]
       },
       {
@@ -5438,6 +5745,7 @@
       {
         "ruleTag": "yandex.net",
         "domain": [
+          "domain:market-click2.yandex.ru",
           "domain:strm-mar-134.strm.yandex.net",
           "domain:strm-mar-163.strm.yandex.net",
           "domain:strm-mar-165.strm.yandex.net",
@@ -5471,7 +5779,10 @@
           "domain:static.vk.ru",
           "domain:strm-mar-138.strm.yandex.net",
           "domain:strm-mar-142.strm.yandex.net",
+          "domain:strm-mar-151.strm.yandex.net",
           "domain:strm-mar-161.strm.yandex.net",
+          "domain:strm-mar-176.strm.yandex.net",
+          "domain:strm-mar-182.strm.yandex.net",
           "domain:strm-mar-185.strm.yandex.net",
           "domain:strm-mar-187.strm.yandex.net",
           "domain:strm-mar-193.strm.yandex.net",
@@ -5480,6 +5791,7 @@
           "domain:strm-mar-237.strm.yandex.net",
           "domain:strm-spbmiran-23.strm.yandex.net",
           "domain:strm-spbmiran-29.strm.yandex.net",
+          "domain:strm-spbmiran-34.strm.yandex.net",
           "domain:strm-spbmiran-41.strm.yandex.net",
           "domain:strm.yandex.ru",
           "domain:suggest.sso.dzen.ru",
@@ -5488,6 +5800,7 @@
           "domain:vd287.okcdn.ru",
           "domain:vd334.okcdn.ru",
           "domain:vd340.okcdn.ru",
+          "domain:vd432.okcdn.ru",
           "domain:vd447.okcdn.ru",
           "domain:vd465.okcdn.ru",
           "domain:vd505.okcdn.ru",
@@ -5530,6 +5843,7 @@
     ]
   },
   "pending_dns": [
+    "a.adlook.tech",
     "api-common.web-cabinet-online.com",
     "const.uno",
     "es.tbank.ru",
@@ -5547,12 +5861,12 @@
     "mon.b2b-mems.ru",
     "oneme.ru",
     "pixel.ipinfo.io",
+    "rebus-dg.rustore.ru",
     "rtb-eu-warsaw.intent.ai",
     "sberpay.ru",
     "sentry.adtech.vk.team",
     "static.popmechanic.ru",
     "sync.dsp.solta.io",
-    "tech.punchmedia.ru",
     "tms.dmp.wi-fi.ru",
     "v6.ipinfo.io",
     "ws-api.oneme.ru"
@@ -5794,6 +6108,7 @@
     "AS9121"
   ],
   "excluded_domains": [
+    "928acd196962.w.hcaptcha.com",
     "a.adspector.io",
     "a.clarity.ms",
     "a.ipinfo.io",
@@ -5801,8 +6116,10 @@
     "accounts.google.com",
     "ad.doubleclick.net",
     "adx.bid",
+    "ajax.googleapis.com",
     "alb.reddit.com",
     "analytics.google.com",
+    "api.hcaptcha.com",
     "api.hubapi.com",
     "api.iconify.design",
     "api.simplesvg.com",
@@ -5815,6 +6132,7 @@
     "bzrcdn.openai.com",
     "c.bing.com",
     "c.clarity.ms",
+    "cdn.3dnews.ru",
     "cdn.jsdelivr.net",
     "chat-assistant.aviasales.com",
     "cllctr.roistat.com",
@@ -5825,6 +6143,7 @@
     "d-ipv6.mmapiws.com",
     "device.maxmind.com",
     "dpm.demdex.net",
+    "ed4877afb839.w.hcaptcha.com",
     "euw-ice.360yield.com",
     "explore-api.aviasales.com",
     "flagr.aviasales.com",
@@ -5835,6 +6154,8 @@
     "fornex.com",
     "googleads.g.doubleclick.net",
     "h.clarity.ms",
+    "hcaptcha.com",
+    "i.clarity.ms",
     "ifconfig.me",
     "img.avs.io",
     "ipinfo.io",
@@ -5849,11 +6170,14 @@
     "match.360yield.com",
     "my.g2.com",
     "n.clarity.ms",
+    "newassets.hcaptcha.com",
     "node-sb1-az1-23.jivosite.com",
     "node-sb1-az1-26.jivosite.com",
     "node-sber1-az1-23.jivosite.com",
     "node-sber1-az3-21.jivosite.com",
     "o.clarity.ms",
+    "o235174.ingest.sentry.io",
+    "o4510737394106368.ingest.de.sentry.io",
     "otclick-adv.ru",
     "p.typekit.net",
     "pic.rtbcdn.ru",
@@ -5865,6 +6189,7 @@
     "px.ads.linkedin.com",
     "px.arcspire.io",
     "q.quora.com",
+    "qcdnfront.winline.ru",
     "recaptcha.net",
     "reviews-badge.capterra.com",
     "s-cs.rmp.rakuten.com",
@@ -5930,7 +6255,6 @@
         "31.58.88.0/24",
         "37.27.0.0/16",
         "45.15.99.0/24",
-        "45.145.227.0/24",
         "46.4.0.0/16",
         "46.62.128.0/17",
         "46.224.0.0/15",
