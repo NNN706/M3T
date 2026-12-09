@@ -613,9 +613,12 @@
       "ruleTag": "santa-secret.ru",
       "domain": [
         "domain:a.adlook.tech",
+        "domain:adv.widdimo.com",
+        "domain:asr.openssp.ru",
         "domain:s.a-traffic.net",
         "domain:santa-secret.ru",
         "domain:sdk.adlook.tech",
+        "domain:sync.c",
         "domain:viadata.store"
       ]
     },
@@ -742,7 +745,9 @@
       "domain": [
         "domain:ok9-1.vkuser.net",
         "domain:ok9-12.vkuser.net",
-        "domain:ok9-5.vkuser.net"
+        "domain:ok9-5.vkuser.net",
+        "domain:probe8-8.supercdn.ru",
+        "domain:probe999-2.supercdn.ru"
       ]
     },
     {
