@@ -709,6 +709,12 @@
       ]
     },
     {
+      "ruleTag": "deltarockme.com",
+      "ip": [
+        "193.200.64.0/24"
+      ]
+    },
+    {
       "ruleTag": "devtek.ru",
       "ip": [
         "201.51.6.0/24"

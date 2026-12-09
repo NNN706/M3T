@@ -883,6 +883,13 @@
         "outboundTag": "direct"
       },
       {
+        "ruleTag": "deltarockme.com",
+        "ip": [
+          "193.200.64.0/24"
+        ],
+        "outboundTag": "direct"
+      },
+      {
         "ruleTag": "devtek.ru",
         "ip": [
           "201.51.6.0/24"
@@ -1548,6 +1555,7 @@
       // {
       //   "ruleTag": "afisha.mail.ru",
       //   "domain": [
+      //     "domain:vk8-1.vkuser.net",
       //     "domain:vk9-1.vkuser.net",
       //     "domain:vk9-12.vkuser.net",
       //     "domain:vk9-14.vkuser.net",
@@ -1799,6 +1807,13 @@
       //     "domain:mango-office.ru",
       //     "domain:mng.tl",
       //     "full:licdn.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "deltarockme.com",
+      //   "domain": [
+      //     "domain:deltarockme.com"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -2261,6 +2276,7 @@
       //     "domain:2w.ru",
       //     "domain:api-common.web-cabinet-online.com",
       //     "domain:cdn-tinkoff.ru",
+      //     "domain:id.web-cabinet-online.com",
       //     "domain:skcrtxr.com",
       //     "domain:statad.ru",
       //     "domain:t-static-online.com",
