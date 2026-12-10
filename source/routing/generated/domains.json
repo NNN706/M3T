@@ -274,7 +274,8 @@
       "domain": [
         "domain:auth2.bitrix24.net",
         "domain:bitrix24.ru",
-        "domain:bitrix24.team"
+        "domain:bitrix24.team",
+        "domain:cp.bitrix.ru"
       ]
     },
     {
@@ -954,7 +955,10 @@
     {
       "ruleTag": "hh.ru",
       "domain": [
-        "domain:hh.ru"
+        "domain:hh.ru",
+        "domain:hhcdn.ru",
+        "domain:pixel.onaudience.com",
+        "domain:us.ck-ie.com"
       ]
     },
     {
@@ -1593,6 +1597,7 @@
     {
       "ruleTag": "playground.ru",
       "domain": [
+        "domain:29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru",
         "domain:adserver.gear-hub.ru",
         "domain:cdn.advertronic.io",
         "domain:cm.pxltag.com",
@@ -1924,12 +1929,6 @@
       ]
     },
     {
-      "ruleTag": "s02.upd.kaspersky.com",
-      "domain": [
-        "domain:s02.upd.kaspersky.com"
-      ]
-    },
-    {
       "ruleTag": "s10.upd.kaspersky.com",
       "domain": [
         "domain:s10.upd.kaspersky.com"
@@ -1963,12 +1962,6 @@
       "ruleTag": "s15.upd.kaspersky.com",
       "domain": [
         "domain:s15.upd.kaspersky.com"
-      ]
-    },
-    {
-      "ruleTag": "s16.upd.kaspersky.com",
-      "domain": [
-        "domain:s16.upd.kaspersky.com"
       ]
     },
     {
@@ -2011,10 +2004,12 @@
       "ruleTag": "santa-secret.ru",
       "domain": [
         "domain:4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru",
+        "domain:84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru",
         "domain:a.adlook.tech",
         "domain:adv.widdimo.com",
         "domain:asr.openssp.ru",
         "domain:s.a-traffic.net",
+        "domain:s.adlook.tv",
         "domain:santa-secret.ru",
         "domain:sdk.adlook.tech",
         "domain:sync.c",
@@ -2077,6 +2072,12 @@
         "domain:smotreshka.server-img.lfstrm.tv",
         "domain:smotreshka.tv",
         "domain:vss2-s3.vod-streams.m9.lfstrm.tv"
+      ]
+    },
+    {
+      "ruleTag": "smotreshka.tv",
+      "domain": [
+        "domain:vss3-s3.vod-streams.m9.lfstrm.tv"
       ]
     },
     {
@@ -2516,7 +2517,11 @@
     {
       "ruleTag": "wink.ru",
       "domain": [
+        "domain:a3285272891-s73767.cdn.ngenix.net",
+        "domain:a3285278385-s73767.cdn.ngenix.net",
+        "domain:a3569455134-s73767.cdn.ngenix.net",
         "domain:cnt-lbrc-itv01.restream-media.net",
+        "domain:cnt-m7-itv01.restream-media.net",
         "domain:cnt-m7-itv04.restream-media.net",
         "domain:images.restream-media.net",
         "domain:rum-jobs.ngenix.net",
