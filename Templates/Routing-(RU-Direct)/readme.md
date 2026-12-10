@@ -8,6 +8,7 @@
 | --- | --- |
 | [sites.txt](../../source/routing/sites.txt) | Исходные сайты, домены и URL |
 | [ip.txt](../../source/routing/ip.txt) | Ручные подсети, включая legacy; с учётом ASN-исключений |
+| [torrent.txt](../../source/routing/torrent.txt) | IPv4 Dest `/32` torrentBlocked → `ruleTag: torrent` / DIRECT (IP, не domain) |
 | [domains.txt](../../source/routing/domains.txt) | Ручные общие full:/domain:/keyword: по секциям #### ruleTag |
 | [asn.txt](../../source/routing/asn.txt) | ASN для получения всех анонсов |
 | [exclude.txt](../../source/routing/exclude.txt) | ASN, исключённые из direct |
@@ -44,7 +45,12 @@ Update перечитывает списки, собирает routing-ru.json �
 
 Также учитываются активные безусловные доменные правила `outboundTag: direct`
 из шаблона. Другие outbound и условия по IP/порту/inbound не используются
-для удаления общих записей. Автоматически новые обобщения не создаются.
+для удаления общих записей. Автоматически создаются только безопасные
+CDN-сжатия к промежуточному родителю (≥2 соседа вроде `20.img.avito.st` →
+`domain:img.avito.st`); обобщение до eTLD+1 (`domain:vkuser.net`) не делается.
+Если родитель покрыл бы hostname из `excluded_domains`, сжатие пропускается.
+После compact публикация снова группирует ruleTag по PSL. Прочие обобщения —
+только через `domains.txt`.
 Известные ASN-исключённые имена не возвращаются через ручные правила:
 при исключённом поддомене общий domain сужается до full; полностью запрещённые
 правила и keyword, покрывающие запрещённое имя, не включаются в итоговый вывод.

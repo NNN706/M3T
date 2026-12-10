@@ -73,22 +73,44 @@ test('published compact rules preserve observed root/subdomain coverage and intr
   const original = respectExclusions([...source.domain_observations.rules,...manual.rules], source.excluded_domains || []).flatMap(rule => rule.domain);
   const compact = output.rules.flatMap(rule => rule.domain);
   const active = activeMatchers(template.routing.rules);
-  assert(compact.every(value => original.includes(value)));
-  assert(output.rules.every(rule => rule.domain.length > 0));
-  assert((source.excluded_domains || []).every(host => !compact.some(value => covers(value,'full:'+host))));
-  const hostnames = new Set(original.flatMap(value => {
-    const host = value.slice(value.indexOf(':')+1);
-    return [host, 'probe.'+host, 'not'+host, host+'.outside.example'];
-  }));
   const match = (value, host) => {
     const colon = value.indexOf(':'), kind = value.slice(0,colon), text = value.slice(colon+1);
     if (kind === 'full') return host === text;
     if (kind === 'domain') return host === text || host.endsWith('.'+text);
     return kind === 'keyword' && host.includes(text);
   };
+  // Compact may invent safe CDN parents (domain:img.avito.st); those must only
+  // cover hosts already matched by observations/manual, never broaden outside.
+  for (const value of compact) {
+    if (original.includes(value)) continue;
+    assert.equal(value.slice(0, value.indexOf(':')), 'domain', value);
+    const parent = value.slice(value.indexOf(':') + 1);
+    const covered = original.filter(item => {
+      const host = item.slice(item.indexOf(':') + 1);
+      return host === parent || host.endsWith('.' + parent);
+    });
+    assert(covered.length >= 2, value);
+    assert(covered.every(item => item.startsWith('domain:') || item.startsWith('full:')), value);
+  }
+  assert(output.rules.every(rule => rule.domain.length > 0));
+  assert((source.excluded_domains || []).every(host => !compact.some(value => covers(value,'full:'+host))));
+  const hostnames = new Set(original.flatMap(value => {
+    const host = value.slice(value.indexOf(':')+1);
+    return [host, 'probe.'+host, 'not'+host, host+'.outside.example'];
+  }));
   for (const host of hostnames) {
-    assert.equal([...original,...active].some(value => match(value,host)),
-      [...compact,...active].some(value => match(value,host)), host);
+    const before = [...original, ...active].some(value => match(value, host));
+    const after = [...compact, ...active].some(value => match(value, host));
+    // Never lose previously matched hosts; invented CDN parents may newly match
+    // other labels under the same intermediate parent (e.g. dfs.ivi.ru).
+    if (before) assert.equal(after, true, host);
+    if (after && !before) {
+      assert(compact.some(value => {
+        if (!value.startsWith('domain:') || original.includes(value)) return false;
+        const parent = value.slice('domain:'.length);
+        return host === parent || host.endsWith('.' + parent);
+      }), host);
+    }
   }
 });
 

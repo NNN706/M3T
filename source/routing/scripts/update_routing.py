@@ -1,5 +1,5 @@
 """Scan services and atomically write deduplicated Xray rule fragments (Python stdlib)."""
-from service_tags import group_rules
+from service_tags import finalize_domain_rules, group_rules
 import argparse
 from bisect import bisect_right
 from collections import Counter
@@ -16,6 +16,20 @@ import tempfile
 import time
 import sys
 from urllib.parse import urlsplit
+
+
+def load_cidr_file(path, label):
+    """Parse one CIDR per line; blank lines and # comments are ignored (ip.txt style)."""
+    prefixes = []
+    for line_number, line in enumerate(path.read_text().splitlines(), 1):
+        value = line.split('#', 1)[0].strip()
+        if not value:
+            continue
+        try:
+            prefixes.append(str(ipaddress.ip_network(value, strict=True)))
+        except ValueError as error:
+            raise ValueError(f'{label}, строка {line_number}: некорректная подсеть {value!r}') from error
+    return prefixes
 
 
 def services(path, parse_asn=None):
@@ -253,19 +267,20 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
                         raise ValueError(f'{manual_path.name}, строка {line_number}: некорректная подсеть {value!r}') from error
             manual = {'rules': [{'ruleTag': tag, 'ip': values} for tag, values in sorted(groups.items())]}
     if manual_ips is not None and manual_ips.is_file():
-        prefixes = []
-        for line_number, line in enumerate(manual_ips.read_text().splitlines(), 1):
-            value = line.split('#', 1)[0].strip()
-            if not value:
-                continue
-            try:
-                prefixes.append(str(ipaddress.ip_network(value, strict=True)))
-            except ValueError as error:
-                raise ValueError(f'ip.txt, строка {line_number}: некорректная подсеть {value!r}') from error
+        prefixes = load_cidr_file(manual_ips, 'ip.txt')
         if any(rule['ruleTag'] == 'legacy' for rule in manual['rules']):
             raise ValueError('Группа legacy задаётся только в ip.txt, удалите её из config/manual.txt')
         raw_manual_ips = prefixes
         manual['rules'].append({'ruleTag': 'legacy', 'ip': prefixes, 'respect_exclusions': True})
+    torrent_ips = getattr(args, 'torrent_ips', None)
+    if torrent_ips is not None and torrent_ips.is_file():
+        torrent_prefixes = load_cidr_file(torrent_ips, 'torrent.txt')
+        if torrent_prefixes:
+            if any(rule['ruleTag'] == 'torrent' for rule in manual['rules']):
+                raise ValueError('Группа torrent задаётся только в torrent.txt, удалите её из config/manual.txt')
+            # Dest /32 from torrentBlocked stay direct even inside excluded ASN ranges.
+            manual['rules'].append({'ruleTag': 'torrent', 'ip': torrent_prefixes, 'respect_exclusions': False})
+            outputs['torrent.txt'] = torrent_ips
     manual['rules'].sort(key=lambda rule: rule['ruleTag'])
     policies = {rule['ruleTag']: rule.get('respect_exclusions', False) for rule in manual['rules']}
     if any(type(value) is not bool for value in policies.values()):
@@ -293,6 +308,8 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
         manifest['inputs']['manual_rules'] = routing_fingerprint({'manual': manual_path})['manual']
     if manual_ips is not None:
         manifest['inputs']['manual_ips'] = routing_fingerprint({'manual': manual_ips})['manual']
+    if torrent_ips is not None:
+        manifest['inputs']['torrent_ips'] = routing_fingerprint({'torrent': torrent_ips})['torrent']
     if limits is not None:
         manifest['prefix_limits'] = limits.signature()
         manifest['inputs']['prefix_limits'] = routing_fingerprint({'policy': args.prefix_limits})['policy']
@@ -600,7 +617,7 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
     if not complete and not args.allow_partial:
         raise RuntimeError('Инкрементальный сбор неполный. Подробности в журнале.')
     write_json(args.output, result)
-    write_json(args.domains_output, group_rules(domains, "domain"))
+    write_json(args.domains_output, finalize_domain_rules(domains, excluded_domains))
     write_json(args.sources_output, sources)
     if manual_ips is not None:
         if exclusion is not None:
@@ -663,6 +680,7 @@ def main():
         parser.error('--resume requires --incremental and --evidence')
     args.manual_rules = args.sites.parent / 'config/manual.txt'
     args.manual_ips = args.sites.with_name('ip.txt')
+    args.torrent_ips = args.sites.with_name('torrent.txt')
     args.prefix_limits = args.sites.parent / 'config/prefix-limits.txt'
     args.previous_provenance = args.sites.parent / 'state/dns-provenance.json'
     entries = services(args.sites, asn)
@@ -768,7 +786,7 @@ def main():
         print('WARNING: неполный сбор; сохранены доступные и прежние подсети. Подробности в артефактах запуска.', file=sys.stderr)
 
     write_json(args.output, result)
-    write_json(args.domains_output, group_rules(domains, "domain"))
+    write_json(args.domains_output, finalize_domain_rules(domains))
     write_json(args.sources_output, sources)
 
 

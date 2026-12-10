@@ -24,6 +24,7 @@ on:
       - 'source/routing/domains.txt'
       - 'source/routing/config/prefix-limits.txt'
       - 'source/routing/ip.txt'
+      - 'source/routing/torrent.txt'
 permissions:
   contents: write
   actions: read

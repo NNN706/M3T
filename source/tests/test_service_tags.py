@@ -2,7 +2,9 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'routing/scripts'))
-from service_tags import service_tag, group_rules
+from service_tags import (
+    service_tag, group_rules, sibling_parent, generalize_siblings, finalize_domain_rules,
+)
 
 for host, expected in {
     'spb.mts.ru': 'mts.ru', 'sc.gosuslugi.ru': 'gosuslugi.ru',
@@ -23,4 +25,41 @@ for field, values in [('ip', ['85.143.124.0/22', '85.143.160.0/21']),
     assert result == {'rules': [{'ruleTag': 'gosuslugi.ru', field: sorted(values)}]}
     assert original['rules'][0]['ruleTag'] == 'sc.gosuslugi.ru'
     assert group_rules(result, field) == result
-print('PASS service grouping, PSL multi-label/private/wildcard/exception suffixes, unchanged routing values and sources')
+
+assert sibling_parent('20.img.avito.st') == 'img.avito.st'
+assert sibling_parent('c60.img.avito.st') == 'img.avito.st'
+assert sibling_parent('ok9-14.vkuser.net') is None
+assert sibling_parent('img.avito.st') is None
+
+avito = {'rules': [
+    {'ruleTag': '20.img.avito.st', 'domain': ['domain:20.img.avito.st']},
+    {'ruleTag': '30.img.avito.st', 'domain': ['domain:30.img.avito.st']},
+    {'ruleTag': '40.img.avito.st', 'domain': ['domain:40.img.avito.st']},
+]}
+assert finalize_domain_rules(avito) == {'rules': [
+    {'ruleTag': 'avito.st', 'domain': ['domain:img.avito.st']},
+]}
+assert avito['rules'][0]['ruleTag'] == '20.img.avito.st'
+# Excluded sibling under the same parent blocks inventing domain:img.avito.st.
+blocked = finalize_domain_rules(avito, excluded=['c60.img.avito.st'])
+assert blocked == {'rules': [{
+    'ruleTag': 'avito.st',
+    'domain': [
+        'domain:20.img.avito.st', 'domain:30.img.avito.st', 'domain:40.img.avito.st',
+    ],
+}]}, blocked
+
+vk = {'rules': [
+    {'ruleTag': '1l-s2s.mail.ru', 'domain': [
+        'domain:ok9-14.vkuser.net', 'domain:ok9-6.vkuser.net']},
+    {'ruleTag': 'ok158-1.vkuser.net', 'domain': ['domain:ok158-1.vkuser.net']},
+]}
+assert finalize_domain_rules(vk) == {'rules': [
+    {'ruleTag': 'mail.ru', 'domain': [
+        'domain:ok9-14.vkuser.net', 'domain:ok9-6.vkuser.net']},
+    {'ruleTag': 'vkuser.net', 'domain': ['domain:ok158-1.vkuser.net']},
+]}
+assert generalize_siblings(vk)['rules'][0]['domain'] == [
+    'domain:ok9-14.vkuser.net', 'domain:ok9-6.vkuser.net']
+
+print('PASS service grouping, PSL suffixes, CDN sibling collapse, vkuser non-broadening')
