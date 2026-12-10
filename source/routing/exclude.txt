@@ -265,3 +265,6 @@ AS45102
 
 # TEMP!!! Stormwall
 AS59796
+
+# Telegram
+AS62041
