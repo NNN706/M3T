@@ -1,10 +1,24 @@
 {
   "rules": [
     {
+      "ruleTag": "1cloud.ru",
+      "domain": [
+        "domain:1cloud.ru",
+        "domain:citydsp.com",
+        "domain:x.cnt.my"
+      ]
+    },
+    {
       "ruleTag": "1l-s2s.mail.ru",
       "domain": [
         "domain:ok9-14.vkuser.net",
         "domain:ok9-6.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "20.img.avito.st",
+      "domain": [
+        "domain:20.img.avito.st"
       ]
     },
     {
@@ -28,9 +42,57 @@
       ]
     },
     {
+      "ruleTag": "30.img.avito.st",
+      "domain": [
+        "domain:30.img.avito.st"
+      ]
+    },
+    {
+      "ruleTag": "40.img.avito.st",
+      "domain": [
+        "domain:40.img.avito.st"
+      ]
+    },
+    {
+      "ruleTag": "50.img.avito.st",
+      "domain": [
+        "domain:50.img.avito.st"
+      ]
+    },
+    {
+      "ruleTag": "5ka.ru",
+      "domain": [
+        "domain:5ka.ru"
+      ]
+    },
+    {
+      "ruleTag": "7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru",
+      "domain": [
+        "domain:7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru"
+      ]
+    },
+    {
+      "ruleTag": "a.wb.ru",
+      "domain": [
+        "domain:a.wb.ru"
+      ]
+    },
+    {
+      "ruleTag": "ad.mail.ru",
+      "domain": [
+        "domain:target.my.com"
+      ]
+    },
+    {
       "ruleTag": "aeroflot.ru",
       "domain": [
         "domain:aeroflot.ru"
+      ]
+    },
+    {
+      "ruleTag": "aes.mts.ru",
+      "domain": [
+        "domain:aes.mts.ru"
       ]
     },
     {
@@ -45,9 +107,42 @@
       ]
     },
     {
+      "ruleTag": "afisha.ru",
+      "domain": [
+        "domain:afisha.ru",
+        "domain:ext.clickstream.sbrf.ru",
+        "domain:img-ng.rl0.ru",
+        "domain:img11.rl0.ru",
+        "domain:img12.rl0.ru",
+        "domain:img13.rl0.ru",
+        "domain:img14.rl0.ru",
+        "domain:img15.rl0.ru",
+        "domain:img16.rl0.ru",
+        "domain:img17.rl0.ru",
+        "domain:img18.rl0.ru",
+        "domain:img19.rl0.ru",
+        "domain:stat1.clickfraud.ru",
+        "domain:visor.sbrf.ru"
+      ]
+    },
+    {
+      "ruleTag": "alania.mariinsky.ru",
+      "domain": [
+        "domain:alania.mariinsky.ru",
+        "domain:tickets.mariinsky.ru",
+        "domain:www.mariinsky.ru"
+      ]
+    },
+    {
       "ruleTag": "alfabank.ru",
       "domain": [
         "domain:alfabank.ru"
+      ]
+    },
+    {
+      "ruleTag": "alt-af.attachmail.ru",
+      "domain": [
+        "domain:alt-af.attachmail.ru"
       ]
     },
     {
@@ -57,16 +152,100 @@
       ]
     },
     {
+      "ruleTag": "androidtv.okkoapi.tv",
+      "domain": [
+        "domain:androidtv.okkoapi.tv"
+      ]
+    },
+    {
+      "ruleTag": "api.adzone.ru",
+      "domain": [
+        "domain:api.adzone.ru"
+      ]
+    },
+    {
+      "ruleTag": "api.launcher.mts.ru",
+      "domain": [
+        "domain:api.launcher.mts.ru"
+      ]
+    },
+    {
+      "ruleTag": "api.nesk.ru",
+      "domain": [
+        "domain:api.nesk.ru"
+      ]
+    },
+    {
+      "ruleTag": "api.pilki.com",
+      "domain": [
+        "domain:api.pilki.com"
+      ]
+    },
+    {
+      "ruleTag": "api.pilkinail.ru",
+      "domain": [
+        "domain:api.pilkinail.ru",
+        "domain:fonts.bunny.net"
+      ]
+    },
+    {
+      "ruleTag": "api.vc.ru",
+      "domain": [
+        "domain:api.vc.ru"
+      ]
+    },
+    {
+      "ruleTag": "apifilter.rg.ru",
+      "domain": [
+        "domain:apifilter.rg.ru"
+      ]
+    },
+    {
       "ruleTag": "app.check-checkclub.ru",
       "domain": [
         "domain:app.check-checkclub.ru"
       ]
     },
     {
+      "ruleTag": "app.piteravto.ru",
+      "domain": [
+        "domain:app.piteravto.ru"
+      ]
+    },
+    {
+      "ruleTag": "appmetrica.sovcombank.ru",
+      "domain": [
+        "domain:appmetrica.sovcombank.ru"
+      ]
+    },
+    {
+      "ruleTag": "ascon.ru",
+      "domain": [
+        "domain:ascon.ru"
+      ]
+    },
+    {
+      "ruleTag": "auth.iec.exchange",
+      "domain": [
+        "domain:iec.exchange"
+      ]
+    },
+    {
+      "ruleTag": "auth.surfcoffee.ru",
+      "domain": [
+        "domain:auth.surfcoffee.ru"
+      ]
+    },
+    {
+      "ruleTag": "auto.ru",
+      "domain": [
+        "domain:auto.ru"
+      ]
+    },
+    {
       "ruleTag": "aviasales.ru",
       "domain": [
-        "domain:static.terratraf.io",
-        "domain:telegram.org"
+        "domain:static.terratraf.io"
       ]
     },
     {
@@ -77,10 +256,25 @@
       ]
     },
     {
+      "ruleTag": "bazr.ru",
+      "domain": [
+        "domain:balam.paradocs.ru",
+        "domain:bazr.ru"
+      ]
+    },
+    {
       "ruleTag": "beget.com",
       "domain": [
         "domain:beget.com",
         "domain:vk.com"
+      ]
+    },
+    {
+      "ruleTag": "bitrix24.ru",
+      "domain": [
+        "domain:auth2.bitrix24.net",
+        "domain:bitrix24.ru",
+        "domain:bitrix24.team"
       ]
     },
     {
@@ -94,6 +288,24 @@
       "domain": [
         "domain:cdek.ru",
         "domain:servicepipe.tech"
+      ]
+    },
+    {
+      "ruleTag": "cdn.adplay.ru",
+      "domain": [
+        "domain:cdn.adplay.ru"
+      ]
+    },
+    {
+      "ruleTag": "cdn.advideo.ru",
+      "domain": [
+        "domain:cdn.advideo.ru"
+      ]
+    },
+    {
+      "ruleTag": "cdn.pilki.com",
+      "domain": [
+        "domain:cdn.pilki.com"
       ]
     },
     {
@@ -118,8 +330,129 @@
       ]
     },
     {
+      "ruleTag": "central.dfs.ivi.ru",
+      "domain": [
+        "domain:central.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "chat.starline.ru",
+      "domain": [
+        "domain:chat.starline.ru"
+      ]
+    },
+    {
+      "ruleTag": "checkip.ru",
+      "domain": [
+        "domain:checkip.ru"
+      ]
+    },
+    {
+      "ruleTag": "citymobil.ru",
+      "domain": [
+        "domain:citymobil.ru"
+      ]
+    },
+    {
+      "ruleTag": "clients-static.okko.tv",
+      "domain": [
+        "domain:clients-static.okko.tv"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-cr01-i.pb06e2-resources.com",
+      "domain": [
+        "domain:clientsapi-cr01-i.pb06e2-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-cv-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:clientsapi-cv-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-ddp61-i.pb06e2-resources.com",
+      "domain": [
+        "domain:clientsapi-ddp61-i.pb06e2-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-lb51-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:clientsapi-lb51-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-lb54-w.bk6bba-resources.com",
+      "domain": [
+        "domain:clientsapi-lb54-w.bk6bba-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-lb61-w.bk6bba-resources.com",
+      "domain": [
+        "domain:clientsapi-lb61-w.bk6bba-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-nx-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:clientsapi-nx-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-vk01-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:clientsapi-vk01-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-vk02-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:clientsapi-vk02-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi-wl-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:clientsapi-wl-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "clientsapi61w.bk6bba-resources.com",
+      "domain": [
+        "domain:clientsapi61w.bk6bba-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "clim-pari2.1cupis.ru",
+      "domain": [
+        "domain:clim-pari2.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "clim.1cupis.ru",
+      "domain": [
+        "domain:clim.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "cloud.dev.drweb.com",
+      "domain": [
+        "domain:cloud.dev.drweb.com"
+      ]
+    },
+    {
       "ruleTag": "cloud.ru",
       "domain": [
+        "domain:20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru",
+        "domain:2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru",
+        "domain:368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru",
+        "domain:5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru",
+        "domain:6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru",
+        "domain:77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru",
+        "domain:905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru",
         "domain:a.udsp.io",
         "domain:a.utraff.info",
         "domain:acint.net",
@@ -141,6 +474,7 @@
         "domain:bumlam.com",
         "domain:buzzoola.com",
         "domain:cloud.ru",
+        "domain:cm.a.mts.ru",
         "domain:const.uno",
         "domain:criteo.com",
         "domain:crm.allclient.ru",
@@ -153,11 +487,16 @@
         "domain:crm.rostmarketingcentr.ru",
         "domain:crm.sigmatraffic.ru",
         "domain:crm.target-lead.ru",
+        "domain:d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru",
         "domain:datadrivenpromotion.com",
         "domain:deepcall.ru",
         "domain:digitaltarget.ru",
         "domain:direct-client.ru",
         "domain:dvgroup.com",
+        "domain:e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru",
+        "domain:eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru",
+        "domain:ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru",
+        "domain:f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru",
         "domain:gnezdo.ru",
         "domain:gpm-ssp.ru",
         "domain:gpmdata.ru",
@@ -169,6 +508,7 @@
         "domain:kombinat.digital",
         "domain:konnektu.ru",
         "domain:linkssp.ru",
+        "domain:lk.netgrowthlab.ru",
         "domain:lk.wr-tech.ru",
         "domain:megabdatait.ru",
         "domain:megabigteh.ru",
@@ -196,6 +536,7 @@
         "domain:segmel.com",
         "domain:sertmarket.shop",
         "domain:silvermob.com",
+        "domain:sm.rtb.mts.ru",
         "domain:smi2.ru",
         "domain:ssp-statistics.ntsistema.ru",
         "domain:sspnet.tech",
@@ -211,6 +552,7 @@
         "domain:videohead.tech",
         "domain:videonow.ru",
         "domain:viva-lead.ru",
+        "domain:vma.mts.ru",
         "domain:voxexchange.io",
         "domain:xdeep.space",
         "full:adspector.io"
@@ -248,6 +590,12 @@
       ]
     },
     {
+      "ruleTag": "cpa.pilki.com",
+      "domain": [
+        "domain:cpa.pilki.com"
+      ]
+    },
+    {
       "ruleTag": "datahouse.ru",
       "domain": [
         "domain:code.jivo.ru",
@@ -258,9 +606,22 @@
         "domain:node-sber1-az1-23.jivo.ru",
         "domain:ooouptime.ru",
         "domain:telemetry.jivo.ru",
+        "domain:yandex.ru",
         "domain:yastatic.net",
         "full:jivo.ru",
         "full:jivosite.com"
+      ]
+    },
+    {
+      "ruleTag": "dc1-file.ksn.kaspersky-labs.com",
+      "domain": [
+        "domain:dc1-file.ksn.kaspersky-labs.com"
+      ]
+    },
+    {
+      "ruleTag": "dc1-st.ksn.kaspersky-labs.com",
+      "domain": [
+        "domain:dc1-st.ksn.kaspersky-labs.com"
       ]
     },
     {
@@ -289,9 +650,106 @@
       ]
     },
     {
+      "ruleTag": "dfs-dtln-12.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-dtln-12.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-dtln-4.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-dtln-4.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-ekt-4.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-ekt-4.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-ekt-8.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-ekt-8.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-linx-15.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-linx-15.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-linx-2.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-linx-2.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-linx-9.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-linx-9.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-m9-13.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-m9-13.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-m9-15.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-m9-15.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-m9-16.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-m9-16.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-smr-11.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-smr-11.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-spb-17.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-spb-17.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs-spb-8.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs-spb-8.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dfs3.dfs.ivi.ru",
+      "domain": [
+        "domain:dfs3.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "dist.video-mech.ru",
+      "domain": [
+        "domain:dist.video-mech.ru"
+      ]
+    },
+    {
       "ruleTag": "dixy.ru",
       "domain": [
         "domain:dixy.ru"
+      ]
+    },
+    {
+      "ruleTag": "dnevnik2.petersburgedu.ru",
+      "domain": [
+        "domain:dnevnik2.petersburgedu.ru",
+        "domain:esa.petersburgedu.ru"
       ]
     },
     {
@@ -313,9 +771,93 @@
       ]
     },
     {
+      "ruleTag": "dom.ufanet.ru",
+      "domain": [
+        "domain:dom.ufanet.ru"
+      ]
+    },
+    {
+      "ruleTag": "dpru.obs.ru-moscow-1.hc.sbercloud.ru",
+      "domain": [
+        "domain:dpru.obs.ru-moscow-1.hc.sbercloud.ru"
+      ]
+    },
+    {
+      "ruleTag": "drive2.ru",
+      "domain": [
+        "domain:drive2.ru"
+      ]
+    },
+    {
+      "ruleTag": "drweb.ru",
+      "domain": [
+        "domain:drweb.ru"
+      ]
+    },
+    {
+      "ruleTag": "ds-parent.dfs.ivi.ru",
+      "domain": [
+        "domain:ds-parent.dfs.ivi.ru"
+      ]
+    },
+    {
       "ruleTag": "dzen.ru",
       "domain": [
         "domain:ok9-9.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "el.mpgu.su",
+      "domain": [
+        "domain:el.mpgu.su"
+      ]
+    },
+    {
+      "ruleTag": "esim.mts.ru",
+      "domain": [
+        "domain:esim.mts.ru"
+      ]
+    },
+    {
+      "ruleTag": "eumserver.bcs.ru",
+      "domain": [
+        "domain:eumserver.bcs.ru"
+      ]
+    },
+    {
+      "ruleTag": "euw2-sync.a-mo.net",
+      "domain": [
+        "domain:euw2-sync.a-mo.net"
+      ]
+    },
+    {
+      "ruleTag": "events.cardsmobile.ru",
+      "domain": [
+        "domain:events.cardsmobile.ru"
+      ]
+    },
+    {
+      "ruleTag": "faststat.advideo.ru",
+      "domain": [
+        "domain:faststat.advideo.ru"
+      ]
+    },
+    {
+      "ruleTag": "fastviewdata.bk6bba-resources.ru",
+      "domain": [
+        "domain:fastviewdata.bk6bba-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "fastvps.ru",
+      "domain": [
+        "domain:fastvps.ru"
+      ]
+    },
+    {
+      "ruleTag": "fda.middle-api.magnit.ru",
+      "domain": [
+        "domain:fda.middle-api.magnit.ru"
       ]
     },
     {
@@ -325,9 +867,63 @@
       ]
     },
     {
+      "ruleTag": "foquz.kaspersky.com",
+      "domain": [
+        "domain:foquz.kaspersky.com",
+        "domain:sentry.doxswf.ru"
+      ]
+    },
+    {
+      "ruleTag": "forbes.ru",
+      "domain": [
+        "domain:cdn.forbes.ru",
+        "domain:waterfall.forbes.ru"
+      ]
+    },
+    {
       "ruleTag": "fornex.com",
       "domain": [
         "domain:ru.fornex.com"
+      ]
+    },
+    {
+      "ruleTag": "ftrr04.finam.ru",
+      "domain": [
+        "domain:ftrr04.finam.ru"
+      ]
+    },
+    {
+      "ruleTag": "gambit-parent.dfs.ivi.ru",
+      "domain": [
+        "domain:gambit-parent.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "gazeta.ru",
+      "domain": [
+        "domain:data.24smi.net",
+        "domain:gazeta.ru",
+        "domain:img2.24smi.net",
+        "domain:rb.infox.ru",
+        "domain:static1.smi2.net",
+        "domain:static2.smi2.net",
+        "domain:static3.smi2.net",
+        "domain:static4.smi2.net",
+        "domain:static6.smi2.net",
+        "domain:static7.smi2.net",
+        "domain:static8.smi2.net"
+      ]
+    },
+    {
+      "ruleTag": "gibdd-pay.ru",
+      "domain": [
+        "domain:gibdd-pay.ru"
+      ]
+    },
+    {
+      "ruleTag": "gorzdrav.spb.ru",
+      "domain": [
+        "domain:gorzdrav.spb.ru"
       ]
     },
     {
@@ -350,12 +946,61 @@
       ]
     },
     {
+      "ruleTag": "gpb.ru",
+      "domain": [
+        "domain:gpb.ru"
+      ]
+    },
+    {
+      "ruleTag": "hh.ru",
+      "domain": [
+        "domain:hh.ru"
+      ]
+    },
+    {
+      "ruleTag": "i.bspb.ru",
+      "domain": [
+        "domain:i.bspb.ru"
+      ]
+    },
+    {
+      "ruleTag": "id.starline.ru",
+      "domain": [
+        "domain:id.starline.ru"
+      ]
+    },
+    {
+      "ruleTag": "iec.ru",
+      "domain": [
+        "domain:iec.ru",
+        "domain:workandtravel.com"
+      ]
+    },
+    {
       "ruleTag": "ihc.ru",
       "domain": [
         "domain:ihc.ru",
         "domain:telemetry.jivosite.com",
         "domain:tophosts.net",
         "domain:webvisor.org"
+      ]
+    },
+    {
+      "ruleTag": "image.vsem-edu-oblako.ru",
+      "domain": [
+        "domain:image.vsem-edu-oblako.ru"
+      ]
+    },
+    {
+      "ruleTag": "invapi.hostkey.ru",
+      "domain": [
+        "domain:invapi.hostkey.ru"
+      ]
+    },
+    {
+      "ruleTag": "ip-api.ru",
+      "domain": [
+        "domain:ip-api.ru"
       ]
     },
     {
@@ -369,16 +1014,36 @@
       "domain": [
         "domain:bft-group.ru",
         "domain:dreamjob.ru",
-        "domain:itms.ru"
+        "domain:itms.ru",
+        "domain:smartcaptcha.yandexcloud.net"
+      ]
+    },
+    {
+      "ruleTag": "izbirkom.ru",
+      "domain": [
+        "domain:izbirkom.ru"
       ]
     },
     {
       "ruleTag": "kinopoisk.ru",
       "domain": [
+        "domain:2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru",
+        "domain:2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru",
+        "domain:5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru",
+        "domain:8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru",
+        "domain:94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru",
+        "domain:ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru",
         "domain:banners.adfox.ru",
+        "domain:c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru",
+        "domain:c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru",
+        "domain:c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru",
         "domain:cs.ifedata.ru",
+        "domain:d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru",
+        "domain:dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru",
         "domain:dsp.mpartner.digital",
+        "domain:e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru",
         "domain:events.myweb3id.io",
+        "domain:ingest.monium.yandex",
         "domain:kinopoisk.ru",
         "domain:match.targetrtb.com",
         "domain:mitdmp.whiteboxdigital.ru",
@@ -392,9 +1057,35 @@
       ]
     },
     {
+      "ruleTag": "kp.ru",
+      "domain": [
+        "domain:image.sendsay.ru",
+        "domain:kp.ru",
+        "domain:s01.stc.yc.kpcdn.net",
+        "domain:s02.api.yc.kpcdn.net",
+        "domain:s09.stc.yc.kpcdn.net",
+        "domain:s10.stc.yc.kpcdn.net",
+        "domain:s11.stc.yc.kpcdn.net",
+        "domain:s12.stc.yc.kpcdn.net",
+        "domain:s13.stc.yc.kpcdn.net",
+        "domain:s14.stc.yc.kpcdn.net",
+        "domain:s15.stc.yc.kpcdn.net",
+        "domain:s16.stc.yc.kpcdn.net",
+        "domain:ssp.24smi.net",
+        "domain:stat.media",
+        "domain:target.smi2.net"
+      ]
+    },
+    {
       "ruleTag": "kremlin.ru",
       "domain": [
         "domain:kremlin.ru"
+      ]
+    },
+    {
+      "ruleTag": "ks.ekp.ucp.kaspersky-labs.com",
+      "domain": [
+        "domain:ks.ekp.ucp.kaspersky-labs.com"
       ]
     },
     {
@@ -409,6 +1100,133 @@
       "ruleTag": "landvps.ru",
       "domain": [
         "domain:landvps.ru"
+      ]
+    },
+    {
+      "ruleTag": "lapi-pari2.1cupis.ru",
+      "domain": [
+        "domain:lapi-pari2.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "lapi.1cupis.ru",
+      "domain": [
+        "domain:lapi.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "lenta.ru",
+      "domain": [
+        "domain:lenta.ru",
+        "domain:sentry-saas.rambler-co.ru"
+      ]
+    },
+    {
+      "ruleTag": "line-cr01-i.pb06e2-resources.com",
+      "domain": [
+        "domain:line-cr01-i.pb06e2-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "line-cv-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:line-cv-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "line-ddp61-i.pb06e2-resources.com",
+      "domain": [
+        "domain:line-ddp61-i.pb06e2-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "line-lb51-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:line-lb51-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "line-lb54-w.bk6bba-resources.com",
+      "domain": [
+        "domain:line-lb54-w.bk6bba-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "line-lb61-w.bk6bba-resources.com",
+      "domain": [
+        "domain:line-lb61-w.bk6bba-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "line-nx-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:line-nx-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "line-vk01-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:line-vk01-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "line-vk02-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:line-vk02-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "line-wl-i.pb06e2-resources.ru",
+      "domain": [
+        "domain:line-wl-i.pb06e2-resources.ru"
+      ]
+    },
+    {
+      "ruleTag": "line04w.bk6bba-resources.com",
+      "domain": [
+        "domain:line04w.bk6bba-resources.com"
+      ]
+    },
+    {
+      "ruleTag": "logs-gateway-prod.o3t.ru",
+      "domain": [
+        "domain:logs-gateway-prod.o3t.ru"
+      ]
+    },
+    {
+      "ruleTag": "m-44965.fp.kaspersky-labs.com",
+      "domain": [
+        "domain:m-44965.fp.kaspersky-labs.com"
+      ]
+    },
+    {
+      "ruleTag": "m-74721.fp.kaspersky-labs.com",
+      "domain": [
+        "domain:m-74721.fp.kaspersky-labs.com"
+      ]
+    },
+    {
+      "ruleTag": "m-81640.fp.kaspersky-labs.com",
+      "domain": [
+        "domain:m-81640.fp.kaspersky-labs.com"
+      ]
+    },
+    {
+      "ruleTag": "m-api.a.mts.ru",
+      "domain": [
+        "domain:m-api.a.mts.ru"
+      ]
+    },
+    {
+      "ruleTag": "magnit.org.ru",
+      "domain": [
+        "domain:magnit.org.ru"
+      ]
+    },
+    {
+      "ruleTag": "mail.kontur.ru",
+      "domain": [
+        "domain:mail.kontur.ru"
       ]
     },
     {
@@ -436,7 +1254,6 @@
         "domain:max.ru",
         "domain:megafon.ru",
         "domain:memstech.ru",
-        "domain:mts.ru",
         "domain:mvideo.ru",
         "domain:mws.ru",
         "domain:ok.ru",
@@ -451,16 +1268,86 @@
         "domain:vkusnoitochka.ru",
         "domain:vkusvill.ru",
         "domain:vtb.ru",
+        "full:mts.ru",
         "keyword:sberbank",
         "keyword:selectel",
-        "keyword:timeweb",
-        "keyword:yandex"
+        "keyword:timeweb"
+      ]
+    },
+    {
+      "ruleTag": "main-cdn.sbermegamarket.ru",
+      "domain": [
+        "domain:main-cdn.sbermegamarket.ru"
+      ]
+    },
+    {
+      "ruleTag": "maps.starline.ru",
+      "domain": [
+        "domain:maps.starline.ru"
+      ]
+    },
+    {
+      "ruleTag": "matomo.x5.ru",
+      "domain": [
+        "domain:matomo.x5.ru"
+      ]
+    },
+    {
+      "ruleTag": "medi.spb.ru",
+      "domain": [
+        "domain:medi.spb.ru"
+      ]
+    },
+    {
+      "ruleTag": "mediatoday.ru",
+      "domain": [
+        "domain:mediatoday.ru"
       ]
     },
     {
       "ruleTag": "memstech.ru",
       "domain": [
         "domain:b2b-mems.ru"
+      ]
+    },
+    {
+      "ruleTag": "metro.spb.ru",
+      "domain": [
+        "domain:metro.spb.ru"
+      ]
+    },
+    {
+      "ruleTag": "mirror.mts.ru",
+      "domain": [
+        "domain:mirror.mts.ru"
+      ]
+    },
+    {
+      "ruleTag": "mobile-builds.magnit.dev",
+      "domain": [
+        "domain:mobile-builds.magnit.dev"
+      ]
+    },
+    {
+      "ruleTag": "mobileapp.russianpost.ru",
+      "domain": [
+        "domain:mobileapp.russianpost.ru"
+      ]
+    },
+    {
+      "ruleTag": "mobileproxy.passport.yandex.fi",
+      "domain": [
+        "domain:mobileproxy.passport.yandex.fi"
+      ]
+    },
+    {
+      "ruleTag": "mos-kino.ru",
+      "domain": [
+        "domain:culturaltracking.ru",
+        "domain:mos-kino.ru",
+        "domain:static3.mos.ru",
+        "domain:stats.mos.ru",
+        "domain:www.mos.ru"
       ]
     },
     {
@@ -473,22 +1360,61 @@
       ]
     },
     {
+      "ruleTag": "motivtelecom.ru",
+      "domain": [
+        "domain:motivtelecom.ru"
+      ]
+    },
+    {
+      "ruleTag": "ms-edu.tatar.ru",
+      "domain": [
+        "domain:ms-edu.tatar.ru",
+        "domain:school.mos.ru"
+      ]
+    },
+    {
       "ruleTag": "mtsretail.ru",
       "domain": [
         "domain:mtsretail.ru"
       ]
     },
     {
+      "ruleTag": "multiqr.ru",
+      "domain": [
+        "domain:multiqr.ru"
+      ]
+    },
+    {
+      "ruleTag": "multiqrpay.ru",
+      "domain": [
+        "domain:multiqrpay.ru"
+      ]
+    },
+    {
+      "ruleTag": "music.mts.ru",
+      "domain": [
+        "domain:music.mts.ru"
+      ]
+    },
+    {
       "ruleTag": "mws.ru",
       "domain": [
+        "domain:05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru",
+        "domain:6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru",
+        "domain:8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru",
+        "domain:9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru",
         "domain:abdm.ru",
         "domain:admon.pro",
         "domain:afp.ai",
+        "domain:api.a.mts.ru",
         "domain:beeline.ru",
         "domain:bidderstack.com",
         "domain:bidvol.com",
+        "domain:c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru",
+        "domain:cr-frontend.weborama-tech.ru",
         "domain:digitalcaramel.com",
         "domain:dynotech.io",
+        "domain:e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru",
         "domain:getads.ru",
         "domain:getshop.tv",
         "domain:giftclick.ru",
@@ -499,10 +1425,35 @@
         "domain:new-programmatic.com",
         "domain:nitrortb.ru",
         "domain:onetarget.ru",
+        "domain:redirect-frontend.weborama-tech.ru",
         "domain:solta.io",
+        "domain:static.a.mts.ru",
+        "domain:tag.a.mts.ru",
         "domain:upravel.com",
-        "domain:weborama-tech.ru",
-        "domain:weborama.fr"
+        "domain:weborama.fr",
+        "full:weborama-tech.ru"
+      ]
+    },
+    {
+      "ruleTag": "my.games",
+      "domain": [
+        "domain:about-mg-static.prod-my.games",
+        "domain:c.delivery.consentmanager.net",
+        "domain:cdn.consentmanager.net",
+        "domain:my.games",
+        "domain:static-eu.prod-my.games"
+      ]
+    },
+    {
+      "ruleTag": "myip.ru",
+      "domain": [
+        "domain:myip.ru"
+      ]
+    },
+    {
+      "ruleTag": "mymts.apm-proxy.obs.mts.ru",
+      "domain": [
+        "domain:mymts.apm-proxy.obs.mts.ru"
       ]
     },
     {
@@ -517,6 +1468,12 @@
         "domain:nalog.ru",
         "domain:sputnik.ru",
         "domain:vashkontrol.ru"
+      ]
+    },
+    {
+      "ruleTag": "network-lc.ru",
+      "domain": [
+        "domain:network-lc.ru"
       ]
     },
     {
@@ -538,9 +1495,75 @@
       ]
     },
     {
+      "ruleTag": "ok158-1.vkuser.net",
+      "domain": [
+        "domain:ok158-1.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "ok158-2.vkuser.net",
+      "domain": [
+        "domain:ok158-2.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "ok36-2.vkuser.net",
+      "domain": [
+        "domain:ok36-2.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "okko-msk-cdp1.playfamily.ru",
+      "domain": [
+        "domain:okko-msk-cdp1.playfamily.ru"
+      ]
+    },
+    {
+      "ruleTag": "okko-msk-cdp6.playfamily.ru",
+      "domain": [
+        "domain:okko-msk-cdp6.playfamily.ru"
+      ]
+    },
+    {
+      "ruleTag": "okko-spb-cdp31.playfamily.ru",
+      "domain": [
+        "domain:okko-spb-cdp31.playfamily.ru"
+      ]
+    },
+    {
+      "ruleTag": "okko-spb-cdp32.playfamily.ru",
+      "domain": [
+        "domain:okko-spb-cdp32.playfamily.ru"
+      ]
+    },
+    {
       "ruleTag": "oneme.ru",
       "domain": [
         "domain:oneme.ru"
+      ]
+    },
+    {
+      "ruleTag": "online-content-20261011.obs.ru-moscow-1.hc.sbercloud.ru",
+      "domain": [
+        "domain:online-content-20261011.obs.ru-moscow-1.hc.sbercloud.ru"
+      ]
+    },
+    {
+      "ruleTag": "online.sbis.ru",
+      "domain": [
+        "domain:online.sbis.ru"
+      ]
+    },
+    {
+      "ruleTag": "otel-collector.lenta.tech",
+      "domain": [
+        "domain:otel-collector.lenta.tech"
+      ]
+    },
+    {
+      "ruleTag": "ott-mobile.onetwotrip.com",
+      "domain": [
+        "domain:ott-mobile.onetwotrip.com"
       ]
     },
     {
@@ -550,9 +1573,145 @@
       ]
     },
     {
+      "ruleTag": "p-static-pari2.1cupis.ru",
+      "domain": [
+        "domain:p-static-pari2.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "p-static.1cupis.ru",
+      "domain": [
+        "domain:p-static.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "pay.1cupis.ru",
+      "domain": [
+        "domain:pay.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "playground.ru",
+      "domain": [
+        "domain:adserver.gear-hub.ru",
+        "domain:cdn.advertronic.io",
+        "domain:cm.pxltag.com",
+        "domain:cs.agency2.ru",
+        "domain:dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru",
+        "domain:dsp.yadro.network",
+        "domain:exchange.cobra-code.ru",
+        "domain:ia.box",
+        "domain:klkmdsync.site",
+        "domain:playground.ru",
+        "domain:sp.q-bid.ru",
+        "domain:ssp.bestssp.com",
+        "domain:statistics.adsource.pro",
+        "domain:statistics.orbitatech.io",
+        "domain:statmedia.ru",
+        "domain:sync.adlook.online",
+        "domain:sync.odsp.net",
+        "domain:sync.rmdsp.ru",
+        "domain:sync.selfclick.pro",
+        "domain:sync.techdsp.ru",
+        "domain:sync.zentotem.net",
+        "domain:traffaret.com",
+        "domain:worker.sttsmntz.ru"
+      ]
+    },
+    {
+      "ruleTag": "pochta.ru",
+      "domain": [
+        "domain:campaign.manzanagroup.ru",
+        "domain:pochta.ru",
+        "domain:t.fabuza.ru",
+        "domain:uxr.is"
+      ]
+    },
+    {
+      "ruleTag": "pravo.ru",
+      "domain": [
+        "domain:facecast.net",
+        "domain:pravo.ru"
+      ]
+    },
+    {
+      "ruleTag": "prebid.a-mo.net",
+      "domain": [
+        "domain:prebid.a-mo.net"
+      ]
+    },
+    {
+      "ruleTag": "proapi-bis.1cupis.ru",
+      "domain": [
+        "domain:proapi-bis.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "proapi.1cupis.ru",
+      "domain": [
+        "domain:proapi.1cupis.ru"
+      ]
+    },
+    {
+      "ruleTag": "prod-mobapp.starline.ru",
+      "domain": [
+        "domain:prod-mobapp.starline.ru"
+      ]
+    },
+    {
+      "ruleTag": "profi.ru",
+      "domain": [
+        "domain:04xmhp.ru",
+        "domain:profi.ru"
+      ]
+    },
+    {
+      "ruleTag": "proxy.mob.maps.yandex-net.ru",
+      "domain": [
+        "domain:proxy.mob.maps.yandex-net.ru"
+      ]
+    },
+    {
       "ruleTag": "pushv2.devtek.ru",
       "domain": [
         "domain:pushv2.devtek.ru"
+      ]
+    },
+    {
+      "ruleTag": "pwa.bspb.ru",
+      "domain": [
+        "domain:pwa.bspb.ru"
+      ]
+    },
+    {
+      "ruleTag": "px316.telecid.ru",
+      "domain": [
+        "domain:px316.telecid.ru"
+      ]
+    },
+    {
+      "ruleTag": "px31637e427deb51d38.telecid.ru",
+      "domain": [
+        "domain:px31637e427deb51d38.telecid.ru"
+      ]
+    },
+    {
+      "ruleTag": "px316a5658fa0ed731c.telecid.ru",
+      "domain": [
+        "domain:px316a5658fa0ed731c.telecid.ru"
+      ]
+    },
+    {
+      "ruleTag": "px316ef71c50cade384.telecid.ru",
+      "domain": [
+        "domain:px316ef71c50cade384.telecid.ru"
+      ]
+    },
+    {
+      "ruleTag": "radar-map.ru",
+      "domain": [
+        "domain:cdn.adfinity.pro",
+        "domain:radar-map.ru"
       ]
     },
     {
@@ -562,10 +1721,151 @@
       ]
     },
     {
+      "ruleTag": "rbc.ru",
+      "domain": [
+        "domain:api.mave.digital",
+        "domain:cdn.mave.digital",
+        "domain:core.smartcallback.ru",
+        "domain:cstatic-ru-cv.weborama-tech.ru",
+        "domain:ctx.weborama-tech.ru",
+        "domain:ds-frontend.weborama-tech.ru",
+        "domain:js.hostingradio.ru",
+        "domain:meta.hostingradio.ru",
+        "domain:monitor.mave.digital",
+        "domain:pixel.adlooxtracking.ru",
+        "domain:player.mave.digital",
+        "domain:rbc.ru",
+        "domain:s.rbk.ru",
+        "domain:s0.rbk.ru",
+        "domain:wf-ru-frontend.weborama-tech.ru"
+      ]
+    },
+    {
       "ruleTag": "reg.ru",
       "domain": [
         "domain:flocktory.com",
         "domain:wavesend.ru"
+      ]
+    },
+    {
+      "ruleTag": "region-s.livecdn.ivi.ru",
+      "domain": [
+        "domain:region-s.livecdn.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "region.dfs.ivi.ru",
+      "domain": [
+        "domain:region.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "remote-mobile-config.studilka.ru",
+      "domain": [
+        "domain:remote-mobile-config.studilka.ru"
+      ]
+    },
+    {
+      "ruleTag": "remote.mts.ru",
+      "domain": [
+        "domain:remote.mts.ru"
+      ]
+    },
+    {
+      "ruleTag": "reso.ru",
+      "domain": [
+        "domain:reso.ru"
+      ]
+    },
+    {
+      "ruleTag": "ria.ru",
+      "domain": [
+        "domain:cdnn21.imgria.ru",
+        "domain:ria.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-301.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-301.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-3112.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-3112.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-3119.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-3119.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-3121.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-3121.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-3122.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-3122.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-3123.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-3123.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-3124.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-3124.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-370.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-370.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-371.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-371.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-393.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-393.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-3-399.rtbcdn.ru",
+      "domain": [
+        "domain:river-3-399.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-4-417.rtbcdn.ru",
+      "domain": [
+        "domain:river-4-417.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-4-427.rtbcdn.ru",
+      "domain": [
+        "domain:river-4-427.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "river-m9-rtk-350.rtbcdn.ru",
+      "domain": [
+        "domain:river-m9-rtk-350.rtbcdn.ru"
       ]
     },
     {
@@ -581,6 +1881,12 @@
       ]
     },
     {
+      "ruleTag": "ru-msk-2.store.cloud.mts.ru",
+      "domain": [
+        "domain:ru-msk-2.store.cloud.mts.ru"
+      ]
+    },
+    {
       "ruleTag": "rustore.ru",
       "domain": [
         "domain:rustore.ru"
@@ -593,6 +1899,7 @@
         "domain:cdn.uxfeedback.ru",
         "domain:rutube.ru",
         "domain:static.rutubelist.ru",
+        "domain:wcm.weborama-tech.ru",
         "domain:widget-api.uxfeedback.ru"
       ]
     },
@@ -617,8 +1924,93 @@
       ]
     },
     {
+      "ruleTag": "s02.upd.kaspersky.com",
+      "domain": [
+        "domain:s02.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s10.upd.kaspersky.com",
+      "domain": [
+        "domain:s10.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s11.upd.kaspersky.com",
+      "domain": [
+        "domain:s11.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s12.upd.kaspersky.com",
+      "domain": [
+        "domain:s12.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s13.upd.kaspersky.com",
+      "domain": [
+        "domain:s13.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s14.upd.kaspersky.com",
+      "domain": [
+        "domain:s14.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s15.upd.kaspersky.com",
+      "domain": [
+        "domain:s15.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s16.upd.kaspersky.com",
+      "domain": [
+        "domain:s16.upd.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "s3.dfs.ivi.ru",
+      "domain": [
+        "domain:s3.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "salam-kzn-tatt2-d152.rtbcdn.ru",
+      "domain": [
+        "domain:salam-kzn-tatt2-d152.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "salam-nsk-ntk-d200.rtbcdn.ru",
+      "domain": [
+        "domain:salam-nsk-ntk-d200.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "salam-spbsed-ihome2-d184.rtbcdn.ru",
+      "domain": [
+        "domain:salam-spbsed-ihome2-d184.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "salam-spbsed-sknt-d144.rtbcdn.ru",
+      "domain": [
+        "domain:salam-spbsed-sknt-d144.rtbcdn.ru"
+      ]
+    },
+    {
+      "ruleTag": "salam-yar-bln2-202.rtbcdn.ru",
+      "domain": [
+        "domain:salam-yar-bln2-202.rtbcdn.ru"
+      ]
+    },
+    {
       "ruleTag": "santa-secret.ru",
       "domain": [
+        "domain:4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru",
         "domain:a.adlook.tech",
         "domain:adv.widdimo.com",
         "domain:asr.openssp.ru",
@@ -648,6 +2040,65 @@
       ]
     },
     {
+      "ruleTag": "sender.hostkey.ru",
+      "domain": [
+        "domain:sender.hostkey.ru"
+      ]
+    },
+    {
+      "ruleTag": "sentry-edu.mos.ru",
+      "domain": [
+        "domain:sentry-edu.mos.ru"
+      ]
+    },
+    {
+      "ruleTag": "sentry-tech.cdek.tech",
+      "domain": [
+        "domain:sentry-tech.cdek.tech"
+      ]
+    },
+    {
+      "ruleTag": "sentry.lfstrm.tv",
+      "domain": [
+        "domain:sentry.lfstrm.tv"
+      ]
+    },
+    {
+      "ruleTag": "services.ucp.kaspersky-labs.com",
+      "domain": [
+        "domain:services.ucp.kaspersky-labs.com"
+      ]
+    },
+    {
+      "ruleTag": "smotreshka.ru",
+      "domain": [
+        "domain:smotreshka.ru",
+        "domain:smotreshka.sequoia-api.lfstrm.tv",
+        "domain:smotreshka.server-img.lfstrm.tv",
+        "domain:smotreshka.tv",
+        "domain:vss2-s3.vod-streams.m9.lfstrm.tv"
+      ]
+    },
+    {
+      "ruleTag": "solea-parent.dfs.ivi.ru",
+      "domain": [
+        "domain:solea-parent.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "spb.kassir.ru",
+      "domain": [
+        "domain:api.kassir.ru",
+        "domain:bk7mrqmox1.kameleoon-russia.com",
+        "domain:cdn.retailrocket.ru",
+        "domain:data.kameleoon-russia.com",
+        "domain:img.kassir.ru",
+        "domain:player.areels.ru",
+        "domain:spb.kassir.ru",
+        "domain:tracking.retailrocket.ru"
+      ]
+    },
+    {
       "ruleTag": "spb.megafon.ru",
       "domain": [
         "domain:popmechanic.ru"
@@ -657,8 +2108,94 @@
       "ruleTag": "spb.mts.ru",
       "domain": [
         "domain:hicloud.com",
+        "domain:identitystatic.mts.ru",
+        "domain:login.mts.ru",
         "domain:mtscdn.ru",
-        "domain:serving-sys.ru"
+        "domain:mtsopros.mts.ru",
+        "domain:pn.mts.ru",
+        "domain:qp-storage.media.mts.ru",
+        "domain:sb.mts.ru",
+        "domain:sentry.obs.mts.ru",
+        "domain:serving-sys.ru",
+        "domain:serving.a.mts.ru",
+        "domain:spb.mts.ru",
+        "domain:static.mts.ru"
+      ]
+    },
+    {
+      "ruleTag": "sprinthost.ru",
+      "domain": [
+        "domain:sprinthost.ru"
+      ]
+    },
+    {
+      "ruleTag": "stat.advideo.ru",
+      "domain": [
+        "domain:stat.advideo.ru"
+      ]
+    },
+    {
+      "ruleTag": "stat.okko.sport",
+      "domain": [
+        "domain:stat.okko.sport"
+      ]
+    },
+    {
+      "ruleTag": "stat.okko.tv",
+      "domain": [
+        "domain:stat.okko.tv"
+      ]
+    },
+    {
+      "ruleTag": "stat.playfamily.ru",
+      "domain": [
+        "domain:stat.playfamily.ru"
+      ]
+    },
+    {
+      "ruleTag": "stat2.okko.tv",
+      "domain": [
+        "domain:stat2.okko.tv"
+      ]
+    },
+    {
+      "ruleTag": "static.okko.tv",
+      "domain": [
+        "domain:static.okko.tv"
+      ]
+    },
+    {
+      "ruleTag": "static.onetwotrip.com",
+      "domain": [
+        "domain:static.onetwotrip.com"
+      ]
+    },
+    {
+      "ruleTag": "static.yoomoney.ru",
+      "domain": [
+        "domain:adservings.ru",
+        "domain:event-relay.yoomoney.ru",
+        "domain:stat.tildacdn.com",
+        "domain:static.tildacdn.com",
+        "full:yoomoney.ru"
+      ]
+    },
+    {
+      "ruleTag": "stcdn.business-online.ru",
+      "domain": [
+        "domain:stcdn.business-online.ru"
+      ]
+    },
+    {
+      "ruleTag": "storyboard.dfs.ivi.ru",
+      "domain": [
+        "domain:storyboard.dfs.ivi.ru"
+      ]
+    },
+    {
+      "ruleTag": "sync.a-mo.net",
+      "domain": [
+        "domain:sync.a-mo.net"
       ]
     },
     {
@@ -698,9 +2235,21 @@
       ]
     },
     {
+      "ruleTag": "tbank.global",
+      "domain": [
+        "domain:tbank.global"
+      ]
+    },
+    {
       "ruleTag": "tele2.ru",
       "domain": [
         "domain:tele2.ru"
+      ]
+    },
+    {
+      "ruleTag": "thumbs.dfs.ivi.ru",
+      "domain": [
+        "domain:thumbs.dfs.ivi.ru"
       ]
     },
     {
@@ -712,9 +2261,159 @@
       ]
     },
     {
+      "ruleTag": "timeweb.com",
+      "domain": [
+        "domain:api.carrotquest.app",
+        "domain:api.carrotquest.io",
+        "domain:cdn.carrotquest.app",
+        "domain:myreviews.dev"
+      ]
+    },
+    {
+      "ruleTag": "tr2.kaspersky.com",
+      "domain": [
+        "domain:tr2.kaspersky.com"
+      ]
+    },
+    {
+      "ruleTag": "tracker-api.vk-analytics.ru",
+      "domain": [
+        "domain:tracker-api.vk-analytics.ru"
+      ]
+    },
+    {
       "ruleTag": "tu-tu.ru",
       "domain": [
         "domain:tu-tu.ru"
+      ]
+    },
+    {
+      "ruleTag": "tutu.ru",
+      "domain": [
+        "domain:28yw0a.ru",
+        "domain:api.inappstory.ru",
+        "domain:cdn.bronevik.com",
+        "domain:cdn.inappstory.ru",
+        "domain:cdn.ostrovok.ru",
+        "domain:eventtrace.ru",
+        "domain:fleet-img.cdn.onlinefleet.io",
+        "domain:partner.mycarrental.ru",
+        "domain:rmetrics.ru",
+        "domain:tutu.ru"
+      ]
+    },
+    {
+      "ruleTag": "usw1-sync.a-mo.net",
+      "domain": [
+        "domain:usw1-sync.a-mo.net"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-h09.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-h09.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s02.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s02.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s03.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s03.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s09.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s09.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s10.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s10.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s11.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s11.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s13.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s13.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s14.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s14.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-android-s15.uss.2gis.com",
+      "domain": [
+        "domain:v4-android-s15.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-h13.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-h13.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s02.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s02.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s03.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s03.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s09.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s09.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s10.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s10.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s11.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s11.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s13.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s13.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s14.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s14.uss.2gis.com"
+      ]
+    },
+    {
+      "ruleTag": "v4-iphone-s15.uss.2gis.com",
+      "domain": [
+        "domain:v4-iphone-s15.uss.2gis.com"
       ]
     },
     {
@@ -725,15 +2424,131 @@
       ]
     },
     {
+      "ruleTag": "vk158-1.vkuser.net",
+      "domain": [
+        "domain:vk158-1.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "vk158-2.vkuser.net",
+      "domain": [
+        "domain:vk158-2.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "vk24-1.vkuser.net",
+      "domain": [
+        "domain:vk24-1.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "vk24-2.vkuser.net",
+      "domain": [
+        "domain:vk24-2.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "vk36-1.vkuser.net",
+      "domain": [
+        "domain:vk36-1.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "vk36-2.vkuser.net",
+      "domain": [
+        "domain:vk36-2.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "vk60-1.vkuser.net",
+      "domain": [
+        "domain:vk60-1.vkuser.net"
+      ]
+    },
+    {
+      "ruleTag": "vk60-2.vkuser.net",
+      "domain": [
+        "domain:vk60-2.vkuser.net"
+      ]
+    },
+    {
       "ruleTag": "vkusnoitochka.ru",
       "domain": [
         "domain:qsrapp.ru"
       ]
     },
     {
+      "ruleTag": "vss1-s3.vod-streams.m9.lfstrm.tv",
+      "domain": [
+        "domain:vss1-s3.vod-streams.m9.lfstrm.tv"
+      ]
+    },
+    {
+      "ruleTag": "wap.yandex.com",
+      "domain": [
+        "domain:yandex.com"
+      ]
+    },
+    {
+      "ruleTag": "web.click.avs.io",
+      "domain": [
+        "domain:web.click.avs.io"
+      ]
+    },
+    {
+      "ruleTag": "widget.kassir.ru",
+      "domain": [
+        "domain:widget.kassir.ru"
+      ]
+    },
+    {
       "ruleTag": "wildberries.ru",
       "domain": [
         "domain:wildberries.ru"
+      ]
+    },
+    {
+      "ruleTag": "wildberries.uz",
+      "domain": [
+        "domain:wildberries.uz"
+      ]
+    },
+    {
+      "ruleTag": "wink.ru",
+      "domain": [
+        "domain:cnt-lbrc-itv01.restream-media.net",
+        "domain:cnt-m7-itv04.restream-media.net",
+        "domain:images.restream-media.net",
+        "domain:rum-jobs.ngenix.net",
+        "domain:rum-static.ngenix.net",
+        "domain:rum.ngenix.net",
+        "domain:wink.ru"
+      ]
+    },
+    {
+      "ruleTag": "www.bki-ci.ru",
+      "domain": [
+        "domain:www.bki-ci.ru"
+      ]
+    },
+    {
+      "ruleTag": "www.onetwotrip.com",
+      "domain": [
+        "domain:af.otthyper.com",
+        "domain:sentry.twiket.com",
+        "domain:www.onetwotrip.com"
+      ]
+    },
+    {
+      "ruleTag": "www.startup.mts.ru",
+      "domain": [
+        "domain:www.startup.mts.ru"
+      ]
+    },
+    {
+      "ruleTag": "www.vkcloud.com",
+      "domain": [
+        "domain:www.vkcloud.com"
       ]
     },
     {
@@ -745,7 +2560,20 @@
     {
       "ruleTag": "ya.ru",
       "domain": [
+        "domain:9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru",
         "domain:ya.ru"
+      ]
+    },
+    {
+      "ruleTag": "yaklass.ru",
+      "domain": [
+        "domain:yaklass.ru"
+      ]
+    },
+    {
+      "ruleTag": "yandex.net",
+      "domain": [
+        "domain:yandex.net"
       ]
     },
     {
@@ -762,6 +2590,30 @@
       "ruleTag": "yango.com",
       "domain": [
         "domain:mc.yango.com"
+      ]
+    },
+    {
+      "ruleTag": "yaplakal.com",
+      "domain": [
+        "domain:dc.xoalt.com",
+        "domain:f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru",
+        "domain:geoip.xoalt.com",
+        "domain:r00.yaplakal.ru",
+        "domain:rtb.adbustr.com",
+        "domain:rtb.alfasense.com",
+        "domain:static.terratraf.com",
+        "domain:yapfiles.ru",
+        "domain:yaplakal.com"
+      ]
+    },
+    {
+      "ruleTag": "yclients.com",
+      "domain": [
+        "domain:m.cdn.yclients.ru",
+        "domain:neo.tildaapi.com",
+        "domain:tracks.yclients.ru",
+        "domain:www.yclients.ru",
+        "domain:yclients.com"
       ]
     },
     {
