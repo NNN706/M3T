@@ -1,13 +1,16 @@
 """Publish routing output on the selected branch without overwriting newer inputs."""
 import argparse
+import json
 import os
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 import tempfile
 
-LISTS = ['source/routing/sites.txt', 'source/routing/asn.txt', 'source/routing/domains.txt']
-INPUTS = ['source/routing/scripts/service_tags.py', 'source/routing/config/public_suffix_list.dat', 'source/routing/scripts/domain_coverage.cjs', 'source/routing/config/prefix-limits.txt', 'source/routing/scripts/prefix_limits.py', 'source/routing/state/dns-provenance.json', 'source/routing/scripts/build_routing.cjs', 'source/routing/config/manual.txt', 'source/routing/ip.txt', 'source/routing/scripts/exclusion_policy.py', 'source/routing/exclude.txt', 'source/routing/scripts/asn_routes.py', 'source/SubnetResolve.sh',
+LISTS = ['source/routing/sites.txt', 'source/routing/asn.txt', 'source/routing/domains.txt',
+         'source/routing/torrent.txt']
+INPUTS = ['source/routing/scripts/service_tags.py', 'source/routing/config/public_suffix_list.dat', 'source/routing/scripts/domain_coverage.cjs', 'source/routing/config/prefix-limits.txt', 'source/routing/scripts/prefix_limits.py', 'source/routing/state/dns-provenance.json', 'source/routing/scripts/build_routing.cjs', 'source/routing/config/manual.txt', 'source/routing/ip.txt', 'source/routing/torrent.txt', 'source/routing/scripts/exclusion_policy.py', 'source/routing/exclude.txt', 'source/routing/scripts/asn_routes.py', 'source/SubnetResolve.sh',
           'source/routing/scripts/update_routing.py', 'source/routing/generated/domains.json', 'source/routing/state/sources.json', 'source/routing/generated/IP.json']
 OUTPUT = 'source/routing/generated/IP.json'
 TEMPLATE = 'Templates/Routing-(RU-Direct)/routing-ru.json'
@@ -69,6 +72,20 @@ def publish_payloads(repo, base, payloads, inputs, message, *, build_routing=Fal
                         str(worktree / 'source/routing/domains.txt')
                         if (worktree / 'source/routing/domains.txt').is_file() else '-',
                     ], check=True)
+                    # compact-domains prefers ungrouped domain_observations; re-apply
+                    # safe CDN sibling collapse and PSL ruleTag grouping like IP.json.
+                    scripts = Path(__file__).resolve().parent
+                    if str(scripts) not in sys.path:
+                        sys.path.insert(0, str(scripts))
+                    from service_tags import finalize_domain_rules
+                    domains_path = worktree / 'source/routing/generated/domains.json'
+                    sources_path = worktree / 'source/routing/state/sources.json'
+                    excluded = []
+                    if sources_path.is_file():
+                        excluded = json.loads(sources_path.read_text()).get('excluded_domains') or []
+                    finalized = finalize_domain_rules(
+                        json.loads(domains_path.read_text()), excluded)
+                    domains_path.write_text(json.dumps(finalized, ensure_ascii=False, indent=2) + '\n')
                     subprocess.run([
                         'node', str(Path(__file__).with_name('build_routing.cjs')),
                         str(worktree / TEMPLATE), str(worktree / OUTPUT),

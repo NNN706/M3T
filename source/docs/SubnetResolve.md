@@ -83,6 +83,7 @@ Templates/Routing-(RU-Direct)/routing-ru.json одним коммитом. IP-п
 
 - [sites.txt](../routing/sites.txt) — сайты и домены для сбора.
 - [ip.txt](../routing/ip.txt) — ручные CIDR direct, включая legacy; ASN-исключения применяются.
+- [torrent.txt](../routing/torrent.txt) — IPv4 Dest `/32` torrentBlocked в DIRECT как `ruleTag: torrent` (IP-правила).
 - [domains.txt](../routing/domains.txt) — ручная основа общих доменных правил, включая группу main.
 - [asn.txt](../routing/asn.txt) — ASN для выгрузки анонсов.
 - [exclude.txt](../routing/exclude.txt) — исключённые ASN.

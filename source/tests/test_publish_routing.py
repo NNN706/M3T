@@ -19,7 +19,13 @@ with tempfile.TemporaryDirectory() as directory:
     git(repo,'config','user.name','Test');git(repo,'config','user.email','test@example.invalid')
     git(repo,'checkout','-b','test')
     for path in module.LISTS + module.INPUTS[:-1]:
-        target=repo/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text('# fixture: no manual domains\n' if path == 'source/routing/domains.txt' else 'initial\n')
+        target=repo/path;target.parent.mkdir(parents=True,exist_ok=True)
+        if path == 'source/routing/domains.txt':
+            target.write_text('# fixture: no manual domains\n')
+        elif path == 'source/routing/torrent.txt':
+            target.write_text('# fixture torrent Dest IPs\n203.0.113.9/32\n')
+        else:
+            target.write_text('initial\n')
     git(repo,'add','.');git(repo,'commit','-m','Initial');git(repo,'push','origin','test')
     base=git(repo,'rev-parse','HEAD')
     subprocess.run(['git','clone','--branch','test',str(remote),str(other)],check=True,capture_output=True)
@@ -140,7 +146,9 @@ with tempfile.TemporaryDirectory() as directory:
     compacted=module.publish(repo,payload,base,domains=domain_payload,sources=sources_payload,build_routing=True)
     git(other,'fetch','origin','test')
     compact=json.loads(git(other,'show',compacted+':source/routing/generated/domains.json'))
-    assert compact=={'rules':[observed['rules'][1]]}
+    # After compact, finalize regroups by PSL; online.vtb.ru / yandex collapse away under
+    # template parents, leaving unrelated.example under its registrable tag.
+    assert compact=={'rules':[{'ruleTag':'unrelated','domain':['domain:unrelated.example']}]}
     state=json.loads(git(other,'show',compacted+':source/routing/state/sources.json'))
     assert state['domain_observations']==observed
     git(other,'reset','--hard',compacted)
@@ -150,7 +158,12 @@ with tempfile.TemporaryDirectory() as directory:
     restored=module.publish(repo,payload,git(other,'rev-parse','HEAD'),domains=domain_payload,
                             sources=sources_payload,build_routing=True)
     git(other,'fetch','origin','test')
-    assert json.loads(git(other,'show',restored+':source/routing/generated/domains.json'))==observed
+    restored_domains=json.loads(git(other,'show',restored+':source/routing/generated/domains.json'))
+    assert restored_domains=={'rules':[
+        {'ruleTag':'unrelated','domain':['domain:unrelated.example']},
+        {'ruleTag':'vtb.ru','domain':['domain:online.vtb.ru']},
+        {'ruleTag':'yandex','domain':['domain:mc.yandex.ru']},
+    ]}
 
     # Latest manual text can change during a scan; publication uses the newest
     # rules without repeating discovery or overwriting the edited list.
@@ -163,8 +176,30 @@ with tempfile.TemporaryDirectory() as directory:
     git(other,'fetch','origin','test')
     compact=json.loads(git(other,'show',manual_result+':source/routing/generated/domains.json'))
     assert compact=={'rules':[
-        {'ruleTag':'main','domain':['domain:vtb.ru','keyword:yandex']},observed['rules'][1]]}
+        {'ruleTag':'main','domain':['domain:vtb.ru','keyword:yandex']},
+        {'ruleTag':'unrelated','domain':['domain:unrelated.example']}]}
     assert git(other,'show',manual_result+':source/routing/domains.txt')==manual_domains.read_text().strip()
+
+    # CDN siblings collapse to an intermediate parent; vkuser eTLD+1 stays exact.
+    git(other,'reset','--hard',manual_result)
+    template.write_text('{"routing":{"rules":[]}}')
+    manual_domains.write_text('# fixture: no manual domains\n')
+    git(other,'add','.');git(other,'commit','-m','Clear template parents and manual domains');git(other,'push')
+    sibling_obs={'rules':[
+        {'ruleTag':'20.img.avito.st','domain':['domain:20.img.avito.st']},
+        {'ruleTag':'30.img.avito.st','domain':['domain:30.img.avito.st']},
+        {'ruleTag':'1l-s2s.mail.ru','domain':['domain:ok9-14.vkuser.net','domain:ok9-6.vkuser.net']},
+    ]}
+    domain_payload.write_text(json.dumps(sibling_obs))
+    sources_payload.write_text(json.dumps({'rules':[],'domain_observations':sibling_obs}))
+    sibling_pub=module.publish(repo,payload,git(other,'rev-parse','HEAD'),domains=domain_payload,
+                               sources=sources_payload,build_routing=True)
+    git(other,'fetch','origin','test')
+    sibling_domains=json.loads(git(other,'show',sibling_pub+':source/routing/generated/domains.json'))
+    assert sibling_domains=={'rules':[
+        {'ruleTag':'avito.st','domain':['domain:img.avito.st']},
+        {'ruleTag':'mail.ru','domain':['domain:ok9-14.vkuser.net','domain:ok9-6.vkuser.net']},
+    ]}
 
     try:module.publish(repo,payload,changed,branch='unsupported')
     except ValueError:pass
