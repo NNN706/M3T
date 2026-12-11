@@ -65,9 +65,10 @@ IP.json теперь объединяется глобально между вс
 выбирается /15. В completeness.json отдельно перечисляются домены без
 префикса из-за исключений ASN и причины неполного DNS/BGP.
 
-Ручные CIDR задаются в `source/routing/ip.txt`, по одной подсети на строку.
+Ручные CIDR задаются в `source/routing/ip-manual.txt`, по одной подсети на строку.
 Разделы `#### Локальные подсети` и `#### Остальные подсети` помогают ориентироваться;
 ASN-исключения применяются к обоим разделам. Заголовки и комментарии `#` не влияют на маршрут.
+`source/routing/torrent.txt` — Dest /32 из torrentBlocked как ruleTag `torrent` (DIRECT, без ASN-исключений).
 
 Специальные разрешения поверх ASN-исключений задаются в `source/routing/config/manual.txt`:
 заголовок `#### ruleTag`, затем CIDR по одному на строку. Здесь сохраняются две разрешённые Amazon /24.
@@ -81,9 +82,11 @@ Templates/Routing-(RU-Direct)/routing-ru.json одним коммитом. IP-п
 
 Все списки для редактирования находятся в [routing](../routing/):
 
-- [sites.txt](../routing/sites.txt) — сайты и домены для сбора.
-- [ip.txt](../routing/ip.txt) — ручные CIDR direct, включая legacy; ASN-исключения применяются.
-- [domains.txt](../routing/domains.txt) — ручная основа общих доменных правил, включая группу main.
+- [sites.txt](../routing/sites.txt) — сайты для Chromium-сбора и DNS/BGP.
+- [domains.txt](../routing/domains.txt) — хосты без веб-интерфейса: только DNS/BGP, без Chromium.
+- [ip-manual.txt](../routing/ip-manual.txt) — ручные CIDR direct, включая legacy; ASN-исключения применяются.
+- [domains-manual.txt](../routing/domains-manual.txt) — ручная основа общих доменных правил, включая группу main.
+- [torrent.txt](../routing/torrent.txt) — Dest /32 torrentBlocked → ruleTag `torrent` DIRECT.
 - [asn.txt](../routing/asn.txt) — ASN для выгрузки анонсов.
 - [exclude.txt](../routing/exclude.txt) — исключённые ASN.
 - [asn-report-full.md](../routing/asn-report-full.md) — общий отчёт с подсетями и DNS-наблюдениями.
@@ -93,11 +96,11 @@ Templates/Routing-(RU-Direct)/routing-ru.json одним коммитом. IP-п
 адресные разрешения поверх ASN-исключений. Код сборки и публикации — в
 `routing/scripts/`, тесты — в `tests/`, проверки Xray — в `tests/xray/`.
 
-Изменения sites.txt, ip.txt, asn.txt, exclude.txt или config/manual.txt запускают Update в test.
-Пустые строки и комментарии `#` разрешены в ip.txt. Указывайте CIDR с корректным адресом сети.
+Изменения sites.txt, domains.txt, domains-manual.txt, ip-manual.txt, torrent.txt, asn.txt, exclude.txt или config/manual.txt запускают Update в test.
+Пустые строки и комментарии `#` разрешены в ip-manual.txt. Указывайте CIDR с корректным адресом сети.
 Краткий ASN-отчёт отдельным файлом больше не публикуется.
 
-Целиком покрытые сетями сервисов ручные CIDR удаляются из ip.txt и legacy в sources.json.
+Целиком покрытые сетями сервисов ручные CIDR удаляются из ip-manual.txt и legacy в sources.json.
 Частично покрытые блоки остаются целыми. Итоговый IP.json по-прежнему объединяется
 глобально без увеличения адресного покрытия; при выборе группы хранения сервис имеет
 приоритет над legacy. Точная принадлежность частей объединённой маски сохраняется
@@ -109,10 +112,10 @@ IPv4 сетей Hetzner ограничены наблюдавшимися /24 ч
 инкрементальном и ежедневном полном сборе. Широкий ASN не разворачивается
 целиком в набор /24. Изменение prefix-limits.txt автоматически запускает Update.
 
-Общие full:/domain:/keyword: задаются в routing/domains.txt по секциям #### ruleTag.
+Общие full:/domain:/keyword: задаются в routing/domains-manual.txt по секциям #### ruleTag.
 Update дописывает только непокрытые наблюдения, удаляет пустые группы и сохраняет
 полный явный список для DNS в sources.json → domain_observations. Доменные правила
-в routing-ru.json остаются комментариями. Изменения domains.txt запускают Update.
+в routing-ru.json остаются комментариями. Изменения domains-manual.txt и domains.txt запускают Update.
 
 ### Узлы и резервный DNS
 

@@ -62,7 +62,7 @@ with tempfile.TemporaryDirectory() as directory:
                               domains_output=tmp / 'domains.json', sources_output=tmp / 'sources.json',
                               output=tmp / 'IP.json', evidence=tmp / 'evidence',
                               prefix_limits=limits, prefix_limit_policy=PrefixLimits({24940: 24}, snapshot),
-                              previous_provenance=previous, manual_ips=tmp / 'ip.txt')
+                              previous_provenance=previous, manual_ips=tmp / 'ip-manual.txt')
     args.manual_ips.write_text('188.40.0.0/16\n')
     write_json(args.sources_output, {'rules': [{'ruleTag': '2ip.io', 'ip': ['188.40.0.0/16']}]})
     write_json(args.domains_output, {'rules': [{'ruleTag': '2ip.io', 'domain': ['domain:2ip.io']}]})
