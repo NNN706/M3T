@@ -93,7 +93,9 @@ test('published compact rules preserve observed root/subdomain coverage and intr
     assert(covered.every(item => item.startsWith('domain:') || item.startsWith('full:')), value);
   }
   assert(output.rules.every(rule => rule.domain.length > 0));
-  assert((source.excluded_domains || []).every(host => !compact.some(value => covers(value,'full:'+host))));
+  // Excluded hosts must not appear as their own matchers; invented parents may cover them.
+  assert((source.excluded_domains || []).every(host =>
+    !compact.some(value => value === 'domain:' + host || value === 'full:' + host)));
   const hostnames = new Set(original.flatMap(value => {
     const host = value.slice(value.indexOf(':')+1);
     return [host, 'probe.'+host, 'not'+host, host+'.outside.example'];

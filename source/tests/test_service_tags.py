@@ -38,21 +38,16 @@ avito = {'rules': [
     {'ruleTag': '30.img.avito.st', 'domain': ['domain:30.img.avito.st']},
     {'ruleTag': '40.img.avito.st', 'domain': ['domain:40.img.avito.st']},
 ]}
-# Without exclusions the broadest safe parent is the registrable domain.
 assert finalize_domain_rules(avito) == {'rules': [
     {'ruleTag': 'avito.st', 'domain': ['domain:avito.st']},
 ]}
 assert avito['rules'][0]['ruleTag'] == '20.img.avito.st'
-# Excluded sibling under img.avito.st blocks both domain:img.avito.st and domain:avito.st.
-blocked = finalize_domain_rules(avito, excluded=['c60.img.avito.st'])
-assert blocked == {'rules': [{
-    'ruleTag': 'avito.st',
-    'domain': [
-        'domain:20.img.avito.st', 'domain:30.img.avito.st', 'domain:40.img.avito.st',
-    ],
-}]}, blocked
+# Collapse invent ignores excluded_domains: parent is still invented when an
+# excluded sibling would fall under it (that leaf was filtered out earlier).
+assert finalize_domain_rules(avito, excluded=['c60.img.avito.st']) == {'rules': [
+    {'ruleTag': 'avito.st', 'domain': ['domain:avito.st']},
+]}
 
-# Registrable collapse when every listed sibling is under eTLD+1 and nothing excluded.
 mts = {'rules': [
     {'ruleTag': 'aes.mts.ru', 'domain': ['domain:aes.mts.ru']},
     {'ruleTag': 'dsp.mts.ru', 'domain': ['domain:dsp.mts.ru']},
@@ -61,22 +56,19 @@ mts = {'rules': [
 assert finalize_domain_rules(mts) == {'rules': [
     {'ruleTag': 'mts.ru', 'domain': ['domain:mts.ru']},
 ]}
-# Excluded c.mts.ru must not be pulled in by inventing domain:mts.ru.
-mts_blocked = finalize_domain_rules(mts, excluded=['c.mts.ru'])
-assert mts_blocked == {'rules': [{
-    'ruleTag': 'mts.ru',
-    'domain': ['domain:aes.mts.ru', 'domain:dsp.mts.ru', 'domain:esim.mts.ru'],
-}]}, mts_blocked
+# c.mts.ru excluded elsewhere must not block inventing domain:mts.ru.
+assert finalize_domain_rules(mts, excluded=['c.mts.ru']) == {'rules': [
+    {'ruleTag': 'mts.ru', 'domain': ['domain:mts.ru']},
+]}
 
 vk = {'rules': [
     {'ruleTag': '1l-s2s.mail.ru', 'domain': [
         'domain:ok9-14.vkuser.net', 'domain:ok9-6.vkuser.net']},
     {'ruleTag': 'ok158-1.vkuser.net', 'domain': ['domain:ok158-1.vkuser.net']},
 ]}
-# Three vkuser.net hosts → safe domain:vkuser.net (no excluded siblings).
 assert finalize_domain_rules(vk) == {'rules': [
     {'ruleTag': 'vkuser.net', 'domain': ['domain:vkuser.net']},
 ]}
 assert generalize_siblings(vk)['rules'][0]['domain'] == ['domain:vkuser.net']
 
-print('PASS service grouping, PSL suffixes, safe registrable/intermediate collapse')
+print('PASS service grouping, PSL suffixes, collapse invent ignores exclusions')

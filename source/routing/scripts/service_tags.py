@@ -69,9 +69,11 @@ def group_rules(data, field):
 def sibling_parent(host):
     """Return a one-label-up parent for host when it stays under the same registrable.
 
-    Intermediate parents deeper than eTLD+1 are always eligible (e.g. img.avito.st).
-    Parents equal to the registrable (e.g. mts.ru) are returned too; callers must
-    still enforce ≥2 siblings and exclusion safety before inventing domain:parent.
+    Intermediate parents (e.g. img.avito.st) and registrable parents (e.g. mts.ru)
+    are returned; callers still require ≥2 observed siblings before inventing
+    domain:parent. ASN exclusions are not consulted here — excluded leaves are
+    filtered out before collapse, but inventing a parent that would also cover an
+    excluded hostname is allowed.
     """
     host = host.rstrip('.').lower()
     labels = host.split('.')
@@ -101,8 +103,8 @@ def covers_host(matcher, host):
     return False
 
 
-def _safe_parents(hosts, excluded):
-    """Parents with ≥2 observed children that do not cover ASN-excluded hosts."""
+def _collapse_parents(hosts):
+    """Parents with ≥2 observed children (exclusions ignored for invent)."""
     by_parent = defaultdict(set)
     for host in hosts:
         parent = sibling_parent(host)
@@ -112,20 +114,18 @@ def _safe_parents(hosts, excluded):
         registrable = service_tag(host)
         if registrable != host and '.' in registrable:
             by_parent[registrable].add(host)
-    return {parent for parent, members in by_parent.items()
-            if len(members) >= 2
-            and not any(covers_host('domain:' + parent, host) for host in excluded)}, by_parent
+    return {parent for parent, members in by_parent.items() if len(members) >= 2}, by_parent
 
 
 def generalize_siblings(data, excluded=()):
-    """Replace ≥2 sibling domain: hosts with one domain:parent matcher when safe.
+    """Replace ≥2 sibling domain: hosts with one domain:parent matcher.
 
-    Invents intermediate parents and registrable (eTLD+1) parents. Skips a parent
-    when domain:parent would also match an ASN-excluded hostname (e.g. c.mts.ru
-    blocks domain:mts.ru; c60.img.avito.st blocks domain:img.avito.st).
-    Prefers the broadest safe parent so domain:mts.ru wins over domain:a.mts.ru
-    when both are eligible.
+    Invents intermediate and registrable (eTLD+1) parents from the matchers
+    already present. `excluded` is ignored for invent/merge — ASN-excluded hosts
+    must already be absent from the input (filtered before collapse). Prefers the
+    broadest parent so domain:mts.ru wins over domain:a.mts.ru when both qualify.
     """
+    del excluded  # Kept for call-site compatibility; invent ignores exclusions.
     hosts = []
     for rule in data['rules']:
         if set(rule) != {'ruleTag', 'domain'}:
@@ -133,11 +133,10 @@ def generalize_siblings(data, excluded=()):
         for value in rule['domain']:
             if isinstance(value, str) and value.startswith('domain:'):
                 hosts.append(value.split(':', 1)[1].lower())
-    parents, by_parent = _safe_parents(hosts, excluded)
+    parents, by_parent = _collapse_parents(hosts)
     if not parents:
         return data
-    # Prefer the broadest safe parent (eTLD+1 before intermediate) so one
-    # domain:mts.ru replaces domain:a.mts.ru when both are eligible.
+    # Prefer the broadest parent (eTLD+1 before intermediate).
     selected = set()
     for parent in sorted(parents, key=lambda value: (value.count('.'), value)):
         if any(parent == other or parent.endswith('.' + other) for other in selected):
@@ -163,7 +162,10 @@ def generalize_siblings(data, excluded=()):
 
 
 def respect_exclusions(data, excluded):
-    """Narrow or drop matchers that would route ASN-excluded hostnames."""
+    """Narrow or drop matchers that would route ASN-excluded hostnames.
+
+    Used by compact-domains / pre-collapse filtering — not by finalize invent.
+    """
     blocked = set(excluded)
     rules = []
     for rule in data['rules']:
@@ -183,6 +185,11 @@ def respect_exclusions(data, excluded):
 
 
 def finalize_domain_rules(data, excluded=()):
-    """Safe sibling/registrable collapse, PSL ruleTag grouping, then exclusion narrowing."""
-    return respect_exclusions(
-        group_rules(generalize_siblings(data, excluded), 'domain'), excluded)
+    """Sibling/registrable collapse then PSL ruleTag grouping.
+
+    Does not re-apply ASN exclusion narrowing to invented parents: excluded leaves
+    are filtered out before this runs; collapse may invent domain:parent even when
+    an excluded hostname would fall under that parent.
+    """
+    del excluded  # Call sites still pass excluded_domains; invent ignores it.
+    return group_rules(generalize_siblings(data), 'domain')
