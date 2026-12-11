@@ -19,7 +19,13 @@ with tempfile.TemporaryDirectory() as directory:
     git(repo,'config','user.name','Test');git(repo,'config','user.email','test@example.invalid')
     git(repo,'checkout','-b','test')
     for path in module.LISTS + module.INPUTS[:-1]:
-        target=repo/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text('# fixture: no manual domains\n' if path == 'source/routing/domains-manual.txt' else 'initial\n')
+        target=repo/path;target.parent.mkdir(parents=True,exist_ok=True)
+        if path == 'source/routing/domains-manual.txt':
+            target.write_text('# fixture: no manual domains\n')
+        elif path == 'source/routing/torrent.txt':
+            target.write_text('# fixture torrent Dest IPs\n203.0.113.9/32\n')
+        else:
+            target.write_text('initial\n')
     git(repo,'add','.');git(repo,'commit','-m','Initial');git(repo,'push','origin','test')
     base=git(repo,'rev-parse','HEAD')
     subprocess.run(['git','clone','--branch','test',str(remote),str(other)],check=True,capture_output=True)

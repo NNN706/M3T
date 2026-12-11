@@ -2,17 +2,36 @@ const fs = require('node:fs');
 const {isDeepStrictEqual} = require('node:util');
 const jsonc = require('../../tests/xray/node_modules/jsonc-parser');
 
+// Preferred balancer tags for rewriting source outboundTag "proxy".
+// Auto* Remnawave XRAY_JSON templates typically use "Balancer" (see Templates/Balancer);
+// "BalancerTCP" is kept as a legacy/explicit alias when present.
+const PREFERRED_BALANCER_TAGS = ['BalancerTCP', 'Balancer'];
+
+function resolveProxyTarget(template) {
+  const balancers = template.routing?.balancers || [];
+  const tags = balancers.map(b => b?.tag).filter(Boolean);
+  for (const preferred of PREFERRED_BALANCER_TAGS) {
+    if (tags.includes(preferred)) return {kind: 'balancer', tag: preferred};
+  }
+  if (tags.length === 1) return {kind: 'balancer', tag: tags[0]};
+  const outbounds = template.outbounds || [];
+  if (outbounds.some(o => o?.tag === 'proxy')) return {kind: 'outbound', tag: 'proxy'};
+  const listed = tags.length ? tags.join(', ') : '(none)';
+  throw Error('Target has no proxy balancer/outbound; balancers=[' + listed + ']');
+}
+
 function mergeTemplate(template, source) {
   const result = structuredClone(template);
   if (!source.dns || !Array.isArray(source.routing?.rules)) throw Error('Invalid source DNS/routing');
-  const balancers = template.routing?.balancers || [];
   const rules = structuredClone(source.routing.rules);
   if (rules.some(rule => rule.outboundTag === 'proxy')) {
-    if (!balancers.some(b => b.tag === 'BalancerTCP')) throw Error('Target has no BalancerTCP');
-    for (const rule of rules) {
-      if (rule.outboundTag === 'proxy') {
-        delete rule.outboundTag;
-        rule.balancerTag = 'BalancerTCP';
+    const target = resolveProxyTarget(template);
+    if (target.kind === 'balancer') {
+      for (const rule of rules) {
+        if (rule.outboundTag === 'proxy') {
+          delete rule.outboundTag;
+          rule.balancerTag = target.tag;
+        }
       }
     }
   }
@@ -56,7 +75,13 @@ async function main() {
     if (!isAutoTemplate(item)) continue;
     const current = await api('GET', '/' + item.uuid);
     if (!isAutoTemplate(current)) continue;
-    const updated = mergeTemplate(current.templateJson, source);
+    let updated;
+    try {
+      updated = mergeTemplate(current.templateJson, source);
+    } catch (error) {
+      const name = current.name || item.name || item.uuid;
+      throw Error(name + ': ' + error.message);
+    }
     if (!isDeepStrictEqual(updated, current.templateJson)) plans.push({current, updated});
   }
   console.log('JSON templates requiring update: ' + plans.length);
@@ -73,7 +98,7 @@ async function main() {
   }
   console.log(apply ? 'Panel sync completed' : 'Preview completed');
 }
-module.exports = {mergeTemplate, isAutoTemplate};
+module.exports = {mergeTemplate, isAutoTemplate, resolveProxyTarget, PREFERRED_BALANCER_TAGS};
 if (require.main === module) main().catch(error => {
   console.error(error.message);
   process.exitCode = 1;

@@ -1,9 +1,17 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const {mergeTemplate} = require('../../../routing/scripts/sync_panel.cjs');
+const {mergeTemplate, resolveProxyTarget} = require('../../../routing/scripts/sync_panel.cjs');
+
+const source = {
+  dns: {servers: ['1.1.1.1']},
+  routing: {rules: [
+    {outboundTag: 'proxy', domain: ['example.org']},
+    {outboundTag: 'direct', ip: ['1.1.1.1/32']},
+  ]},
+};
+
 test('sync changes only DNS and rules and converts proxy to BalancerTCP', () => {
   const target = {dns: {}, routing: {balancers: [{tag: 'BalancerTCP', selector: ['private']}], domainStrategy: 'AsIs', rules: []}, outbounds: [{tag: 'private'}], custom: true};
-  const source = {dns: {servers: ['1.1.1.1']}, routing: {rules: [{outboundTag: 'proxy', domain: ['example.org']}, {outboundTag: 'direct', ip: ['1.1.1.1/32']}]}};
   const result = mergeTemplate(target, source);
   assert.deepEqual(result.routing.balancers, target.routing.balancers);
   assert.deepEqual(result.outbounds, target.outbounds);
@@ -12,7 +20,42 @@ test('sync changes only DNS and rules and converts proxy to BalancerTCP', () => 
   assert.deepEqual(result.routing.rules[0], {balancerTag: 'BalancerTCP', domain: ['example.org']});
   assert.equal(result.routing.rules[1].outboundTag, 'direct');
   assert.deepEqual(mergeTemplate(result, source), result);
-  assert.throws(() => mergeTemplate({...target, routing: {}}, source), /BalancerTCP/);
+});
+
+test('maps proxy to Balancer when BalancerTCP is absent', () => {
+  const target = {dns: {}, routing: {balancers: [{tag: 'Balancer', selector: ['PROXY']}], rules: []}, outbounds: [{tag: 'direct'}]};
+  const result = mergeTemplate(target, source);
+  assert.deepEqual(result.routing.rules[0], {balancerTag: 'Balancer', domain: ['example.org']});
+  assert.equal(result.routing.rules[1].outboundTag, 'direct');
+  assert.equal(resolveProxyTarget(target).tag, 'Balancer');
+});
+
+test('maps proxy to the sole balancer tag when preferred names are absent', () => {
+  const target = {dns: {}, routing: {balancers: [{tag: 'Super_Balancer', selector: ['proxy']}], rules: []}, outbounds: [{tag: 'direct'}]};
+  const result = mergeTemplate(target, source);
+  assert.deepEqual(result.routing.rules[0], {balancerTag: 'Super_Balancer', domain: ['example.org']});
+});
+
+test('keeps outboundTag proxy when template has proxy outbound and no balancers', () => {
+  const target = {dns: {}, routing: {rules: []}, outbounds: [{tag: 'proxy'}, {tag: 'direct'}]};
+  const result = mergeTemplate(target, source);
+  assert.deepEqual(result.routing.rules[0], {outboundTag: 'proxy', domain: ['example.org']});
+  assert.equal(result.routing.rules[1].outboundTag, 'direct');
+});
+
+test('prefers BalancerTCP over Balancer when both exist', () => {
+  const target = {dns: {}, routing: {balancers: [{tag: 'Balancer'}, {tag: 'BalancerTCP'}], rules: []}, outbounds: []};
+  assert.equal(resolveProxyTarget(target).tag, 'BalancerTCP');
+  const result = mergeTemplate(target, source);
+  assert.equal(result.routing.rules[0].balancerTag, 'BalancerTCP');
+});
+
+test('errors with available balancer tags when proxy cannot be mapped', () => {
+  assert.throws(
+    () => mergeTemplate({dns: {}, routing: {balancers: [{tag: 'BalancerDS'}, {tag: 'BalancerYT'}], rules: []}, outbounds: [{tag: 'direct'}]}, source),
+    /balancers=\[BalancerDS, BalancerYT\]/,
+  );
+  assert.throws(() => mergeTemplate({dns: {}, routing: {}, outbounds: [{tag: 'direct'}]}, source), /balancers=\[\(none\)\]/);
 });
 
 test('only Auto-prefixed XRAY_JSON templates are eligible', () => {
