@@ -17,6 +17,8 @@ EXPORT_BASE = 'https://bgp.tools'
 USER_AGENT = 'M3T routing - https://github.com/NNN706/M3T'
 # A sanity check against tiny or partial exports. The sampled table has 1.5M rows.
 MIN_TABLE_ROWS = 1_000_000
+# Reuse downloaded table.jsonl for two days before refreshing from BGP.tools.
+TABLE_MAX_AGE = 172800
 
 
 def asn(value):
@@ -96,7 +98,7 @@ class BgpTable:
                 self.digest = fingerprint
             return {origin: self.snapshot[origin] for origin in origins if origin in self.snapshot}
 
-        return cached_export('table.jsonl', 7200, read)
+        return cached_export('table.jsonl', TABLE_MAX_AGE, read)
 
 
 def broadest_routes(routes, table):
@@ -144,7 +146,7 @@ def collect(explicit, observations, *, table=None):
     if origins:
         ids = {int(origin[2:]) for origin in origins}
         snapshot = (table.prefixes(ids) if table is not None else
-                    cached_export('table.jsonl', 7200, lambda path: table_prefixes(path, ids)))
+                    cached_export('table.jsonl', TABLE_MAX_AGE, lambda path: table_prefixes(path, ids)))
         unnamed = set(origins) - names.keys()
         if unnamed:
             try:

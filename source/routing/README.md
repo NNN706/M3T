@@ -6,12 +6,6 @@
 
 ### Группы сервисов (`ruleTag`)
 
-В итоговых IP- и доменных правилах поддомены объединяются под регистрируемым доменом: `lk.megafon.ru` и `spb.megafon.ru` → `megafon.ru`. Для государственных сервисов действует общая группа `gov.ru`. Public Suffix List хранится в `config/public_suffix_list.dat`, поэтому разные сайты в `co.uk` или `github.io` не смешиваются. Имена групп меняются по PSL; для доменов дополнительно безопасное сжатие CDN-соседей (см. ниже). Подсети и исходная привязка в `state/sources.json` сохраняются. ASN и ручные группы без доменных имён не переименовываются.
+В итоговых IP- и доменных правилах поддомены объединяются под регистрируемым доменом: `lk.megafon.ru` и `spb.megafon.ru` → `megafon.ru`. Для государственных сервисов действует общая группа `gov.ru`. Public Suffix List хранится в `config/public_suffix_list.dat`, поэтому разные сайты в `co.uk` или `github.io` не смешиваются. Меняются имена групп; для доменов дополнительно схлопываются sibling/registrable `domain:` родители (≥2 наблюдаемых хоста). ASN-исключённые имена отфильтровываются до схлопывания и не попадают в observations; invent parent при этом не смотрит на `excluded_domains`. Подсети и исходная привязка в `state/sources.json` сохраняются. ASN и ручные группы без доменных имён не переименовываются.
 
-### Сжатие соседних CDN-доменов
-
-Если в наблюдениях есть ≥2 `domain:`-хоста с CDN-подобной левой меткой (`20`, `c60`, `ok9-14`) и общим **промежуточным** родителем глубже eTLD+1 (`img.avito.st` под `avito.st`), они заменяются на один `domain:img.avito.st`. Родитель, совпадающий с регистрируемым доменом (`vkuser.net`), **не** обобщается автоматически — случайные `ok9-*.vkuser.net` остаются точными. Если `domain:parent` покрыл бы hostname из `excluded_domains`, сжатие для этого родителя пропускается (листья остаются). После `--compact-domains` публикация снова вызывает PSL-группировку ruleTag, как для IP.json. Ручные обобщения по-прежнему задаются в `domains.txt`.
-
-### torrent.txt → DIRECT (IP)
-
-`torrent.txt` — список IPv4 Dest `/32` из уведомлений torrentBlocked. Генератор включает их в `IP.json` под `ruleTag: torrent` с `outboundTag: direct` (не domain-матчеры). Формат строк как у `ip.txt`. Изменение файла запускает Update.
+`sites.txt` — Chromium + DNS. `domains.txt` — только DNS/BGP (без браузера). Ручные обобщения — `domains-manual.txt`; ручные CIDR — `ip-manual.txt`. `torrent.txt` — Dest `/32` torrentBlocked → `ruleTag: torrent` / DIRECT (IP, не domain).

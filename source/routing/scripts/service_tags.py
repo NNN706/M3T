@@ -1,7 +1,7 @@
 """Group presentation tags by registrable domain using the bundled PSL.
 
 Only tags change for IP grouping: matchers, address coverage and source attribution
-are preserved. Domain finalize may also invent safe intermediate parent matchers.
+are preserved. Domain finalize may also invent safe parent matchers.
 PSL source/license are recorded in config/public_suffix_list.dat.
 """
 from collections import defaultdict
@@ -11,8 +11,6 @@ from pathlib import Path
 import re
 
 PSL = Path(__file__).resolve().parent.parent / 'config/public_suffix_list.dat'
-# CDN-style leftmost labels: pure digits (20.img…) or digit-bearing tokens (c60, ok9-14).
-CDN_LABEL = re.compile(r'^(?:\d+|[a-z]*\d[a-z0-9-]*)$')
 
 @lru_cache(maxsize=1)
 def suffixes():
@@ -69,19 +67,19 @@ def group_rules(data, field):
 
 
 def sibling_parent(host):
-    """Return an intermediate CDN parent for host, or None when unsafe/ambiguous.
+    """Return a one-label-up parent for host when it stays under the same registrable.
 
-    Invents parents only when the immediate parent is deeper than the registrable
-    domain (e.g. img.avito.st under avito.st). Parents equal to the eTLD+1
-    (e.g. vkuser.net) are refused so incidental ok9-*.vkuser.net stay exact.
+    Intermediate parents (e.g. img.avito.st) and registrable parents (e.g. mts.ru)
+    are returned; callers still require ≥2 observed siblings before inventing
+    domain:parent. ASN exclusions are not consulted here — excluded leaves are
+    filtered out before collapse, but inventing a parent that would also cover an
+    excluded hostname is allowed.
     """
     host = host.rstrip('.').lower()
     labels = host.split('.')
-    if len(labels) < 3 or not CDN_LABEL.fullmatch(labels[0]):
+    if len(labels) < 3:
         return None
     parent = '.'.join(labels[1:])
-    if service_tag(host) == parent:
-        return None
     if service_tag(parent) != service_tag(host):
         return None
     return parent
@@ -105,11 +103,29 @@ def covers_host(matcher, host):
     return False
 
 
-def generalize_siblings(data, excluded=()):
-    """Replace ≥2 CDN-style sibling domain: hosts with one domain:parent matcher.
+def _collapse_parents(hosts):
+    """Parents with ≥2 observed children (exclusions ignored for invent)."""
+    by_parent = defaultdict(set)
+    for host in hosts:
+        parent = sibling_parent(host)
+        if parent:
+            by_parent[parent].add(host)
+        # Also consider collapsing directly to the registrable (eTLD+1 / gov.ru).
+        registrable = service_tag(host)
+        if registrable != host and '.' in registrable:
+            by_parent[registrable].add(host)
+    return {parent for parent, members in by_parent.items() if len(members) >= 2}, by_parent
 
-    Skips a parent when domain:parent would also match an ASN-excluded hostname.
+
+def generalize_siblings(data, excluded=()):
+    """Replace ≥2 sibling domain: hosts with one domain:parent matcher.
+
+    Invents intermediate and registrable (eTLD+1) parents from the matchers
+    already present. `excluded` is ignored for invent/merge — ASN-excluded hosts
+    must already be absent from the input (filtered before collapse). Prefers the
+    broadest parent so domain:mts.ru wins over domain:a.mts.ru when both qualify.
     """
+    del excluded  # Kept for call-site compatibility; invent ignores exclusions.
     hosts = []
     for rule in data['rules']:
         if set(rule) != {'ruleTag', 'domain'}:
@@ -117,17 +133,16 @@ def generalize_siblings(data, excluded=()):
         for value in rule['domain']:
             if isinstance(value, str) and value.startswith('domain:'):
                 hosts.append(value.split(':', 1)[1].lower())
-    by_parent = defaultdict(set)
-    for host in hosts:
-        parent = sibling_parent(host)
-        if parent:
-            by_parent[parent].add(host)
-    parents = {parent for parent, members in by_parent.items()
-               if len(members) >= 2
-               and not any(covers_host('domain:' + parent, host) for host in excluded)}
+    parents, by_parent = _collapse_parents(hosts)
     if not parents:
         return data
-    covered = {host for parent in parents for host in by_parent[parent]}
+    # Prefer the broadest parent (eTLD+1 before intermediate).
+    selected = set()
+    for parent in sorted(parents, key=lambda value: (value.count('.'), value)):
+        if any(parent == other or parent.endswith('.' + other) for other in selected):
+            continue
+        selected.add(parent)
+    covered = {host for parent in selected for host in by_parent[parent]}
     groups = defaultdict(set)
     for rule in data['rules']:
         tag = rule['ruleTag']
@@ -140,14 +155,17 @@ def generalize_siblings(data, excluded=()):
             if kind == 'domain' and host in covered:
                 continue
             groups[tag].add(f'{kind}:{host}' if kind in ('domain', 'full', 'keyword') else value)
-    for parent in parents:
+    for parent in selected:
         groups[service_tag(parent)].add('domain:' + parent)
     return {'rules': [{'ruleTag': tag, 'domain': sorted(values)}
                       for tag, values in sorted(groups.items()) if values]}
 
 
 def respect_exclusions(data, excluded):
-    """Narrow or drop matchers that would route ASN-excluded hostnames."""
+    """Narrow or drop matchers that would route ASN-excluded hostnames.
+
+    Used by compact-domains / pre-collapse filtering — not by finalize invent.
+    """
     blocked = set(excluded)
     rules = []
     for rule in data['rules']:
@@ -167,6 +185,11 @@ def respect_exclusions(data, excluded):
 
 
 def finalize_domain_rules(data, excluded=()):
-    """Safe CDN sibling collapse, PSL ruleTag grouping, then exclusion narrowing."""
-    return respect_exclusions(
-        group_rules(generalize_siblings(data, excluded), 'domain'), excluded)
+    """Sibling/registrable collapse then PSL ruleTag grouping.
+
+    Does not re-apply ASN exclusion narrowing to invented parents: excluded leaves
+    are filtered out before this runs; collapse may invent domain:parent even when
+    an excluded hostname would fall under that parent.
+    """
+    del excluded  # Call sites still pass excluded_domains; invent ignores it.
+    return group_rules(generalize_siblings(data), 'domain')

@@ -19,7 +19,7 @@ from urllib.parse import urlsplit
 
 
 def load_cidr_file(path, label):
-    """Parse one CIDR per line; blank lines and # comments are ignored (ip.txt style)."""
+    """Parse one CIDR per line; blank lines and # comments are ignored (ip-manual.txt style)."""
     prefixes = []
     for line_number, line in enumerate(path.read_text().splitlines(), 1):
         value = line.split('#', 1)[0].strip()
@@ -221,27 +221,33 @@ def routing_fingerprint(paths):
             for name, path in paths.items()}
 
 
-def incremental_update(args, entries, explicit, collect, exclusion=None, *, table=None):
-    """Workflow mode. Append verified discoveries to the published baseline."""
+def incremental_update(args, entries, explicit, collect, exclusion=None, *, table=None, dns_entries=None):
+    """Workflow mode. Append verified discoveries to the published baseline.
+
+    `entries` come from sites.txt and go through Chromium discovery.
+    `dns_entries` come from domains.txt and are DNS/BGP only (no Chromium).
+    """
     resume = getattr(args, 'resume', None)
     full_refresh = getattr(args, 'full_refresh', False)
+    dns_entries = list(dns_entries or [])
     # Share the scan budget with Chromium and reserve time for ASN export and
     # writing partial results before the workflow's hard timeout.
     deadline = time.monotonic() + (13800 if full_refresh else 5400)
     outputs = {'IP.json': args.output, 'domains.json': args.domains_output, 'sources.json': args.sources_output}
-    invalid = sorted(host for host, _ in entries if len(host) > 253 or '.' not in host
+    invalid = sorted(host for host, _ in entries + dns_entries if len(host) > 253 or '.' not in host
                      or not all(re.fullmatch(r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?', label)
                                 for label in host.split('.')))
     for host in invalid:
-        print(f'Некорректное DNS-имя в sites.txt: {host!r}. Остальные записи будут обработаны.', file=sys.stderr)
+        print(f'Некорректное DNS-имя в sites.txt/domains.txt: {host!r}. Остальные записи будут обработаны.', file=sys.stderr)
     entries = [(host, url) for host, url in entries if host not in invalid]
+    dns_entries = [(host, url) for host, url in dns_entries if host not in invalid]
     manual_path = getattr(args, 'manual_rules', None)
     manual_ips = getattr(args, 'manual_ips', None)
     limits = getattr(args, 'prefix_limit_policy', None)
     previous_provenance = getattr(args, 'previous_provenance', None)
     raw_manual_ips = []
     if manual_ips is not None:
-        outputs['ip.txt'] = manual_ips
+        outputs['ip-manual.txt'] = manual_ips
     manual = {'rules': []}
     if manual_path is not None and manual_path.is_file():
         if manual_path.suffix == '.json':
@@ -267,9 +273,9 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
                         raise ValueError(f'{manual_path.name}, строка {line_number}: некорректная подсеть {value!r}') from error
             manual = {'rules': [{'ruleTag': tag, 'ip': values} for tag, values in sorted(groups.items())]}
     if manual_ips is not None and manual_ips.is_file():
-        prefixes = load_cidr_file(manual_ips, 'ip.txt')
+        prefixes = load_cidr_file(manual_ips, 'ip-manual.txt')
         if any(rule['ruleTag'] == 'legacy' for rule in manual['rules']):
-            raise ValueError('Группа legacy задаётся только в ip.txt, удалите её из config/manual.txt')
+            raise ValueError('Группа legacy задаётся только в ip-manual.txt, удалите её из config/manual.txt')
         raw_manual_ips = prefixes
         manual['rules'].append({'ruleTag': 'legacy', 'ip': prefixes, 'respect_exclusions': True})
     torrent_ips = getattr(args, 'torrent_ips', None)
@@ -300,8 +306,11 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
             **outputs, 'scanner': args.scanner,
             **({'sites': args.sites, 'asn_file': args.asn_file or args.sites.with_name('asn.txt')}
                if hasattr(args, 'sites') else {}),
+            **({'domain_seeds': args.domain_seeds}
+               if getattr(args, 'domain_seeds', None) is not None else {}),
         }),
         'sites': [list(entry) for entry in entries],
+        'domain_seeds': [list(entry) for entry in dns_entries],
         'asns': sorted(explicit),
     }
     if manual_path is not None:
@@ -335,7 +344,7 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
             raise RuntimeError('В артефакте нет checkpoint.json. Этот запуск нельзя продолжить автоматически.')
         saved = json.loads((resume / 'checkpoint.json').read_text())
         changed = [name for name, digest in manifest['inputs'].items()
-                   if name not in ('sites', 'asn_file') and saved.get('inputs', {}).get(name) != digest]
+                   if name not in ('sites', 'asn_file', 'domain_seeds') and saved.get('inputs', {}).get(name) != digest]
         if (saved.get('version') != manifest['version'] or changed
                 or saved.get('full_refresh', False) != full_refresh):
             detail = ', '.join(changed) or 'версия формата'
@@ -379,6 +388,7 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
         exclusion and set(previous_sources.get('excluded_asns', [])) == excluded_asns
     ) else set()
     discovery = {'domains': [], 'pages': [], 'complete': True}
+    # Chromium only for sites.txt; domains.txt seeds skip the browser entirely.
     browser_entries = entries
     flags = ['-v'] if args.verbose else []
     if resume and (resume / 'discovery.json').is_file():
@@ -409,8 +419,11 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
             discovery['complete'] = False
     discovery['complete'] = discovery['complete'] and all(not page['errors'] for page in discovery['pages'])
     discovery['domains'] = sorted({host for host, _ in entries} |
+                                  {host for host, _ in dns_entries} |
                                   {host for page in discovery['pages'] for host in page['domains']})
-    tags = {host for host, _ in entries}
+    if dns_entries:
+        print(f'DNS-only domains.txt: семян {len(dns_entries)} (без Chromium).', flush=True)
+    tags = {host for host, _ in entries} | {host for host, _ in dns_entries}
     candidates = {
         host: {host} | {name for matcher in domain_groups.get(host, ())
                         if not full_refresh and (name := matcher.split(':', 1)[1]) in retry_names}
@@ -421,7 +434,7 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
         for error in page['errors']:
             message = error.removesuffix('; домен будет проверен через DNS/BGP')
             print(f"[{page['site']}] {message}", file=sys.stderr)
-    discovered = set().union(*candidates.values())
+    discovered = set().union(*candidates.values()) if candidates else set()
     pending = sorted(discovered | known) if full_refresh else sorted(
         host for host in discovered if host in retry_names or host not in known | previous_excluded
     )
@@ -679,13 +692,20 @@ def main():
     if args.resume and (not args.incremental or not args.evidence):
         parser.error('--resume requires --incremental and --evidence')
     args.manual_rules = args.sites.parent / 'config/manual.txt'
-    args.manual_ips = args.sites.with_name('ip.txt')
+    args.manual_ips = args.sites.with_name('ip-manual.txt')
     args.torrent_ips = args.sites.with_name('torrent.txt')
+    args.domain_seeds = args.sites.with_name('domains.txt')
     args.prefix_limits = args.sites.parent / 'config/prefix-limits.txt'
     args.previous_provenance = args.sites.parent / 'state/dns-provenance.json'
     entries = services(args.sites, asn)
     explicit = {tag for tag, _ in entries if asn(tag)}
     entries = [(tag, value) for tag, value in entries if not asn(tag)]
+    site_hosts = {host for host, _ in entries}
+    dns_entries = []
+    if args.domain_seeds.is_file():
+        # Plain host/URL list: resolve via DNS/BGP only; never open Chromium.
+        dns_entries = [(host, value) for host, value in services(args.domain_seeds)
+                       if host not in site_hosts]
     asn_file = args.asn_file or args.sites.with_name('asn.txt')
     if asn_file.exists() or args.asn_file:
         for tag, value in services(asn_file, asn):
@@ -695,7 +715,7 @@ def main():
             if not origin:
                 raise ValueError(f'Invalid ASN entry: {value}')
             explicit.add(origin)
-    if not entries and not explicit:
+    if not entries and not explicit and not dns_entries:
         raise ValueError('No domains or ASNs configured')
     if args.sources_output is None:
         args.sources_output = (root / 'state/sources.json' if args.output == root / 'generated/IP.json'
@@ -722,7 +742,8 @@ def main():
                 parser.exit(1, f'Исключения ASN: не удалось загрузить ASN и префиксы. '
                                f'Сбор и публикация не запущены. {error}\n')
         incremental_update(args, entries, explicit,
-                           lambda explicit, observed: collect(explicit, observed, table=table), policy, table=table)
+                           lambda explicit, observed: collect(explicit, observed, table=table), policy,
+                           table=table, dns_entries=dns_entries)
         return
     with tempfile.TemporaryDirectory(prefix='routing-bgp-') as directory:
         metadata = Path(directory) / 'observations.json'

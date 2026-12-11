@@ -22,8 +22,9 @@ on:
       - 'source/routing/exclude.txt'
       - 'source/routing/config/manual.txt'
       - 'source/routing/domains.txt'
+      - 'source/routing/domains-manual.txt'
       - 'source/routing/config/prefix-limits.txt'
-      - 'source/routing/ip.txt'
+      - 'source/routing/ip-manual.txt'
       - 'source/routing/torrent.txt'
 permissions:
   contents: write
@@ -123,7 +124,8 @@ jobs:
           python3 source/tests/test_publish_routing.py
           python3 source/tests/test_prefix_limits.py
           python3 source/tests/test_routing_report.py
-          node --test source/tests/xray/test/routing.test.cjs source/tests/xray/test/domain-coverage.test.cjs
+          python3 source/tests/test_torrent_ips.py
+          node --test source/tests/xray/test/routing.test.cjs source/tests/xray/test/domain-coverage.test.cjs source/tests/xray/test/torrent.test.cjs
       - name: Scan sites and compact prefixes
         shell: bash
         env:
@@ -162,7 +164,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 source/routing/scripts/publish_routing.py --branch "$GITHUB_REF_NAME" --base "$(git rev-parse HEAD)" --output "$ROUTING_EVIDENCE/IP.json" --domains "$ROUTING_EVIDENCE/domains.json" --sources "$ROUTING_EVIDENCE/sources.json" --build-routing --manual-ips "$ROUTING_EVIDENCE/ip.txt"
+          python3 source/routing/scripts/publish_routing.py --branch "$GITHUB_REF_NAME" --base "$(git rev-parse HEAD)" --output "$ROUTING_EVIDENCE/IP.json" --domains "$ROUTING_EVIDENCE/domains.json" --sources "$ROUTING_EVIDENCE/sources.json" --build-routing --manual-ips "$ROUTING_EVIDENCE/ip-manual.txt"
 
       - name: Show published routing rules
         shell: bash

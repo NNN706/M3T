@@ -28,8 +28,10 @@ for field, values in [('ip', ['85.143.124.0/22', '85.143.160.0/21']),
 
 assert sibling_parent('20.img.avito.st') == 'img.avito.st'
 assert sibling_parent('c60.img.avito.st') == 'img.avito.st'
-assert sibling_parent('ok9-14.vkuser.net') is None
-assert sibling_parent('img.avito.st') is None
+assert sibling_parent('aes.mts.ru') == 'mts.ru'
+assert sibling_parent('ok9-14.vkuser.net') == 'vkuser.net'
+assert sibling_parent('img.avito.st') == 'avito.st'
+assert sibling_parent('mts.ru') is None
 
 avito = {'rules': [
     {'ruleTag': '20.img.avito.st', 'domain': ['domain:20.img.avito.st']},
@@ -37,17 +39,27 @@ avito = {'rules': [
     {'ruleTag': '40.img.avito.st', 'domain': ['domain:40.img.avito.st']},
 ]}
 assert finalize_domain_rules(avito) == {'rules': [
-    {'ruleTag': 'avito.st', 'domain': ['domain:img.avito.st']},
+    {'ruleTag': 'avito.st', 'domain': ['domain:avito.st']},
 ]}
 assert avito['rules'][0]['ruleTag'] == '20.img.avito.st'
-# Excluded sibling under the same parent blocks inventing domain:img.avito.st.
-blocked = finalize_domain_rules(avito, excluded=['c60.img.avito.st'])
-assert blocked == {'rules': [{
-    'ruleTag': 'avito.st',
-    'domain': [
-        'domain:20.img.avito.st', 'domain:30.img.avito.st', 'domain:40.img.avito.st',
-    ],
-}]}, blocked
+# Collapse invent ignores excluded_domains: parent is still invented when an
+# excluded sibling would fall under it (that leaf was filtered out earlier).
+assert finalize_domain_rules(avito, excluded=['c60.img.avito.st']) == {'rules': [
+    {'ruleTag': 'avito.st', 'domain': ['domain:avito.st']},
+]}
+
+mts = {'rules': [
+    {'ruleTag': 'aes.mts.ru', 'domain': ['domain:aes.mts.ru']},
+    {'ruleTag': 'dsp.mts.ru', 'domain': ['domain:dsp.mts.ru']},
+    {'ruleTag': 'esim.mts.ru', 'domain': ['domain:esim.mts.ru']},
+]}
+assert finalize_domain_rules(mts) == {'rules': [
+    {'ruleTag': 'mts.ru', 'domain': ['domain:mts.ru']},
+]}
+# c.mts.ru excluded elsewhere must not block inventing domain:mts.ru.
+assert finalize_domain_rules(mts, excluded=['c.mts.ru']) == {'rules': [
+    {'ruleTag': 'mts.ru', 'domain': ['domain:mts.ru']},
+]}
 
 vk = {'rules': [
     {'ruleTag': '1l-s2s.mail.ru', 'domain': [
@@ -55,11 +67,8 @@ vk = {'rules': [
     {'ruleTag': 'ok158-1.vkuser.net', 'domain': ['domain:ok158-1.vkuser.net']},
 ]}
 assert finalize_domain_rules(vk) == {'rules': [
-    {'ruleTag': 'mail.ru', 'domain': [
-        'domain:ok9-14.vkuser.net', 'domain:ok9-6.vkuser.net']},
-    {'ruleTag': 'vkuser.net', 'domain': ['domain:ok158-1.vkuser.net']},
+    {'ruleTag': 'vkuser.net', 'domain': ['domain:vkuser.net']},
 ]}
-assert generalize_siblings(vk)['rules'][0]['domain'] == [
-    'domain:ok9-14.vkuser.net', 'domain:ok9-6.vkuser.net']
+assert generalize_siblings(vk)['rules'][0]['domain'] == ['domain:vkuser.net']
 
-print('PASS service grouping, PSL suffixes, CDN sibling collapse, vkuser non-broadening')
+print('PASS service grouping, PSL suffixes, collapse invent ignores exclusions')

@@ -69,7 +69,7 @@ test('published compact rules preserve observed root/subdomain coverage and intr
   const source = JSON.parse(fs.readFileSync(path.join(root, 'source/routing/state/sources.json')));
   const output = JSON.parse(fs.readFileSync(path.join(root, 'source/routing/generated/domains.json')));
   const template = jsonc.parse(fs.readFileSync(path.join(root, 'Templates/Routing-(RU-Direct)/routing-ru.json'),'utf8'));
-  const manual = readManual(fs.readFileSync(path.join(root, 'source/routing/domains.txt'),'utf8'));
+  const manual = readManual(fs.readFileSync(path.join(root, 'source/routing/domains-manual.txt'),'utf8'));
   const original = respectExclusions([...source.domain_observations.rules,...manual.rules], source.excluded_domains || []).flatMap(rule => rule.domain);
   const compact = output.rules.flatMap(rule => rule.domain);
   const active = activeMatchers(template.routing.rules);
@@ -79,8 +79,8 @@ test('published compact rules preserve observed root/subdomain coverage and intr
     if (kind === 'domain') return host === text || host.endsWith('.'+text);
     return kind === 'keyword' && host.includes(text);
   };
-  // Compact may invent safe CDN parents (domain:img.avito.st); those must only
-  // cover hosts already matched by observations/manual, never broaden outside.
+  // Compact/finalize may invent safe parents (domain:mts.ru, domain:img.avito.st);
+  // those must only cover hosts already matched by observations/manual.
   for (const value of compact) {
     if (original.includes(value)) continue;
     assert.equal(value.slice(0, value.indexOf(':')), 'domain', value);
@@ -93,7 +93,9 @@ test('published compact rules preserve observed root/subdomain coverage and intr
     assert(covered.every(item => item.startsWith('domain:') || item.startsWith('full:')), value);
   }
   assert(output.rules.every(rule => rule.domain.length > 0));
-  assert((source.excluded_domains || []).every(host => !compact.some(value => covers(value,'full:'+host))));
+  // Excluded hosts must not appear as their own matchers; invented parents may cover them.
+  assert((source.excluded_domains || []).every(host =>
+    !compact.some(value => value === 'domain:' + host || value === 'full:' + host)));
   const hostnames = new Set(original.flatMap(value => {
     const host = value.slice(value.indexOf(':')+1);
     return [host, 'probe.'+host, 'not'+host, host+'.outside.example'];
@@ -101,8 +103,6 @@ test('published compact rules preserve observed root/subdomain coverage and intr
   for (const host of hostnames) {
     const before = [...original, ...active].some(value => match(value, host));
     const after = [...compact, ...active].some(value => match(value, host));
-    // Never lose previously matched hosts; invented CDN parents may newly match
-    // other labels under the same intermediate parent (e.g. dfs.ivi.ru).
     if (before) assert.equal(after, true, host);
     if (after && !before) {
       assert(compact.some(value => {
@@ -131,7 +131,7 @@ test('manual domains text preserves groups and validates headers and matcher typ
     {ruleTag:'other',domain:['full:example.org']},
   ]});
   for (const text of ['domain:vtb.ru','#### main\nregexp:.*','#### main\nkeyword:', '#### main\n#### main']) {
-    assert.throws(()=>readManual(text),/domains.txt:/);
+    assert.throws(()=>readManual(text),/domains-manual.txt:/);
   }
 });
 

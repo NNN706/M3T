@@ -9,14 +9,15 @@ import sys
 import tempfile
 
 LISTS = ['source/routing/sites.txt', 'source/routing/asn.txt', 'source/routing/domains.txt',
-         'source/routing/torrent.txt']
-INPUTS = ['source/routing/scripts/service_tags.py', 'source/routing/config/public_suffix_list.dat', 'source/routing/scripts/domain_coverage.cjs', 'source/routing/config/prefix-limits.txt', 'source/routing/scripts/prefix_limits.py', 'source/routing/state/dns-provenance.json', 'source/routing/scripts/build_routing.cjs', 'source/routing/config/manual.txt', 'source/routing/ip.txt', 'source/routing/torrent.txt', 'source/routing/scripts/exclusion_policy.py', 'source/routing/exclude.txt', 'source/routing/scripts/asn_routes.py', 'source/SubnetResolve.sh',
+         'source/routing/domains-manual.txt', 'source/routing/torrent.txt']
+INPUTS = ['source/routing/scripts/service_tags.py', 'source/routing/config/public_suffix_list.dat', 'source/routing/scripts/domain_coverage.cjs', 'source/routing/config/prefix-limits.txt', 'source/routing/scripts/prefix_limits.py', 'source/routing/state/dns-provenance.json', 'source/routing/scripts/build_routing.cjs', 'source/routing/config/manual.txt', 'source/routing/ip-manual.txt', 'source/routing/torrent.txt', 'source/routing/scripts/exclusion_policy.py', 'source/routing/exclude.txt', 'source/routing/scripts/asn_routes.py', 'source/SubnetResolve.sh',
           'source/routing/scripts/update_routing.py', 'source/routing/generated/domains.json', 'source/routing/state/sources.json', 'source/routing/generated/IP.json']
 OUTPUT = 'source/routing/generated/IP.json'
 TEMPLATE = 'Templates/Routing-(RU-Direct)/routing-ru.json'
 REPORT = 'source/routing/asn-report-full.md'
 REPORT_README = 'source/readme.md'
 PROVENANCE = 'source/routing/state/dns-provenance.json'
+MANUAL_DOMAINS = 'source/routing/domains-manual.txt'
 REPORT_INPUTS = ['source/routing/scripts/domain_coverage.cjs', 'source/routing/config/prefix-limits.txt', 'source/routing/scripts/prefix_limits.py', 'source/routing/state/dns-provenance.json', OUTPUT, 'source/routing/state/sources.json', REPORT, PROVENANCE, 'source/routing/scripts/routing_report.py', 'source/routing/scripts/asn_routes.py']
 
 def git(repo, *args, check=True):
@@ -32,7 +33,7 @@ def publish(repo, output, base, branch='test', domains=None, sources=None, *, bu
     if sources is not None:
         payloads['source/routing/state/sources.json'] = sources.read_bytes()
     if manual_ips is not None:
-        payloads['source/routing/ip.txt'] = manual_ips.read_bytes()
+        payloads['source/routing/ip-manual.txt'] = manual_ips.read_bytes()
     if build_routing and domains is None:
         raise ValueError('Сборка routing-ru.json требует domains.json')
     return publish_payloads(repo, base, payloads, INPUTS, 'Update service routing prefixes',
@@ -64,16 +65,16 @@ def publish_payloads(repo, base, payloads, inputs, message, *, build_routing=Fal
                     target.write_bytes(payload)
                 staged = list(payloads)
                 if build_routing:
+                    manual_path = worktree / MANUAL_DOMAINS
                     subprocess.run([
                         'node', str(Path(__file__).with_name('build_routing.cjs')), '--compact-domains',
                         str(worktree / TEMPLATE), str(worktree / 'source/routing/generated/domains.json'),
                         str(worktree / 'source/routing/state/sources.json')
                         if 'source/routing/state/sources.json' in payloads else '-',
-                        str(worktree / 'source/routing/domains.txt')
-                        if (worktree / 'source/routing/domains.txt').is_file() else '-',
+                        str(manual_path) if manual_path.is_file() else '-',
                     ], check=True)
                     # compact-domains prefers ungrouped domain_observations; re-apply
-                    # safe CDN sibling collapse and PSL ruleTag grouping like IP.json.
+                    # safe sibling/registrable collapse and PSL ruleTag grouping like IP.json.
                     scripts = Path(__file__).resolve().parent
                     if str(scripts) not in sys.path:
                         sys.path.insert(0, str(scripts))

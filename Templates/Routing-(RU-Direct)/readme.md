@@ -6,10 +6,11 @@
 
 | Файл | Назначение |
 | --- | --- |
-| [sites.txt](../../source/routing/sites.txt) | Исходные сайты, домены и URL |
-| [ip.txt](../../source/routing/ip.txt) | Ручные подсети, включая legacy; с учётом ASN-исключений |
-| [torrent.txt](../../source/routing/torrent.txt) | IPv4 Dest `/32` torrentBlocked → `ruleTag: torrent` / DIRECT (IP, не domain) |
-| [domains.txt](../../source/routing/domains.txt) | Ручные общие full:/domain:/keyword: по секциям #### ruleTag |
+| [sites.txt](../../source/routing/sites.txt) | Сайты и URL для Chromium-сбора, затем DNS/BGP |
+| [domains.txt](../../source/routing/domains.txt) | Хосты без сайта: только DNS/BGP, без Chromium |
+| [ip-manual.txt](../../source/routing/ip-manual.txt) | Ручные подсети, включая legacy; с учётом ASN-исключений |
+| [domains-manual.txt](../../source/routing/domains-manual.txt) | Ручные общие full:/domain:/keyword: по секциям #### ruleTag |
+| [torrent.txt](../../source/routing/torrent.txt) | Dest /32 torrentBlocked → ruleTag `torrent` DIRECT |
 | [asn.txt](../../source/routing/asn.txt) | ASN для получения всех анонсов |
 | [exclude.txt](../../source/routing/exclude.txt) | ASN, исключённые из direct |
 | [asn-report-full.md](../../source/routing/asn-report-full.md) | Полный общий отчёт: ASN, подсети, домены |
@@ -19,11 +20,11 @@
 `config/manual.txt` — специальные ручные разрешения, включая разрешённые Amazon /24.
 `scripts/` — генератор, фильтры, сборщик конфигурации и публикация.
 
-В ip.txt одна CIDR на строку; пустые строки и комментарии `#` допустимы.
+В ip-manual.txt одна CIDR на строку; пустые строки и комментарии `#` допустимы.
 Update перечитывает списки, собирает routing-ru.json и передаёт опубликованный коммит в тест Xray.
 Доменные правила в итоговом routing-ru.json остаются закомментированными.
 
-Целиком покрытые наблюдениями сервисов CIDR переносятся из ip.txt в их исходные группы.
+Целиком покрытые наблюдениями сервисов CIDR переносятся из ip-manual.txt в их исходные группы.
 Частично покрытый ручной блок не разрезается. Итоговый IP.json объединяется глобально;
 при выборе группы хранения приоритет у сервиса. Точная принадлежность — в state/sources.json.
 
@@ -35,26 +36,25 @@ Update перечитывает списки, собирает routing-ru.json �
 не склеиваются обратно в /23. Настройка действует при обычном Update и full refresh.
 Домены Hetzner сохраняются; Apple и Facebook/Meta исключаются по ASN через exclude.txt.
 
-Ручная основа доменного вывода хранится в `domains.txt`: секция `#### main`
+Ручная основа доменного вывода хранится в `domains-manual.txt`: секция `#### main`
 с общими keyword/domain, затем остальные группы с `#### ruleTag`.
 По одной записи `full:`, `domain:` или `keyword:` на строку; комментарии `#` допустимы.
 Итоговый `generated/domains.json` объединяет эту основу с наблюдениями и удаляет
 покрытые записи и пустые группы, сохраняя теги оставшихся правил.
+После compact публикация дополнительно схлопывает sibling/registrable `domain:`
+родители (≥2 наблюдаемых хоста). ASN-исключённые имена отфильтровываются до
+схлопывания; invent parent не блокируется из-за excluded sibling под тем же parent.
 Все доменные правила в routing-ru.json остаются закомментированными.
-Редактируйте ручные обобщения в domains.txt: комментарии routing-файла пересоздаются сборщиком.
+Редактируйте ручные обобщения в domains-manual.txt: комментарии routing-файла пересоздаются сборщиком.
 
 Также учитываются активные безусловные доменные правила `outboundTag: direct`
 из шаблона. Другие outbound и условия по IP/порту/inbound не используются
-для удаления общих записей. Автоматически создаются только безопасные
-CDN-сжатия к промежуточному родителю (≥2 соседа вроде `20.img.avito.st` →
-`domain:img.avito.st`); обобщение до eTLD+1 (`domain:vkuser.net`) не делается.
-Если родитель покрыл бы hostname из `excluded_domains`, сжатие пропускается.
-После compact публикация снова группирует ruleTag по PSL. Прочие обобщения —
-только через `domains.txt`.
-Известные ASN-исключённые имена не возвращаются через ручные правила:
+для удаления общих записей. Автоматические обобщения создаются когда
+≥2 наблюдаемых (уже не excluded) хоста делят parent.
+Известные ASN-исключённые имена не возвращаются через ручные правила до compact:
 при исключённом поддомене общий domain сужается до full; полностью запрещённые
 правила и keyword, покрывающие запрещённое имя, не включаются в итоговый вывод.
-Исходные записи domains.txt при этом сохраняются для редактирования.
+Исходные записи domains-manual.txt при этом сохраняются для редактирования.
 
 Полный список обнаруженных доменов хранится в `state/sources.json` → `domain_observations`.
 Он используется для точного кеша DNS и ежедневного full refresh независимо от сокращения.
