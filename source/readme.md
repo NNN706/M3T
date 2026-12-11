@@ -1,63 +1,89 @@
 # Подробный отчёт ASN
 
-Опубликовано **1210** уникальных подсетей (IPv4: **1157**, IPv6: **53**). С ними пересекаются анонсы **842** ASN.
+Опубликовано **1426** уникальных подсетей (IPv4: **1373**, IPv6: **53**). С ними пересекаются анонсы **957** ASN.
 
 Источник правил — [IP.json](https://github.com/NNN706/M3T/blob/test/source/routing/generated/IP.json). Анонсы сверены со снимком [BGP.tools](https://bgp.tools/kb/api).
 
-SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128af22a04cec6ef`.
+SHA-256 файла IP.json: `0101bdc5551ac5a7938de0ba6fb533258e02beb53bf43d0055e1d1d2d2217232`.
 
 «Затронуто» — анонсы ASN, которые хотя бы частично пересекаются с правилами. «Всего» — все анонсы этого ASN в снимке. Один префикс может учитываться у нескольких ASN, если они его анонсируют.
 
 | ASN | Название | Затронуто / всего |
 | --- | --- | ---: |
 | AS1 | — | 2 / 14 |
-| AS174 | Cogent Communications, LLC | 21 / 4546 |
+| AS174 | Cogent Communications, LLC | 21 / 4559 |
+| AS701 | Verizon Business | 1 / 987 |
+| AS749 | United States Department of Defense (DoD) | 1 / 3132 |
+| AS835 | GoCodeIT Inc | 1 / 48 |
+| AS2119 | Telenor Norge AS | 1 / 112 |
 | AS2854 | LLC Orange Business Services | 1 / 44 |
 | AS3168 | Dityatev Sergey Yurievich | 2 / 8 |
 | AS3175 | Citytelecom LLC | 5 / 45 |
-| AS3216 | PJSC Vimpelcom | 255 / 597 |
+| AS3216 | PJSC Vimpelcom | 256 / 597 |
 | AS3218 | Federal State Budgetary Institution of Science "Space Research Institute of the Russian Academy of Sciences". | 9 / 24 |
 | AS3253 | PJSC "Vimpelcom" | 4 / 20 |
 | AS3257 | GTT Communications Inc. | 1 / 2089 |
 | AS3267 | National Research Computer Network of Russia | 11 / 100 |
 | AS3316 | Internet Exchange MSK-IX JSC | 10 / 33 |
 | AS3320 | Deutsche Telekom AG | 1 / 973 |
-| AS3356 | Lumen (Level 3) | 51 / 1205 |
-| AS4637 | Telstra International Limited | 8 / 786 |
+| AS3352 | TELEFONICA DE ESPANA S.A.U. | 1 / 226 |
+| AS3356 | Lumen (Level 3) | 51 / 1201 |
+| AS3462 | HiNet (Chunghwa Telecom) | 1 / 331 |
+| AS3741 | Dimension Data | 2 / 497 |
+| AS4134 | China Telecom Backbone | 4 / 1374 |
+| AS4181 | TDS TELECOM | 1 / 539 |
+| AS4637 | Telstra International Limited | 8 / 785 |
+| AS4713 | NTT Communications Corporation (OCN) | 1 / 187 |
+| AS4766 | Korea Telecom | 10 / 2268 |
 | AS4788 | TM Technology Services Sdn. Bhd. | 3 / 425 |
+| AS4812 | China Telecom Shanghai Province Network | 2 / 642 |
+| AS4837 | China Unicom Backbone | 7 / 2168 |
 | AS4847 | China Telecom Beijing Province Network | 1 / 1086 |
+| AS5089 | Virgin Media Limited | 8 / 290 |
+| AS5410 | Bouygues Telecom SA | 1 / 22 |
 | AS5429 | Telecommunications center UMOS, LLC | 1 / 7 |
 | AS5474 | TOBB Economics and Technology University | 4 / 5 |
+| AS5483 | Magyar Telekom Plc. | 1 / 169 |
 | AS5547 | JSC Orient-Telecom | 2 / 20 |
 | AS5568 | Join-stock company "Internet Exchange"MSK-IX" | 1 / 4 |
 | AS6453 | TATA Communications (America) Inc | 11 / 144 |
-| AS6461 | Zayo Bandwidth | 1 / 238 |
+| AS6461 | Zayo Bandwidth | 1 / 241 |
 | AS6619 | SamsungSDS Inc. | 1 / 125 |
 | AS6681 | GIVEME CLOUD SP Z O O | 1 / 12 |
-| AS6697 | Beltelecom | 12 / 248 |
+| AS6697 | Beltelecom | 14 / 247 |
+| AS6752 | ANDORRA TELECOM, S.A.U. | 2 / 143 |
+| AS6762 | Telecom Italia Sparkle (Seabone) | 1 / 311 |
 | AS6774 | BICS (Belgacom) | 1 / 25 |
 | AS6789 | CRELCOM LLC | 1 / 70 |
 | AS6828 | PJSC Rostelecom | 1 / 1 |
+| AS6855 | Slovak Telekom, a.s. | 1 / 48 |
 | AS6856 | AO IK "Informsvyaz-Chernozemye" | 1 / 9 |
 | AS6868 | Bauman Moscow State Technical University | 1 / 1 |
 | AS6878 | T-Systems International GmbH | 1 / 51 |
-| AS6939 | Hurricane Electric LLC | 1 / 293 |
+| AS6939 | Hurricane Electric LLC | 1 / 295 |
 | AS7377 | University of California, San Diego | 1 / 59 |
-| AS7552 | Viettel Group | 490 / 8154 |
-| AS7979 | Servers.com, Inc. | 16 / 1950 |
+| AS7418 | TELEFÓNICA CHILE S.A. | 1 / 121 |
+| AS7552 | Viettel Group | 490 / 8157 |
+| AS7941 | Internet Archive | 3 / 11 |
+| AS7979 | Servers.com, Inc. | 16 / 1958 |
 | AS8193 | "Uzbektelekom" Joint Stock Company | 1 / 107 |
 | AS8263 | PJSC MegaFon | 3 / 3 |
 | AS8291 | The Federal Guard Service of the Russian Federation | 15 / 15 |
+| AS8334 | JOINT-STOCK COMPANY "TELEPORT TELECOM" | 1 / 42 |
 | AS8342 | JSC RTComm.RU | 12 / 100 |
-| AS8359 | MTS PJSC | 48 / 525 |
+| AS8359 | MTS PJSC | 50 / 525 |
 | AS8369 | Intersvyaz-2 JSC | 1 / 58 |
-| AS8402 | PJSC Vimpelcom | 3 / 398 |
+| AS8400 | Telekom Srbija a.d. | 1 / 91 |
+| AS8402 | PJSC Vimpelcom | 11 / 398 |
 | AS8456 | Bogazici University | 15 / 27 |
+| AS8473 | Bahnhof AB | 1 / 135 |
+| AS8491 | Scientific-Production Enterprise Business Sviaz Holding LLC | 1 / 6 |
 | AS8492 | "OBIT" Ltd. | 8 / 151 |
 | AS8517 | National Academic Network and Information Center | 19 / 171 |
 | AS8529 | Zain Omantel International FZ-LLC | 1 / 39 |
 | AS8595 | OOO WestCall Ltd. | 4 / 58 |
 | AS8641 | LLC "Nauka-Svyaz" | 2 / 64 |
+| AS8680 | Sure (Guernsey) Limited | 2 / 74 |
 | AS8732 | JSC Comcor | 20 / 20 |
 | AS8742 | LTD Santekhkomplekt | 1 / 2 |
 | AS8818 | Tusass A/S | 4 / 28 |
@@ -67,13 +93,20 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS8872 | Cherkizovo Group PJSC | 1 / 1 |
 | AS8901 | GKU "Mosgortelecom" | 34 / 34 |
 | AS8985 | Join-stock company "Internet Exchange"MSK-IX" | 9 / 21 |
-| AS9009 | M247 Europe SRL | 1 / 5185 |
+| AS9009 | M247 Europe SRL | 1 / 5193 |
 | AS9049 | JSC "ER-Telecom Holding" | 3 / 43 |
 | AS9068 | JSC Comcor | 1 / 1 |
-| AS9123 | JSC "TIMEWEB" | 79 / 976 |
-| AS9198 | JSC Kazakhtelecom | 40 / 1126 |
-| AS12389 | PJSC Rostelecom | 604 / 3511 |
+| AS9123 | JSC "TIMEWEB" | 80 / 976 |
+| AS9141 | P4 Sp. z o.o. | 1 / 92 |
+| AS9198 | JSC Kazakhtelecom | 40 / 1127 |
+| AS9498 | Bharti Airtel Ltd. | 2 / 5338 |
+| AS9541 | Cyber Internet Services (Pvt) Ltd. | 9 / 930 |
+| AS9808 | China Mobile Backbone | 1 / 21659 |
+| AS9829 | BSNL (Bharat Sanchar Nigam Ltd) | 1 / 3151 |
+| AS10620 | Telmex Colombia S.A. | 1 / 3522 |
+| AS12389 | PJSC Rostelecom | 608 / 3531 |
 | AS12406 | Business Network Ltd | 2 / 20 |
+| AS12479 | Orange Espagne SA | 3 / 8106 |
 | AS12516 | WEBORAMA SA | 2 / 2 |
 | AS12555 | Data-center IMAQLIQ Ltd. | 1 / 28 |
 | AS12616 | Citytelecom LLC | 2 / 20 |
@@ -83,15 +116,20 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS12730 | PJSC Rostelecom | 1 / 4 |
 | AS12735 | TurkNet Iletisim Hizmetleri A.S. | 2 / 1101 |
 | AS12737 | KrasPromStroy, LLC | 8 / 27 |
+| AS12874 | Fastweb SpA | 4 / 129 |
+| AS12876 | Scaleway | 2 / 30 |
 | AS13004 | Serbian Open Exchange DOO | 2 / 5 |
 | AS13056 | PJSC Rostelecom | 1 / 10 |
 | AS13075 | PJSC MegaFon | 2 / 5 |
 | AS13116 | Tele2 Russia | 1 / 3 |
 | AS13174 | MTS PJSC | 11 / 12 |
 | AS13238 | YANDEX LLC | 47 / 47 |
+| AS13335 | Cloudflare, Inc. | 1 / 5932 |
 | AS14061 | DigitalOcean LLC | 2 / 906 |
+| AS14080 | Telmex Colombia S.A. | 1 / 1215 |
 | AS14127 | Iland Internet Solutions Corporation | 2 / 260 |
 | AS14616 | IBASIS INC. | 1 / 17 |
+| AS14618 | Amazon.com, Inc. | 3 / 2266 |
 | AS14979 | Aeronet Wireless | 1 / 72 |
 | AS15290 | Zayo Bandwidth | 7 / 100 |
 | AS15436 | WITBE S.A. | 1 / 16 |
@@ -103,37 +141,48 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS16003 | Fornex Hosting S.L. | 1 / 43 |
 | AS16173 | OOO CQGI Rus | 1 / 1 |
 | AS16249 | Open Joint Stock Company HLEBPROM | 1 / 1 |
-| AS16276 | OVH SAS | 10 / 811 |
+| AS16276 | OVH SAS | 18 / 819 |
+| AS16301 | PJSC Rostelecom | 1 / 5 |
 | AS16321 | Petersburg Internet Network ltd. | 1 / 8 |
-| AS16345 | PJSC "Vimpelcom" | 26 / 202 |
+| AS16345 | PJSC "Vimpelcom" | 26 / 203 |
 | AS16491 | ViaSat, Inc. | 1 / 33 |
-| AS16509 | Amazon.com, Inc. | 3 / 24082 |
+| AS16509 | Amazon.com, Inc. | 13 / 24060 |
+| AS16616 | Country Wireless | 1 / 2 |
 | AS16633 | N-able Technologies, Inc. | 2 / 58 |
 | AS17025 | Zayo Bandwidth | 1 / 45 |
-| AS17561 | LARUS Limited | 3 / 6174 |
+| AS17557 | Pakistan Telecommunication Company Limited | 1 / 1308 |
+| AS17561 | LARUS Limited | 11 / 5987 |
+| AS17816 | China Unicom Guangdong Province Network | 1 / 168 |
 | AS18821 | Iosocket LLC | 1 / 1 |
 | AS18978 | Enzu Inc | 1 / 117 |
+| AS19318 | Interserver, Inc | 3 / 139 |
 | AS19437 | SECURED SERVERS LLC | 1 / 116 |
 | AS19750 | Criteo Corp. | 2 / 21 |
+| AS20011 | Dimension Data | 3 / 1136 |
 | AS20454 | SECURED SERVERS LLC | 7 / 177 |
+| AS20473 | The Constant Company, LLC | 1 / 2224 |
 | AS20485 | JSC TransTeleCom | 3 / 87 |
 | AS20597 | PJSC "Vimpelcom" | 3 / 11 |
 | AS20632 | PJSC MegaFon | 3 / 66 |
 | AS20764 | CJSC RASCOM | 4 / 8 |
 | AS20821 | Limited Liability Company "Business information technology" | 1 / 2 |
 | AS20848 | ROSBUSINESSCONSULTING JSC | 11 / 14 |
+| AS20910 | Bite Latvia (Baltcom) | 1 / 23 |
 | AS21030 | Cluster LLC | 3 / 15 |
 | AS21051 | ASTRUM LLC | 5 / 6 |
 | AS21282 | KazNIC Organization | 1 / 3 |
 | AS21299 | Kar-Tel LLC | 28 / 770 |
 | AS21314 | LLC "Kassir.ru - National Ticket Operator" | 3 / 3 |
 | AS21483 | PJSC "Vimpelcom" | 10 / 19 |
-| AS21769 | Colocation America Corporation | 2 / 104 |
-| AS21859 | Zenlayer Inc | 2 / 1959 |
+| AS21769 | Colocation America Corporation | 3 / 104 |
+| AS21859 | Zenlayer Inc | 2 / 1960 |
 | AS22297 | Jelecos LLC | 6 / 30 |
+| AS22773 | Cox Communications, LLC | 2 / 10024 |
 | AS22989 | Free Software Foundation, Inc. | 1 / 2 |
-| AS23470 | ReliableSite.Net LLC | 2 / 214 |
-| AS23724 | China Telecom Beijing IDC Network | 1 / 980 |
+| AS23470 | ReliableSite.Net LLC | 2 / 213 |
+| AS23535 | HostRocket.com, Inc. | 1 / 11 |
+| AS23700 | PT Link Net Tbk | 3 / 160 |
+| AS23724 | China Telecom Beijing IDC Network | 1 / 988 |
 | AS23844 | Beijing Guanghuan Xinwang Digital | 2 / 65 |
 | AS24086 | Viettel Corporation | 274 / 289 |
 | AS24614 | Sakarya University | 1 / 6 |
@@ -147,9 +196,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS24913 | Bank Saint Petersburg PJSC | 2 / 2 |
 | AS24916 | Orbital Net Ltd | 1 / 26 |
 | AS24922 | Hacettepe Universitesi | 2 / 3 |
-| AS24940 | Hetzner Online GmbH | 8 / 102 |
+| AS24940 | Hetzner Online GmbH | 12 / 102 |
 | AS24955 | JSC "Ufanet" | 188 / 1065 |
-| AS25106 | Mobile TeleSystems JLLC | 1 / 232 |
+| AS25106 | Mobile TeleSystems JLLC | 1 / 233 |
 | AS25159 | PJSC MegaFon | 14 / 102 |
 | AS25215 | BNP PARIBAS S.A. | 1 / 60 |
 | AS25292 | Federal State Unitary Enterprise "The Russian Television and Radio Broadcasting Company" | 7 / 7 |
@@ -159,15 +208,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS25532 | LLC "MASTERHOST" | 13 / 41 |
 | AS25591 | BCLan LLC | 1 / 27 |
 | AS25820 | IT7 Networks Inc | 1 / 281 |
+| AS26599 | Telefônica Brasil | 2 / 730 |
+| AS26666 | Interserver, Inc | 1 / 66 |
 | AS27257 | Webair Internet Development Company Inc. | 10 / 85 |
+| AS28220 | Alares Internet | 2 / 280 |
 | AS28317 | NAVEGALO S.A. | 1 / 14 |
 | AS28709 | LLC VK | 26 / 26 |
-| AS28753 | Leaseweb Deutschland GmbH | 1 / 187 |
+| AS28753 | Leaseweb Deutschland GmbH | 2 / 187 |
 | AS28761 | CrimeaCom South LLC | 1 / 29 |
 | AS28762 | Citytelecom LLC | 1 / 8 |
 | AS28840 | PJSC "TATTELECOM" | 33 / 352 |
 | AS28884 | MTS PJSC | 2 / 14 |
-| AS29049 | Delta Telecom Ltd | 2 / 145 |
+| AS29049 | Delta Telecom Ltd | 2 / 140 |
 | AS29076 | Citytelecom LLC | 14 / 80 |
 | AS29119 | AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL | 1 / 414 |
 | AS29182 | JSC IOT | 31 / 230 |
@@ -177,6 +229,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS29528 | ERC - Financial Logistics Ltd. | 1 / 1 |
 | AS29648 | PJSC MegaFon | 23 / 135 |
 | AS29990 | Xandr Inc. | 7 / 42 |
+| AS30217 | Desync Networks | 1 / 10 |
 | AS30922 | MTS PJSC | 1 / 107 |
 | AS30924 | OOO"NPK Katharsis" | 1 / 1 |
 | AS30967 | TP Global Operations Limited | 1 / 31 |
@@ -199,6 +252,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS31483 | JSC "ER-Telecom Holding" | 6 / 28 |
 | AS31499 | Ekaterinburg-2000 LLC | 1 / 9 |
 | AS31689 | Eastern Mediterranean University | 14 / 20 |
+| AS31898 | Oracle Cloud | 1 / 4145 |
+| AS32872 | Difficult Computing, LLC | 1 / 2 |
+| AS33363 | Charter Communications LLC | 1 / 464 |
 | AS33842 | Citytelecom LLC | 28 / 28 |
 | AS33908 | AO Kirovtelecom | 1 / 6 |
 | AS33934 | PJSC Rostelecom | 18 / 62 |
@@ -208,6 +264,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS34381 | METRO Cash & Carry LLC | 1 / 2 |
 | AS34470 | PortTelekom LLC | 1 / 9 |
 | AS34478 | TUBITAK Ulusal Elektronik ve Kriptoloji Arastirrma Enstitusu | 1 / 2 |
+| AS34533 | JSC "ER-Telecom Holding" Samara branch | 1 / 95 |
 | AS34545 | Webinar Tehnologii OOO | 8 / 8 |
 | AS34597 | LLC "SUNLIGHT" | 2 / 4 |
 | AS34665 | Petersburg Internet Network ltd. | 23 / 181 |
@@ -216,13 +273,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS34838 | JSC "AlfaInsurance" | 1 / 2 |
 | AS34858 | Telezon-Seti LLC | 6 / 24 |
 | AS34879 | OOO "Sovremennye setevye tekhnologii" | 102 / 102 |
+| AS34927 | iFog GmbH | 2 / 194 |
 | AS34959 | KVIKTEL LLC | 1 / 6 |
 | AS34970 | Diatem SAS | 1 / 8 |
 | AS35000 | JSC "Severen-Telecom" | 2 / 46 |
 | AS35021 | MB Information Protection LLC | 3 / 7 |
 | AS35022 | Gazprombank JSC | 1 / 2 |
 | AS35102 | Join Stock Company "Russian Standard Bank" | 1 / 2 |
-| AS35125 | PJSC Rostelecom (Smolensk) | 1 / 4 |
+| AS35125 | PJSC Rostelecom (Smolensk) | 2 / 4 |
 | AS35177 | PJSC Rostelecom | 5 / 10 |
 | AS35237 | Sberbank of Russia PJSC | 13 / 16 |
 | AS35278 | SPRINTHOST.RU LLC | 1 / 39 |
@@ -234,10 +292,11 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS35608 | R-LINE 1 LLC | 2 / 17 |
 | AS35645 | Limited Liability Company "VLADINFO" | 1 / 37 |
 | AS35807 | SkyNet Ltd. | 8 / 364 |
-| AS35916 | MULTACOM CORPORATION | 1 / 75 |
+| AS35916 | MULTACOM CORPORATION | 3 / 75 |
 | AS36057 | Webair Internet Development Company Inc. | 8 / 13 |
+| AS36352 | HostPapa | 3 / 3361 |
 | AS37552 | Comium Gambia Ltd. | 1 / 17 |
-| AS37963 | Hangzhou Alibaba Advertising Co.,Ltd. | 3 / 969 |
+| AS37963 | Hangzhou Alibaba Advertising Co.,Ltd. | 7 / 972 |
 | AS38731 | Viettel - CHT Company Ltd | 9 / 123 |
 | AS38928 | JSC GLONASS | 2 / 4 |
 | AS39034 | Fotoexpert LTD | 1 / 1 |
@@ -261,20 +320,24 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS39850 | Public Joint Stock Company National Bank "TRUST" | 1 / 1 |
 | AS39944 | Telecom North America Inc. | 1 / 49 |
 | AS40009 | BitGravity, Inc. | 4 / 70 |
-| AS40676 | Psychz Networks | 2 / 587 |
+| AS40676 | Psychz Networks | 2 / 581 |
 | AS41095 | IPTP LTD | 1 / 317 |
 | AS41127 | LLC "Soro Telecom" | 1 / 2 |
 | AS41185 | National system of payment cards Joint-stock Society | 3 / 3 |
 | AS41268 | Sesameware FZ-LLC | 2 / 4 |
+| AS41275 | Lovitel LLC | 2 / 35 |
+| AS41436 | Kamatera Inc | 1 / 35 |
 | AS41465 | Limited Liability Company VolgoGazTelecom | 1 / 16 |
 | AS41706 | PJSC NK Rosneft | 3 / 3 |
 | AS41719 | SKTV Spektr LLC | 1 / 10 |
 | AS41722 | Miran Ltd. | 2 / 44 |
+| AS41733 | JSC "ER-Telecom Holding" | 2 / 116 |
 | AS41740 | Join-stock company "Internet Exchange"MSK-IX" | 4 / 14 |
-| AS41745 | Ilia Baikov | 1 / 257 |
+| AS41745 | Ilia Baikov | 2 / 257 |
 | AS41798 | JSC Transtelecom | 2 / 210 |
 | AS41895 | "INFORM-Svyaz" LTD | 1 / 2 |
 | AS42038 | Krivets Sergey Sergeevich | 2 / 33 |
+| AS42110 | PJSC "Vimpelcom" | 1 / 16 |
 | AS42121 | The Federal Guard Service of the Russian Federation | 1 / 1 |
 | AS42132 | Digit One LLC | 5 / 107 |
 | AS42135 | AVGA-TERRA Ltd. | 1 / 3 |
@@ -288,14 +351,16 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS42548 | PJSC Rostelecom | 12 / 16 |
 | AS42558 | BrokerCreditService Ltd. | 2 / 2 |
 | AS42561 | OOO "NTS GRADIENT" | 2 / 2 |
-| AS42610 | PJSC Rostelecom | 1 / 34 |
+| AS42610 | PJSC Rostelecom | 3 / 34 |
 | AS42632 | MnogoByte LLC | 3 / 39 |
+| AS42708 | Glesys AB | 1 / 216 |
 | AS42745 | Safe Value Limited | 1 / 3 |
 | AS42772 | Unitary enterprise A1 | 16 / 404 |
 | AS42831 | UK Dedicated Servers Limited | 1 / 252 |
 | AS42842 | PJSC "Vimpelcom" | 1 / 12 |
 | AS42938 | LLC Gudauta-net | 1 / 1 |
 | AS43048 | MITIGATOR CLOUD LLC | 1 / 8 |
+| AS43060 | IPLUS LLC | 2 / 14 |
 | AS43132 | PJSC Rostelecom | 2 / 4 |
 | AS43199 | AO "Edinaya Evropa - Holding" | 1 / 1 |
 | AS43215 | Business & Technology Services LLP | 1 / 2 |
@@ -305,11 +370,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS43278 | Castles LLC | 1 / 25 |
 | AS43289 | Trabia SRL | 2 / 18 |
 | AS43298 | Storm Networks LLC | 12 / 13 |
+| AS43350 | NForce Entertainment B.V. | 1 / 110 |
 | AS43362 | Hosting Ltd | 1 / 18 |
 | AS43399 | "TBANK" JSC | 19 / 20 |
 | AS43489 | JSC "RU-CENTER" | 2 / 9 |
 | AS43527 | Joint Stock Company Investment Company FINAM | 2 / 4 |
-| AS43581 | ZTV CORP LLC | 1 / 21 |
+| AS43581 | ZTV CORP LLC | 3 / 21 |
 | AS43647 | "SERVERCORE CIS" FE LLC | 5 / 63 |
 | AS43733 | Viva Armenia CJSC | 3 / 23 |
 | AS43797 | The Federal Guard Service of the Russian Federation | 9 / 32 |
@@ -325,6 +391,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS44391 | JSC Elektrosvyaz | 1 / 56 |
 | AS44428 | HOST EXPERT LLC | 1 / 1 |
 | AS44467 | PJSC Rostelecom | 1 / 5 |
+| AS44515 | Advania Ísland ehf | 1 / 19 |
 | AS44534 | YANDEX LLC | 29 / 29 |
 | AS44546 | ALFA TELECOM s.r.o. | 1 / 14 |
 | AS44559 | IT HOSTLINE LTD | 2 / 1585 |
@@ -334,21 +401,23 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS44704 | Perekrestok-2000 LLC | 3 / 3 |
 | AS44788 | Criteo Technology SAS | 2 / 20 |
 | AS44812 | IP Server LLC | 1 / 57 |
-| AS46475 | Limestone Networks, Inc. | 1 / 346 |
+| AS45102 | Alibaba (US) Technology Co., Ltd. | 2 / 1389 |
+| AS46475 | Limestone Networks, Inc. | 1 / 347 |
 | AS46636 | NatCoWeb Corp. | 1 / 22 |
 | AS47104 | Prolink MO.ru Ltd. | 1 / 3 |
 | AS47122 | CYBERFIRST LLC | 1 / 4 |
 | AS47168 | LLC "Lenvendo-Soft" | 4 / 5 |
 | AS47193 | LAN-Optic, Ltd | 3 / 17 |
 | AS47213 | "IKA Telecom" LTD | 1 / 2 |
+| AS47394 | "Albanian Satellite Communications" sh.p.k. | 2 / 75 |
 | AS47478 | MSTN CJSC | 1 / 5 |
 | AS47541 | LLC VK | 29 / 29 |
 | AS47542 | LLC VK | 8 / 8 |
-| AS47583 | Hostinger Operations UAB | 98 / 4974 |
+| AS47583 | Hostinger Operations UAB | 98 / 4973 |
 | AS47626 | Timer, LLC | 1 / 18 |
 | AS47723 | SOFTLINE PJSC | 7 / 48 |
 | AS47724 | Limited Liability Company HeadHunter | 3 / 6 |
-| AS47764 | LLC VK (Mail.ru) | 109 / 109 |
+| AS47764 | LLC VK (Mail.ru) | 110 / 110 |
 | AS47783 | CJSC "Ferrero Russia" | 1 / 1 |
 | AS47846 | SEDO GmbH | 1 / 3 |
 | AS48009 | MB Information Protection LLC | 2 / 6 |
@@ -366,7 +435,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS48503 | Mobile Telecom-Service LLP | 10 / 670 |
 | AS48558 | M-Line Ltd. | 1 / 4 |
 | AS48614 | ITSOFT LLC | 8 / 24 |
-| AS48716 | PS Internet Company LLP | 7 / 133 |
+| AS48716 | PS Internet Company LLP | 7 / 138 |
 | AS48894 | Optimus IT d.o.o. | 1 / 17 |
 | AS48922 | Domodedovo_IT_Services LLC | 3 / 3 |
 | AS49002 | JSC "Russian Post" | 2 / 5 |
@@ -375,8 +444,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS49186 | Federal State Institution Research and Development Institute "Voskhod", FGAU | 1 / 2 |
 | AS49287 | Melbikomas UAB | 2 / 12 |
 | AS49352 | "Domain names registrar REG.RU", Ltd | 5 / 28 |
-| AS49453 | Global Layer B.V. | 2 / 165 |
-| AS49505 | JSC Selectel | 408 / 686 |
+| AS49392 | LLC Baxet | 1 / 24 |
+| AS49453 | Global Layer B.V. | 2 / 164 |
+| AS49505 | JSC Selectel | 408 / 687 |
 | AS49531 | "NetCom-R" LLC | 2 / 70 |
 | AS49612 | DDOS-GUARD LTD | 1 / 1 |
 | AS49673 | Truenetwork LLC | 2 / 7 |
@@ -385,8 +455,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS49742 | LLC "Iwt" | 1 / 1 |
 | AS49797 | LLC VK | 1 / 1 |
 | AS49925 | LLC South Networks | 2 / 7 |
-| AS49981 | WorldStream B.V. | 15 / 294 |
+| AS49981 | WorldStream B.V. | 15 / 296 |
 | AS49988 | LLC VK | 1 / 2 |
+| AS50049 | RedSwitches | 2 / 65 |
 | AS50098 | Melbikomas UAB | 4 / 23 |
 | AS50166 | RTCloud, LLC | 1 / 5 |
 | AS50169 | LLC Inventos | 1 / 3 |
@@ -400,29 +471,34 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS50293 | Interfiber Networks LDA | 5 / 8 |
 | AS50313 | TESLATEL LLC | 2 / 4 |
 | AS50339 | Joint-stock company "National system of payment cards" | 1 / 2 |
-| AS50340 | Selectel - Moscow | 356 / 582 |
+| AS50340 | Selectel - Moscow | 357 / 582 |
 | AS50374 | Siberian Internet Company LLC | 1 / 4 |
 | AS50416 | PUBLIC JOINT STOCK COMPANY "TRANSCAPITALBANK" | 1 / 1 |
 | AS50451 | Ministry of Digital Development and Communications of the Novosibirsk Region | 1 / 2 |
 | AS50452 | Bank Accept JSC | 1 / 1 |
+| AS50473 | Altagen JSC | 1 / 24 |
 | AS50509 | Transroute.Net | 4 / 5 |
 | AS50571 | FGBU Presidential Library named after NB Yeltsin | 1 / 1 |
+| AS50613 | Advania Ísland ehf (ThorDC) | 1 / 19 |
 | AS50619 | RAZU.MEDIA LLC | 1 / 1 |
 | AS50640 | JSC "AB ROSSIYA" | 2 / 2 |
-| AS50673 | Serverius Holding B.V. | 1 / 231 |
+| AS50673 | Serverius Holding B.V. | 2 / 199 |
 | AS50677 | SUPEROX LLC | 1 / 1 |
 | AS50701 | Komatsu CIS, LLC | 1 / 1 |
 | AS50703 | Federal State Budgetary Institution of Science Federal Research Center "Geophysical Survey of the Russian Academy of Sciences" | 1 / 1 |
 | AS50714 | ZET-Telecom North-West Ltd | 1 / 4 |
 | AS50832 | JSC "Publishing House "Rossiyskaya gazeta" | 1 / 4 |
-| AS50867 | HOSTKEY B.V. | 14 / 102 |
+| AS50867 | HOSTKEY B.V. | 14 / 103 |
 | AS50928 | PJSC MegaFon | 12 / 48 |
-| AS51115 | HLL LLC | 25 / 25 |
+| AS51083 | Association Grenode | 1 / 37 |
+| AS51115 | HLL LLC | 23 / 23 |
+| AS51167 | Contabo GmbH | 1 / 613 |
 | AS51200 | LLC Digital Dialogue-Nets | 3 / 45 |
 | AS51334 | PJSC Corporation VSMPO-AVISMA | 1 / 1 |
-| AS51369 | LLC "TRC FIORD" | 3 / 30 |
+| AS51369 | LLC "TRC FIORD" | 4 / 30 |
 | AS51444 | IT Lite LLC | 2 / 15 |
 | AS51464 | MITIGATOR CLOUD LLC | 1 / 6 |
+| AS51547 | JOINT-STOCK COMPANY "TELEPORT TELECOM" | 1 / 16 |
 | AS51570 | JSC "ER-Telecom Holding" Saint-Petersburg branch | 1 / 132 |
 | AS51642 | LLC "Bureau Credit History CREDITINFO" | 1 / 1 |
 | AS51698 | "ActiveHost RU" LLC | 1 / 18 |
@@ -433,26 +509,32 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS52164 | WE-NET S.r.l. | 1 / 9 |
 | AS52184 | Main Center of Information and Computing Ministry of culture of Russian Federation | 1 / 1 |
 | AS52193 | EUROCONTACT VELIKY NOVGOROD LLC | 8 / 19 |
-| AS54994 | Meteverse Limited | 12 / 1332 |
-| AS55286 | B2 Net Solutions Inc. | 3 / 887 |
+| AS52362 | Servicios Innovadores de Comunicación y Entretenimiento, S.A. | 1 / 162 |
+| AS52511 | IRONSERVERS E.I.R.L | 2 / 16 |
+| AS53667 | FranTech Solutions | 2 / 77 |
+| AS54994 | Meteverse Limited | 15 / 1333 |
+| AS55286 | B2 Net Solutions Inc. | 3 / 917 |
 | AS55569 | Criteo APAC | 2 / 20 |
+| AS56046 | China Mobile Jiangsu Province Network | 3 / 5407 |
 | AS56336 | JSC NII "Vektor" | 1 / 1 |
 | AS56340 | Grand Ltd | 2 / 36 |
 | AS56342 | LLC "IT-GROUP" | 1 / 2 |
 | AS56374 | Federal State Budgetary Educational Institution of Higher Education "M.I.Platov South-Russian State Polytechnic University (NPI)" | 1 / 1 |
-| AS56534 | Comfortel Ltd. | 7 / 80 |
+| AS56478 | Hyperoptic Ltd | 4 / 171 |
+| AS56534 | Comfortel Ltd. | 7 / 81 |
 | AS56564 | Webmaster Agency Ltd | 1 / 4 |
 | AS56580 | Cybercom Ltd. | 5 / 9 |
 | AS56627 | ITH Ltd. | 1 / 2 |
 | AS56630 | Melbikomas UAB | 6 / 159 |
 | AS56631 | Onlanta Ltd. | 7 / 13 |
+| AS56655 | Gigahost AS | 2 / 63 |
 | AS56679 | Voin Telecom LLC | 1 / 9 |
 | AS56694 | LLC Smart Ape | 8 / 37 |
 | AS56707 | OOO NETCOM | 6 / 13 |
-| AS56864 | Xeon LLC | 7 / 15 |
+| AS56864 | Xeon LLC | 7 / 17 |
 | AS57008 | ITGLOBAL.COM KZ LLP | 3 / 36 |
 | AS57038 | LLC "Amurtelekom" | 1 / 1 |
-| AS57043 | HOSTKEY B.V. | 1 / 689 |
+| AS57043 | HOSTKEY B.V. | 2 / 689 |
 | AS57073 | LLC Wildberries | 23 / 23 |
 | AS57139 | SYBEST LLC | 2 / 2 |
 | AS57251 | LLC Intelcom | 1 / 14 |
@@ -460,7 +542,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS57296 | MultiCarta Ltd | 1 / 1 |
 | AS57352 | Rossiya Segodnya | 1 / 1 |
 | AS57354 | SYSTEMA Ltd | 5 / 13 |
-| AS57363 | CDNvideo LLC | 60 / 76 |
+| AS57363 | CDNvideo LLC | 61 / 76 |
 | AS57452 | Summit Systems Ltd. | 4 / 6 |
 | AS57494 | Adman LLC | 2 / 125 |
 | AS57503 | OOO Taxtelecom | 3 / 5 |
@@ -471,6 +553,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS57629 | LLC IVI.RU | 6 / 53 |
 | AS57645 | OOO LICARD | 1 / 4 |
 | AS57652 | OOO "Zeltelecom" | 1 / 5 |
+| AS57712 | NPF SOFTVIDEO Ltd. | 1 / 2 |
 | AS57724 | DDOS-GUARD LTD | 36 / 36 |
 | AS57822 | Truenetwork LLC | 1 / 2 |
 | AS57973 | LLC VK | 2 / 3 |
@@ -479,7 +562,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS58272 | LeaderTelecom B.V. | 20 / 150 |
 | AS58279 | Federal State Budgetary Institution "All Russia Research Geological Petroleum Institute" (FGBU VNIGNI) | 1 / 2 |
 | AS59210 | PhoenixNAP | 2 / 26 |
-| AS59253 | Leaseweb Singapore Pte. Ltd. | 1 / 101 |
+| AS59253 | Leaseweb Singapore Pte. Ltd. | 3 / 101 |
 | AS59437 | Northern Data AG | 1 / 40 |
 | AS59504 | LLC Vpsville | 1 / 64 |
 | AS59513 | SevenTech LLC | 1 / 2 |
@@ -492,7 +575,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS60040 | LLC Runet Business Systems | 1 / 1 |
 | AS60062 | 3DATA LLC | 1 / 4 |
 | AS60065 | OOO LICARD | 1 / 1 |
-| AS60068 | Datacamp Limited (CDN77 / DataPacket) | 47 / 513 |
+| AS60068 | Datacamp Limited (CDN77 / DataPacket) | 55 / 513 |
 | AS60151 | Limited Liability Company "1C-Rarus Integration Projects" | 5 / 7 |
 | AS60280 | National Traffic Exchange Center (Belarus) | 4 / 8 |
 | AS60283 | Start.Ru LLC | 3 / 6 |
@@ -501,18 +584,20 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS60490 | MTS PJSC | 10 / 70 |
 | AS60558 | PHOENIX NAP, LLC. | 2 / 33 |
 | AS60580 | "PROFI.RU" LLC | 3 / 3 |
+| AS60592 | Gransy s.r.o. | 1 / 21 |
 | AS60716 | JSC "IskraUralTEL" | 1 / 1 |
 | AS60722 | Saint Petersburg State University of Architecture and Civil Engineering | 1 / 2 |
 | AS60757 | Optinet LLP | 3 / 17 |
 | AS60771 | Comiten Corp LLC | 1 / 14 |
 | AS60779 | LLC Sedrus | 1 / 1 |
-| AS60781 | LeaseWeb Netherlands B.V. | 1 / 535 |
+| AS60781 | LeaseWeb Netherlands B.V. | 6 / 538 |
 | AS60837 | AO First Container Terminal | 1 / 1 |
 | AS60872 | KTI ltd | 1 / 1 |
 | AS60881 | T.C. Basbakanlik Afet ve Acil Durum Yonetim Baskanligi | 1 / 1 |
 | AS60922 | Variti+ LLC | 2 / 4 |
 | AS60988 | JSC United Cards Services | 1 / 2 |
 | AS61111 | RTCloud, LLC | 1 / 7 |
+| AS61138 | Zappie Host LLC | 1 / 150 |
 | AS61178 | LLC VK (Digital Transformation Plus LLC) | 4 / 5 |
 | AS61280 | FGUP "GRCHC" | 2 / 12 |
 | AS61293 | JSC "1C GROUP" | 2 / 5 |
@@ -534,30 +619,38 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS62268 | Joint Stock Company "Electronic Moscow" | 3 / 3 |
 | AS62272 | OblTelecomService LLC | 1 / 1 |
 | AS62422 | Federal Antimonopoly Service | 1 / 1 |
-| AS62563 | GLOBALTELEHOST Corp. | 1 / 39 |
+| AS62563 | GLOBALTELEHOST Corp. | 2 / 39 |
 | AS62610 | Zenlayer Inc | 1 / 425 |
 | AS62631 | Aurus Inc | 1 / 4 |
 | AS62821 | MNX Solutions LLC | 1 / 9 |
-| AS63023 | GTHost | 3 / 379 |
+| AS63023 | GTHost | 4 / 378 |
 | AS63199 | CDS Global Cloud Co., Ltd | 2 / 524 |
 | AS63217 | Vistex Inc. | 1 / 4 |
 | AS64010 | BasicBrix LLP | 1 / 13 |
 | AS64419 | Ecotel, Ltd. | 5 / 17 |
 | AS64432 | Variti+ LLC | 1 / 6 |
-| AS64512 | Private ASN | 1 / 8 |
-| AS64999 | — | 3 / 3 |
+| AS64512 | Private ASN | 1 / 9 |
+| AS64999 | — | 3 / 4 |
 | AS65343 | — | 1 / 1 |
 | AS132139 | VECLOUD LIMITED | 1 / 28 |
 | AS133752 | LEASEWEB HONG KONG LIMITED | 4 / 46 |
 | AS134351 | Leaseweb Japan K.K. | 1 / 56 |
+| AS135097 | LUOGELANG (FRANCE) LIMITED | 1 / 60 |
+| AS135600 | Whiz Communications Pte Ltd | 1 / 37 |
 | AS135905 | Vietnam P&T | 1 / 398 |
-| AS136907 | Huawei Cloud | 4 / 678 |
+| AS136525 | Wancom (Pvt) Ltd. | 1 / 110 |
+| AS136809 | FAST ZONE IT | 4 / 181 |
+| AS136907 | Huawei Cloud | 5 / 678 |
 | AS137410 | MiM Digital Marketing Solution Ltd. | 6 / 138 |
-| AS139057 | Legend Dynasty Pte. Ltd. | 13 / 273 |
+| AS139057 | Legend Dynasty Pte. Ltd. | 13 / 272 |
+| AS141342 | FIBERISH (PVT) LTD | 1 / 53 |
+| AS141610 | PT Nusa Data Multimedia | 1 / 4 |
 | AS141825 | EXTREME COMPUTE TECHNOLOGIES PRIVATE LIMITED | 1 / 6 |
 | AS142113 | eServer | 1 / 5 |
 | AS142594 | SpeedyPage Ltd | 1 / 38 |
 | AS152179 | GLOBAL COMMUNICATION NETWORK LIMITED | 1 / 435 |
+| AS153312 | BTIT Consulting Limited | 1 / 5 |
+| AS154653 | ParkLogic Pty Ltd | 1 / 2 |
 | AS196695 | NetOne Rus JSC | 3 / 49 |
 | AS196747 | PJSC Rostelecom | 8 / 8 |
 | AS196796 | JSC "AB ROSSIYA" | 1 / 1 |
@@ -567,8 +660,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS197309 | RS-Media LLC | 4 / 12 |
 | AS197311 | LLC "YUGTELSET" | 5 / 19 |
 | AS197453 | Biz Telecom LLC | 1 / 17 |
-| AS197482 | DoubleGIS LLC | 7 / 7 |
+| AS197482 | DoubleGIS LLC | 8 / 8 |
 | AS197535 | LLC "Svyazenergo" | 1 / 10 |
+| AS197540 | netcup GmbH | 1 / 305 |
 | AS197571 | LLC "Search portal Sputnik" | 1 / 1 |
 | AS197675 | ADGUARD WALLET LTD | 1 / 2 |
 | AS197695 | "Domain names registrar REG.RU", Ltd | 87 / 511 |
@@ -578,7 +672,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS198068 | CLOUD.DOG OU | 9 / 107 |
 | AS198226 | JSC "Publishing House "Komsomolskaya Pravda" | 1 / 1 |
 | AS198502 | JSC "First Asset Management" | 1 / 1 |
-| AS198610 | Beget LLC | 112 / 537 |
+| AS198610 | Beget LLC | 112 / 538 |
 | AS198770 | Virtual infrastructures Ltd. | 5 / 24 |
 | AS198881 | GETRESPONSE Sp.z o.o. | 1 / 7 |
 | AS198947 | RETN Saint Petersburg | 2 / 3 |
@@ -587,7 +681,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS199316 | AVTOTOR Holding LLC | 1 / 1 |
 | AS199391 | One System Integration LTD | 1 / 45 |
 | AS199458 | LLC Rusbuilding | 1 / 6 |
-| AS199524 | Gcore S.A. | 154 / 589 |
+| AS199524 | Gcore S.A. | 154 / 591 |
 | AS199530 | Telecompany Viza-2 Ltd. | 1 / 1 |
 | AS199546 | Moscomnet LLC | 1 / 7 |
 | AS199599 | Telecom-Birzha, LLC | 1 / 43 |
@@ -599,6 +693,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS199860 | ATOMDATA JSC | 3 / 16 |
 | AS199862 | JSC "Group of companies "RENOVA" | 1 / 1 |
 | AS199922 | PENSION AND SOCIAL INSURANCE FUND OF THE RUSSIAN FEDERATION | 1 / 1 |
+| AS199952 | AVATEL TELECOM, SA | 1 / 16 |
 | AS200095 | AGENTSTVO-E Ltd | 2 / 2 |
 | AS200107 | Kaspersky Lab Switzerland GmbH | 26 / 71 |
 | AS200108 | Nemo S.r.l. | 1 / 5 |
@@ -609,8 +704,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS200391 | KREZ 999 EOOD | 1 / 1 |
 | AS200463 | LLC firm "Letkom" | 1 / 4 |
 | AS200487 | OOO VPS | 8 / 17 |
-| AS200590 | NLS Kazakhstan LLC | 14 / 131 |
-| AS200651 | FlokiNET ehf | 1 / 47 |
+| AS200590 | NLS Kazakhstan LLC | 14 / 132 |
+| AS200651 | FlokiNET ehf | 1 / 48 |
 | AS200679 | State Institute of Technology Saint-Petersburg | 3 / 3 |
 | AS200743 | LLC Polymedia | 1 / 1 |
 | AS200784 | MY.GAMES B.V. | 3 / 6 |
@@ -660,7 +755,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS203087 | Fedinyak Sergey Vyacheslavovich | 1 / 19 |
 | AS203093 | JSC Zarubezhneft | 1 / 1 |
 | AS203099 | LoadFront, S.L. | 1 / 3 |
-| AS203273 | NetCrafters OU | 1 / 317 |
+| AS203273 | NetCrafters OU | 1 / 328 |
 | AS203451 | K-telekom LLC | 4 / 27 |
 | AS203493 | Egor Timoshenko | 1 / 11 |
 | AS203514 | ROSSKO-K Ltd. | 1 / 2 |
@@ -696,6 +791,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS205432 | "Graficheskiy COD" LLC | 1 / 1 |
 | AS205442 | SMS Traffic LLC | 1 / 4 |
 | AS205516 | NLS ASTANA LLP | 2 / 49 |
+| AS205544 | Leaseweb UK Limited | 1 / 119 |
 | AS205553 | LTD Magistral_Telecom | 4 / 5 |
 | AS205562 | NovaCard JSC | 1 / 1 |
 | AS205642 | H-R JSC | 5 / 11 |
@@ -704,14 +800,17 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS205822 | Limited Liability Company "DEVINO TELECOM" | 1 / 4 |
 | AS205830 | LLC VK (Digital Transformation Plus LLC) | 2 / 2 |
 | AS205963 | BURGER RUS LLC | 6 / 6 |
+| AS206092 | F.N.S. HOLDINGS LIMITED | 1 / 260 |
 | AS206153 | Joint-Stock Company "Prosveshcheniye publishers" | 1 / 1 |
 | AS206171 | Iridium Communications LLC | 1 / 2 |
+| AS206238 | Freedom Internet BV | 1 / 24 |
 | AS206317 | Aphrodite Group Ltd | 1 / 1 |
 | AS206338 | Rosseti Ural PJSC | 1 / 1 |
 | AS206385 | OOO "SPETSTELECOM-YUG" | 3 / 12 |
 | AS206446 | Cloud Lease Ltd | 1 / 34 |
 | AS206661 | JSC "ER-Telecom Holding" | 1 / 5 |
 | AS206805 | LLC "T1Cloud" | 2 / 43 |
+| AS206834 | Team Internet AG | 1 / 3 |
 | AS206845 | FSBI SCCS of A. N. Bakulev of The Ministry of Health | 1 / 1 |
 | AS206870 | Brightcloud Ltd | 1 / 2 |
 | AS206924 | Ben Cartwright-Cox | 1 / 12 |
@@ -724,6 +823,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS207304 | Y. Izdeu men Jarnama LLP | 2 / 2 |
 | AS207353 | Ruform LLC | 7 / 14 |
 | AS207581 | LLC VK | 2 / 2 |
+| AS207656 | Epinatura LLC | 1 / 3 |
 | AS207859 | GLAVSTROY Ltd | 1 / 1 |
 | AS207970 | LLC VK | 1 / 1 |
 | AS207986 | LLC OZON BANK | 7 / 7 |
@@ -733,7 +833,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS208398 | Edge Technology Plus (Yandex) | 54 / 54 |
 | AS208577 | JSC Edinaya Servisnaya Platforma | 3 / 3 |
 | AS208648 | Playground HUB s.r.o. | 1 / 2 |
-| AS208677 | "Cloud Technologies" LLC trading as Cloud.ru | 22 / 103 |
+| AS208677 | "Cloud Technologies" LLC trading as Cloud.ru | 22 / 104 |
 | AS208795 | Yandex Cloud Kazakhstan | 17 / 35 |
 | AS208981 | Data Center LLC | 3 / 6 |
 | AS209006 | WEBAIR INTERNET DEVELOPMENT COMPANY LLC | 1 / 2 |
@@ -748,6 +848,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS209520 | JSC Goznak | 1 / 3 |
 | AS209679 | SPB GBUZ Children's City Policlinic 49 Pushkin District | 1 / 1 |
 | AS209701 | Sberbank-factoring Ltd. | 1 / 2 |
+| AS209874 | Tech Tide Portugal Unipessoal LDA | 1 / 41 |
 | AS209974 | ITGLOBAL.COM RUS Ltd | 1 / 32 |
 | AS210078 | "INFORM-HOLDING" LTD. | 2 / 5 |
 | AS210079 | EuroByte LLC | 5 / 112 |
@@ -755,6 +856,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS210226 | Windcloud 4.0 GmbH | 1 / 9 |
 | AS210240 | New Communication Technologies LLC | 1 / 3 |
 | AS210443 | RC Company LLC | 2 / 2 |
+| AS210464 | ANDREW KRISTULI | 1 / 31 |
+| AS210558 | 1337 Services GmbH | 1 / 37 |
 | AS210559 | G-Core Labs S.A. | 1 / 3 |
 | AS210644 | Aéza International Limited | 6 / 339 |
 | AS210656 | Yandex.Cloud LLC | 5 / 9 |
@@ -766,15 +869,17 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS210829 | SATEL Ltd. | 2 / 2 |
 | AS210889 | KRASTSVETMET OJSC | 1 / 1 |
 | AS210976 | Timeweb, LLP | 1 / 360 |
-| AS211112 | Qrator Technologies FZ-LLC | 1 / 3 |
+| AS211112 | Qrator Technologies FZ-LLC | 1 / 4 |
 | AS211183 | AdminVPS OOO | 3 / 101 |
 | AS211249 | Yildiz Teknik Universitesi | 3 / 9 |
 | AS211506 | Slavcom Ltd. | 1 / 1 |
+| AS211507 | Julian Achter | 1 / 25 |
 | AS211517 | LLC Wildberries | 3 / 3 |
 | AS211530 | Telecom-Birzha, LLC | 1 / 7 |
 | AS211532 | Moscow Technical University of Telecommunications and Informatics | 1 / 1 |
 | AS211582 | ecomDATA GmbH | 1 / 12 |
-| AS211609 | OKKO LLC | 6 / 25 |
+| AS211593 | HNielsen Technologies ApS | 1 / 4 |
+| AS211609 | OKKO LLC | 6 / 26 |
 | AS211642 | AdminVPS OOO | 1 / 7 |
 | AS211845 | OOO PROAYTI | 1 / 3 |
 | AS211932 | JOINT-STOCK COMPANY "ZENTR" | 1 / 1 |
@@ -783,12 +888,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS212066 | Yandex Turkey | 4 / 4 |
 | AS212199 | LLC "Komnettechnologies" | 2 / 2 |
 | AS212236 | Kinescope LLC | 2 / 2 |
-| AS212238 | Datacamp Limited | 2 / 4688 |
+| AS212238 | Datacamp Limited | 2 / 4735 |
 | AS212247 | IT Services Ltd | 1 / 2 |
 | AS212264 | Closed joint stock company "ZOLOTAYA KORONA" | 4 / 7 |
 | AS212273 | Yanino Logistics Park, LLC | 1 / 1 |
 | AS212333 | ARTEKS LTD | 1 / 1 |
 | AS212374 | Virtuozzo International GmbH | 1 / 12 |
+| AS212477 | RoyaleHosting B.V. | 1 / 298 |
 | AS212480 | LLC RUS | 1 / 1 |
 | AS212575 | InfoTeCS Internet Trust JSC | 1 / 1 |
 | AS212616 | K.M.A ADVANCED TECHNOLOGIES LTD | 1 / 85 |
@@ -803,7 +909,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS213506 | VKUSVILL JSC | 3 / 3 |
 | AS213736 | Zantan GmbH | 1 / 26 |
 | AS213780 | Individual Entrepreneur Suvorov Maxim Sergeevich | 1 / 4 |
-| AS214036 | Ultahost, Inc. | 4 / 96 |
+| AS214036 | Ultahost, Inc. | 4 / 95 |
 | AS214069 | Limited Liability Company "Tele-Service" | 1 / 1 |
 | AS214077 | Limited Liability Company "Sumtel" | 1 / 2 |
 | AS214149 | CJSC "Center for Digital Certificates" | 1 / 2 |
@@ -811,8 +917,10 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS214317 | Truenetwork LLC | 3 / 4 |
 | AS214362 | MYGAMES MENA FZ LLC | 1 / 2 |
 | AS214395 | Joint-Stock Commercial Bank "NOOSPHERE" (Joint-Stock Company) | 1 / 1 |
+| AS214481 | Wojciech Czapkowicz | 1 / 14 |
+| AS214677 | Matteo Martelloni trading as DELUXHOST | 1 / 30 |
 | AS214822 | MT FINANCE LLC | 11 / 72 |
-| AS214833 | Aleksandr Shmalko trading as PR Obrada Podataka Castles Novi Sad | 1 / 15 |
+| AS214833 | Aleksandr Shmalko trading as PR Obrada Podataka Castles Novi Sad | 1 / 14 |
 | AS215013 | Yandex.Cloud LLC | 2 / 15 |
 | AS215035 | CONNECT-IX SAS | 1 / 7 |
 | AS215070 | LLC Wildberries | 3 / 3 |
@@ -821,7 +929,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS215272 | Yedinyye Resheniya LLC | 1 / 14 |
 | AS215307 | Movetel LTD | 1 / 6 |
 | AS215445 | NK-NET Ltd. | 1 / 2 |
-| AS215540 | GLOBAL CONNECTIVITY SOLUTIONS LLP | 1 / 282 |
+| AS215540 | GLOBAL CONNECTIVITY SOLUTIONS LLP | 1 / 284 |
 | AS215977 | TUBITAK MAM | 1 / 1 |
 | AS216058 | Proitlab LLC | 5 / 13 |
 | AS216139 | Iron Hosting Centre LTD | 1 / 71 |
@@ -833,6 +941,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS216365 | LIMITED LIABILITY COMPANY CLOUD SOLUTIONS | 2 / 16 |
 | AS216368 | Petersburg Internet Network ltd. | 4 / 13 |
 | AS216379 | Joint Stock Company "CifraBeat" | 1 / 1 |
+| AS216475 | NKtelecom INC | 1 / 43 |
 | AS218261 | Dimitriev Evgeny Nikolaevich | 1 / 16 |
 | AS218342 | LTD "GOODNET" | 1 / 1 |
 | AS218397 | Gebze Technical University | 1 / 1 |
@@ -841,17 +950,23 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | AS219407 | German Khanin | 1 / 4 |
 | AS262287 | Latitude.sh LTDA | 1 / 336 |
 | AS263170 | Netsys | 1 / 12 |
+| AS271990 | AIRNET, COPROPIEDAD | 1 / 2 |
 | AS393506 | MY.COM US, INC. | 3 / 5 |
 | AS393698 | SW USA LLC | 1 / 10 |
 | AS393886 | Leaseweb USA, Inc. | 1 / 51 |
 | AS394161 | Tesla Motors, Inc. | 1 / 108 |
+| AS394838 | Pulse | 1 / 6 |
 | AS394996 | Paperspace | 1 / 53 |
 | AS395717 | Wasabi Technologies, Inc. | 2 / 20 |
 | AS395954 | Leaseweb USA, Inc. | 1 / 199 |
 | AS396362 | Leaseweb USA, Inc. | 1 / 79 |
+| AS396982 | Google Cloud Platform | 5 / 3924 |
 | AS398576 | Premium Choice Broadband | 1 / 33 |
+| AS398823 | PEG TECH INC | 1 / 95 |
 | AS399275 | Solid Systems LLC | 1 / 45 |
 | AS400672 | PhoenixNAP LLC | 1 / 4 |
+| AS400848 | DHI TECHNICAL SERVICES LLC | 1 / 3 |
+| AS402506 | Zenixcloud Inc | 1 / 44 |
 
 Домены указаны по сохранённым ответам DNS и BGP. IP должен входить и в анонс этого ASN, и в опубликованную подсеть. «Нет наблюдений» означает, что в сохранённых данных такой связи нет.
 
@@ -866,7 +981,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `38.0.0.0/8` | `38.91.100.0/23` | Нет наблюдений |
+| `38.0.0.0/8` | `38.28.210.235/32`, `38.52.147.22/32`, `38.72.84.234/32`, `38.91.100.0/23` | Ручное разрешение `torrent` |
 | `130.117.0.0/16` | `130.117.0.0/16` | `c60.img.avito.st` (`130.117.76.67`), `c70.img.avito.st` (`130.117.76.67`), `c80.img.avito.st` (`130.117.76.67`), `c90.img.avito.st` (`130.117.76.67`), `cdn.3dnews.ru` (`130.117.76.67`), `cdn.dostaevsky.ru` (`130.117.76.67`), `qcdnfront.winline.ru` (`130.117.76.67`), `qcdnwsys.winline.ru` (`130.117.76.67`), `rstatic.citilink.ru` (`130.117.76.67`), `static.yoomoney.ru` (`130.117.76.67`) |
 | `130.117.5.0/24` | `130.117.0.0/16` | Нет наблюдений |
 | `130.117.10.0/24` | `130.117.0.0/16` | Нет наблюдений |
@@ -887,6 +1002,30 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `130.117.206.0/24` | `130.117.0.0/16` | Нет наблюдений |
 | `130.117.233.0/24` | `130.117.0.0/16` | Нет наблюдений |
 | `130.117.245.0/24` | `130.117.0.0/16` | Нет наблюдений |
+
+## AS701 — Verizon Business
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `72.80.0.0/16` | `72.80.40.72/32` | Ручное разрешение `torrent` |
+
+## AS749 — United States Department of Defense (DoD)
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `26.0.0.0/8` | `26.26.26.3/32` | Ручное разрешение `torrent` |
+
+## AS835 — GoCodeIT Inc
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `74.119.149.0/24` | `74.119.149.136/32` | Ручное разрешение `torrent` |
+
+## AS2119 — Telenor Norge AS
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `62.16.128.0/17` | `62.16.245.253/32` | Ручное разрешение `torrent` |
 
 ## AS2854 — LLC Orange Business Services
 
@@ -915,7 +1054,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `46.42.128.0/18` | `46.42.186.0/23`, `46.42.188.0/22` | Ручной импорт |
+| `46.42.128.0/18` | `46.42.185.0/24`, `46.42.186.0/23`, `46.42.188.0/22` | Ручной импорт |
 | `62.105.128.0/19` | `62.105.128.0/19` | `tms.gpmdata.ru` (`62.105.142.42`) |
 | `62.105.138.0/24` | `62.105.128.0/19` | Нет наблюдений |
 | `62.105.140.0/24` | `62.105.128.0/19` | Нет наблюдений |
@@ -948,16 +1087,16 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `79.104.222.0/24` | `79.104.192.0/19` | Нет наблюдений |
 | `79.104.223.0/24` | `79.104.192.0/19` | Нет наблюдений |
 | `80.243.79.0/24` | `80.243.79.0/24` | `sentry-relay.beeline.ru` (`80.243.79.5`), `toggles.beeline.ru` (`80.243.79.219`) |
-| `81.9.0.0/17` | `81.9.0.0/17` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`81.9.29.221`), `ads-storage.avito.ru` (`81.9.20.200`), `cdn-s01.rambler.ru` (`81.9.20.125`), `cdn-video.cloud.ru` (`81.9.20.125`), `cdn.cloud.ru` (`81.9.20.125`), `cdn.selectel.ru` (`81.9.20.93`), `cdn.selectel.ru` (`81.9.29.221`), `cdn.t-static.ru` (`81.9.20.89`), `cdn.uxfeedback.ru` (`81.9.20.93`), `cdn.uxfeedback.ru` (`81.9.29.221`), `certs.t-bank-app.ru` (`81.9.20.89`), `img.vkusvill.ru` (`81.9.29.221`), `sso-forms-prod.t-static.ru` (`81.9.20.89`), `static.videonow.ru` (`81.9.20.125`), `www.cdn-tinkoff.ru` (`81.9.20.89`) |
+| `81.9.0.0/17` | `81.9.0.0/17` | `50.img.avito.st` (`81.9.20.200`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`81.9.29.221`), `ads-storage.avito.ru` (`81.9.20.200`), `cdn-s01.rambler.ru` (`81.9.20.125`), `cdn-video.cloud.ru` (`81.9.20.125`), `cdn.cloud.ru` (`81.9.20.125`), `cdn.selectel.ru` (`81.9.20.93`), `cdn.selectel.ru` (`81.9.29.221`), `cdn.t-static.ru` (`81.9.20.89`), `cdn.tbank-online.com` (`81.9.20.89`), `cdn.uxfeedback.ru` (`81.9.20.93`), `cdn.uxfeedback.ru` (`81.9.29.221`), `certs.t-bank-app.ru` (`81.9.20.89`), `cstatic-ru-cv.weborama-tech.ru` (`81.9.20.125`), `img.vkusvill.ru` (`81.9.29.221`), `imgproxy-cdn.tbank-online.com` (`81.9.20.89`), `mobile-bank-cdn-fb.tinkoff.ru` (`81.9.20.89`), `sso-forms-prod.t-static.ru` (`81.9.20.89`), `st.top100.ru` (`81.9.20.125`), `static.videonow.ru` (`81.9.20.125`), `www.cdn-tinkoff.ru` (`81.9.20.89`) |
 | `81.9.12.0/22` | `81.9.0.0/17` | Нет наблюдений |
-| `81.9.16.0/20` | `81.9.0.0/17` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`81.9.29.221`), `ads-storage.avito.ru` (`81.9.20.200`), `cdn-s01.rambler.ru` (`81.9.20.125`), `cdn-video.cloud.ru` (`81.9.20.125`), `cdn.cloud.ru` (`81.9.20.125`), `cdn.selectel.ru` (`81.9.20.93`), `cdn.selectel.ru` (`81.9.29.221`), `cdn.t-static.ru` (`81.9.20.89`), `cdn.uxfeedback.ru` (`81.9.20.93`), `cdn.uxfeedback.ru` (`81.9.29.221`), `certs.t-bank-app.ru` (`81.9.20.89`), `img.vkusvill.ru` (`81.9.29.221`), `sso-forms-prod.t-static.ru` (`81.9.20.89`), `static.videonow.ru` (`81.9.20.125`), `www.cdn-tinkoff.ru` (`81.9.20.89`) |
+| `81.9.16.0/20` | `81.9.0.0/17` | `50.img.avito.st` (`81.9.20.200`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`81.9.29.221`), `ads-storage.avito.ru` (`81.9.20.200`), `cdn-s01.rambler.ru` (`81.9.20.125`), `cdn-video.cloud.ru` (`81.9.20.125`), `cdn.cloud.ru` (`81.9.20.125`), `cdn.selectel.ru` (`81.9.20.93`), `cdn.selectel.ru` (`81.9.29.221`), `cdn.t-static.ru` (`81.9.20.89`), `cdn.tbank-online.com` (`81.9.20.89`), `cdn.uxfeedback.ru` (`81.9.20.93`), `cdn.uxfeedback.ru` (`81.9.29.221`), `certs.t-bank-app.ru` (`81.9.20.89`), `cstatic-ru-cv.weborama-tech.ru` (`81.9.20.125`), `img.vkusvill.ru` (`81.9.29.221`), `imgproxy-cdn.tbank-online.com` (`81.9.20.89`), `mobile-bank-cdn-fb.tinkoff.ru` (`81.9.20.89`), `sso-forms-prod.t-static.ru` (`81.9.20.89`), `st.top100.ru` (`81.9.20.125`), `static.videonow.ru` (`81.9.20.125`), `www.cdn-tinkoff.ru` (`81.9.20.89`) |
 | `81.9.46.0/24` | `81.9.0.0/17` | Нет наблюдений |
 | `81.9.80.0/20` | `81.9.0.0/17` | Нет наблюдений |
 | `81.9.102.0/24` | `81.9.0.0/17` | Нет наблюдений |
 | `81.9.103.0/24` | `81.9.0.0/17` | Нет наблюдений |
 | `81.9.112.0/20` | `81.9.0.0/17` | Нет наблюдений |
 | `81.9.115.0/24` | `81.9.0.0/17` | Нет наблюдений |
-| `81.211.0.0/17` | `81.211.0.0/17` | `cdn.t-bank-app.ru` (`81.211.66.57`), `certs.t-bank-app.ru` (`81.211.66.57`), `mobile-bank-cdn-fb.tinkoff.ru` (`81.211.66.57`), `river-4-427.rtbcdn.ru` (`81.211.22.1`) |
+| `81.211.0.0/17` | `81.211.0.0/17` | `cdn.t-bank-app.ru` (`81.211.66.57`), `cdn.t-static.ru` (`81.211.66.57`), `certs.t-bank-app.ru` (`81.211.66.57`), `mobile-bank-cdn-fb.tinkoff.ru` (`81.211.66.57`), `river-4-427.rtbcdn.ru` (`81.211.22.1`) |
 | `81.211.46.0/24` | `81.211.0.0/17` | Нет наблюдений |
 | `81.211.80.0/24` | `81.211.0.0/17` | Нет наблюдений |
 | `81.211.86.0/24` | `81.211.0.0/17` | Нет наблюдений |
@@ -968,6 +1107,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `81.222.120.0/24` | `81.222.0.0/17` | Нет наблюдений |
 | `81.222.124.0/23` | `81.222.0.0/17` | Нет наблюдений |
 | `87.229.176.0/21` | `87.229.176.0/21` | `ir-27.ozone.ru` (`87.229.180.66`), `ir-27.ozone.ru` (`87.229.180.67`) |
+| `95.25.210.0/23` | `95.25.211.89/32` | Ручное разрешение `torrent` |
 | `128.75.224.0/19` | `128.75.224.0/19` | `ir-16.ozone.ru` (`128.75.234.66`), `ir-16.ozone.ru` (`128.75.234.67`), `snap.licdn.com` (`128.75.238.144`), `snap.licdn.com` (`128.75.238.160`) |
 | `128.75.230.0/24` | `128.75.224.0/19` | Нет наблюдений |
 | `128.75.232.0/24` | `128.75.224.0/19` | Нет наблюдений |
@@ -979,7 +1119,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `194.154.84.0/24` | `194.154.64.0/19` | Нет наблюдений |
 | `194.154.85.0/24` | `194.154.64.0/19` | Нет наблюдений |
 | `194.154.88.0/24` | `194.154.64.0/19` | Нет наблюдений |
-| `194.186.0.0/16` | `194.186.0.0/16` | `c60.img.avito.st` (`194.186.91.126`), `c70.img.avito.st` (`194.186.91.126`), `c80.img.avito.st` (`194.186.91.126`), `mediatoday.ru` (`194.186.91.196`), `mediatoday.ru` (`194.186.91.197`), `mediatoday.ru` (`194.186.91.198`), `mediatoday.ru` (`194.186.91.199`), `qcdnfront.winline.ru` (`194.186.91.126`), `rstatic.citilink.ru` (`194.186.91.126`), `salam-yar-bln2-202.rtbcdn.ru` (`194.186.149.131`), `traffaret.com` (`194.186.91.196`), `traffaret.com` (`194.186.91.197`), `traffaret.com` (`194.186.91.198`), `traffaret.com` (`194.186.91.199`) |
+| `194.186.0.0/16` | `194.186.0.0/16` | `c60.img.avito.st` (`194.186.91.126`), `c70.img.avito.st` (`194.186.91.126`), `c80.img.avito.st` (`194.186.91.126`), `cdn.3dnews.ru` (`194.186.91.126`), `mediatoday.ru` (`194.186.91.196`), `mediatoday.ru` (`194.186.91.197`), `mediatoday.ru` (`194.186.91.198`), `mediatoday.ru` (`194.186.91.199`), `qcdnfront.winline.ru` (`194.186.91.126`), `rstatic.citilink.ru` (`194.186.91.126`), `salam-yar-bln2-202.rtbcdn.ru` (`194.186.149.131`), `traffaret.com` (`194.186.91.196`), `traffaret.com` (`194.186.91.197`), `traffaret.com` (`194.186.91.198`), `traffaret.com` (`194.186.91.199`) |
 | `194.186.3.0/24` | `194.186.0.0/16` | Нет наблюдений |
 | `194.186.4.0/24` | `194.186.0.0/16` | Нет наблюдений |
 | `194.186.6.0/24` | `194.186.0.0/16` | Нет наблюдений |
@@ -1237,11 +1377,17 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `80.128.0.0/11` | `80.158.16.0/21` | Нет наблюдений |
 
+## AS3352 — TELEFONICA DE ESPANA S.A.U.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `83.34.0.0/16` | `83.34.40.22/32` | Ручное разрешение `torrent` |
+
 ## AS3356 — Lumen (Level 3)
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `4.0.0.0/9` | `4.0.0.0/9` | `crl.kaspersky.com` (`4.28.136.45`), `crl.kaspersky.com` (`4.28.136.57`), `downloads.upd.kaspersky.com` (`4.28.136.38`), `s00.upd.kaspersky.com` (`4.28.136.38`), `s01.upd.kaspersky.com` (`4.28.136.38`), `s02.upd.kaspersky.com` (`4.28.136.38`), `s03.upd.kaspersky.com` (`4.28.136.38`), `s04.upd.kaspersky.com` (`4.28.136.38`), `s05.upd.kaspersky.com` (`4.28.136.38`), `s08.upd.kaspersky.com` (`4.28.136.38`), `s17.upd.kaspersky.com` (`4.28.136.38`) |
+| `4.0.0.0/9` | `4.0.0.0/9` | `crl.kaspersky.com` (`4.28.136.45`), `crl.kaspersky.com` (`4.28.136.57`), `downloads.upd.kaspersky.com` (`4.28.136.38`), `s00.upd.kaspersky.com` (`4.28.136.38`), `s01.upd.kaspersky.com` (`4.28.136.38`), `s02.upd.kaspersky.com` (`4.28.136.38`), `s03.upd.kaspersky.com` (`4.28.136.38`), `s04.upd.kaspersky.com` (`4.28.136.38`), `s05.upd.kaspersky.com` (`4.28.136.38`), `s08.upd.kaspersky.com` (`4.28.136.38`), `s09.upd.kaspersky.com` (`4.28.136.38`), `s17.upd.kaspersky.com` (`4.28.136.38`) |
 | `4.7.16.0/23` | `4.0.0.0/9` | Нет наблюдений |
 | `4.7.138.0/23` | `4.0.0.0/9` | Нет наблюдений |
 | `4.14.26.0/23` | `4.0.0.0/9` | Нет наблюдений |
@@ -1282,7 +1428,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `4.59.252.0/23` | `4.0.0.0/9` | Нет наблюдений |
 | `8.0.0.0/9` | `8.2.108.0/22` | Нет наблюдений |
 | `8.0.0.0/12` | `8.2.108.0/22` | Нет наблюдений |
-| `212.73.192.0/18` | `212.73.192.0/18` | `downloads.upd.kaspersky.com` (`212.73.221.217`), `s04.upd.kaspersky.com` (`212.73.221.217`), `s05.upd.kaspersky.com` (`212.73.221.217`), `s06.upd.kaspersky.com` (`212.73.221.217`), `s08.upd.kaspersky.com` (`212.73.221.217`), `s10.upd.kaspersky.com` (`212.73.221.217`), `s15.upd.kaspersky.com` (`212.73.221.217`), `s16.upd.kaspersky.com` (`212.73.221.217`), `s17.upd.kaspersky.com` (`212.73.221.217`), `s18.upd.kaspersky.com` (`212.73.221.217`) |
+| `212.73.192.0/18` | `212.73.192.0/18` | `downloads.upd.kaspersky.com` (`212.73.221.217`), `s04.upd.kaspersky.com` (`212.73.221.217`), `s05.upd.kaspersky.com` (`212.73.221.217`), `s06.upd.kaspersky.com` (`212.73.221.217`), `s08.upd.kaspersky.com` (`212.73.221.217`), `s09.upd.kaspersky.com` (`212.73.221.217`), `s10.upd.kaspersky.com` (`212.73.221.217`), `s13.upd.kaspersky.com` (`212.73.221.217`), `s14.upd.kaspersky.com` (`212.73.221.217`), `s15.upd.kaspersky.com` (`212.73.221.217`), `s16.upd.kaspersky.com` (`212.73.221.217`), `s17.upd.kaspersky.com` (`212.73.221.217`), `s18.upd.kaspersky.com` (`212.73.221.217`) |
 | `212.73.197.0/24` | `212.73.192.0/18` | Нет наблюдений |
 | `212.73.216.0/24` | `212.73.192.0/18` | Нет наблюдений |
 | `212.73.217.0/24` | `212.73.192.0/18` | Нет наблюдений |
@@ -1292,6 +1438,34 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `213.244.151.0/24` | `213.244.128.0/18` | Нет наблюдений |
 | `213.244.189.0/24` | `213.244.128.0/18` | Нет наблюдений |
 | `213.244.191.0/24` | `213.244.128.0/18` | Нет наблюдений |
+
+## AS3462 — HiNet (Chunghwa Telecom)
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `211.75.0.0/16` | `211.75.205.187/32`, `211.75.205.188/32`, `211.75.210.221/32` | Ручное разрешение `torrent` |
+
+## AS3741 — Dimension Data
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `196.208.0.0/13` | `196.210.108.235/32` | Ручное разрешение `torrent` |
+| `196.208.0.0/14` | `196.210.108.235/32` | Ручное разрешение `torrent` |
+
+## AS4134 — China Telecom Backbone
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `14.208.0.0/12` | `14.213.7.202/32` | Ручное разрешение `torrent` |
+| `60.168.0.0/13` | `60.172.236.18/32` | Ручное разрешение `torrent` |
+| `119.96.0.0/13` | `119.99.167.155/32` | Ручное разрешение `torrent` |
+| `123.244.0.0/14` | `123.245.62.56/32`, `123.245.62.58/32` | Ручное разрешение `torrent` |
+
+## AS4181 — TDS TELECOM
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `135.131.0.0/16` | `135.131.203.149/32` | Ручное разрешение `torrent` |
 
 ## AS4637 — Telstra International Limited
 
@@ -1306,6 +1480,27 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `42.99.224.0/20` | `42.99.128.0/17` | Нет наблюдений |
 | `42.99.254.0/24` | `42.99.128.0/17` | Нет наблюдений |
 
+## AS4713 — NTT Communications Corporation (OCN)
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `114.144.0.0/12` | `114.149.85.98/32` | Ручное разрешение `torrent` |
+
+## AS4766 — Korea Telecom
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `121.128.0.0/11` | `121.132.173.180/32` | Ручное разрешение `torrent` |
+| `121.128.0.0/12` | `121.132.173.180/32` | Ручное разрешение `torrent` |
+| `121.128.0.0/13` | `121.132.173.180/32` | Ручное разрешение `torrent` |
+| `121.160.0.0/11` | `121.184.20.229/32` | Ручное разрешение `torrent` |
+| `121.176.0.0/12` | `121.184.20.229/32` | Ручное разрешение `torrent` |
+| `121.184.0.0/13` | `121.184.20.229/32` | Ручное разрешение `torrent` |
+| `221.144.0.0/12` | `221.153.216.56/32` | Ручное разрешение `torrent` |
+| `221.152.0.0/13` | `221.153.216.56/32` | Ручное разрешение `torrent` |
+| `222.96.0.0/12` | `222.101.241.248/32` | Ручное разрешение `torrent` |
+| `222.96.0.0/13` | `222.101.241.248/32` | Ручное разрешение `torrent` |
+
 ## AS4788 — TM Technology Services Sdn. Bhd.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -1314,11 +1509,49 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `58.27.0.0/18` | `58.27.0.0/17` | `p.typekit.net` (`58.27.0.184`), `p.typekit.net` (`58.27.0.186`) |
 | `58.27.64.0/18` | `58.27.0.0/17` | Нет наблюдений |
 
+## AS4812 — China Telecom Shanghai Province Network
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `114.92.0.0/16` | `114.92.213.244/32` | Ручное разрешение `torrent` |
+| `114.92.128.0/17` | `114.92.213.244/32` | Ручное разрешение `torrent` |
+
+## AS4837 — China Unicom Backbone
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `58.22.0.0/15` | `58.23.221.250/32` | Ручное разрешение `torrent` |
+| `61.52.0.0/15` | `61.52.197.10/32` | Ручное разрешение `torrent` |
+| `123.152.0.0/13` | `123.156.68.154/32` | Ручное разрешение `torrent` |
+| `123.156.0.0/16` | `123.156.68.154/32` | Ручное разрешение `torrent` |
+| `123.188.0.0/14` | `123.188.67.187/32` | Ручное разрешение `torrent` |
+| `124.162.0.0/16` | `124.162.227.26/32` | Ручное разрешение `torrent` |
+| `124.164.0.0/14` | `124.166.250.23/32` | Ручное разрешение `torrent` |
+
 ## AS4847 — China Telecom Beijing Province Network
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `119.255.128.0/19` | `119.255.128.0/20` | Нет наблюдений |
+
+## AS5089 — Virgin Media Limited
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `80.0.0.0/13` | `80.5.80.153/32` | Ручное разрешение `torrent` |
+| `80.4.0.0/15` | `80.5.80.153/32` | Ручное разрешение `torrent` |
+| `80.5.0.0/16` | `80.5.80.153/32` | Ручное разрешение `torrent` |
+| `86.0.0.0/11` | `86.1.253.137/32` | Ручное разрешение `torrent` |
+| `86.0.0.0/13` | `86.1.253.137/32` | Ручное разрешение `torrent` |
+| `86.0.0.0/14` | `86.1.253.137/32` | Ручное разрешение `torrent` |
+| `86.0.0.0/15` | `86.1.253.137/32` | Ручное разрешение `torrent` |
+| `86.1.0.0/16` | `86.1.253.137/32` | Ручное разрешение `torrent` |
+
+## AS5410 — Bouygues Telecom SA
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `176.128.0.0/10` | `176.134.191.96/32`, `176.139.240.12/32` | Ручное разрешение `torrent` |
 
 ## AS5429 — Telecommunications center UMOS, LLC
 
@@ -1334,6 +1567,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `193.140.109.0/24` | `193.140.0.0/16` | Нет наблюдений |
 | `193.140.110.0/24` | `193.140.0.0/16` | Нет наблюдений |
 | `193.140.111.0/24` | `193.140.0.0/16` | Нет наблюдений |
+
+## AS5483 — Magyar Telekom Plc.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `188.156.0.0/15` | `188.157.134.238/32` | Ручное разрешение `torrent` |
 
 ## AS5547 — JSC Orient-Telecom
 
@@ -1352,7 +1591,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `80.231.0.0/16` | `80.231.0.0/16` | `crl.kaspersky.com` (`80.231.123.135`), `downloads.upd.kaspersky.com` (`80.231.123.131`), `downloads.upd.kaspersky.com` (`80.231.123.133`), `downloads.upd.kaspersky.com` (`80.231.123.139`), `s04.upd.kaspersky.com` (`80.231.123.131`), `s05.upd.kaspersky.com` (`80.231.123.131`), `s06.upd.kaspersky.com` (`80.231.123.131`), `s07.upd.kaspersky.com` (`80.231.123.131`), `s07.upd.kaspersky.com` (`80.231.123.139`), `s08.upd.kaspersky.com` (`80.231.123.133`), `s08.upd.kaspersky.com` (`80.231.123.139`), `s09.upd.kaspersky.com` (`80.231.123.133`), `s09.upd.kaspersky.com` (`80.231.123.139`), `s10.upd.kaspersky.com` (`80.231.123.131`), `s10.upd.kaspersky.com` (`80.231.123.133`), `s10.upd.kaspersky.com` (`80.231.123.139`), `s11.upd.kaspersky.com` (`80.231.123.131`), `s11.upd.kaspersky.com` (`80.231.123.133`), `s11.upd.kaspersky.com` (`80.231.123.139`), `s13.upd.kaspersky.com` (`80.231.123.131`), `s14.upd.kaspersky.com` (`80.231.123.131`), `s14.upd.kaspersky.com` (`80.231.123.133`), `s15.upd.kaspersky.com` (`80.231.123.139`), `s16.upd.kaspersky.com` (`80.231.123.131`), `s16.upd.kaspersky.com` (`80.231.123.133`), `s16.upd.kaspersky.com` (`80.231.123.139`), `s17.upd.kaspersky.com` (`80.231.123.131`), `s17.upd.kaspersky.com` (`80.231.123.133`), `s17.upd.kaspersky.com` (`80.231.123.139`), `s18.upd.kaspersky.com` (`80.231.123.133`), `s18.upd.kaspersky.com` (`80.231.123.139`), `s19.upd.kaspersky.com` (`80.231.123.131`), `s19.upd.kaspersky.com` (`80.231.123.133`), `s19.upd.kaspersky.com` (`80.231.123.139`) |
+| `80.231.0.0/16` | `80.231.0.0/16` | `crl.kaspersky.com` (`80.231.123.135`), `downloads.upd.kaspersky.com` (`80.231.123.131`), `downloads.upd.kaspersky.com` (`80.231.123.133`), `downloads.upd.kaspersky.com` (`80.231.123.139`), `s04.upd.kaspersky.com` (`80.231.123.131`), `s05.upd.kaspersky.com` (`80.231.123.131`), `s05.upd.kaspersky.com` (`80.231.123.139`), `s06.upd.kaspersky.com` (`80.231.123.131`), `s06.upd.kaspersky.com` (`80.231.123.133`), `s07.upd.kaspersky.com` (`80.231.123.131`), `s07.upd.kaspersky.com` (`80.231.123.133`), `s07.upd.kaspersky.com` (`80.231.123.139`), `s08.upd.kaspersky.com` (`80.231.123.131`), `s08.upd.kaspersky.com` (`80.231.123.133`), `s08.upd.kaspersky.com` (`80.231.123.139`), `s09.upd.kaspersky.com` (`80.231.123.131`), `s09.upd.kaspersky.com` (`80.231.123.133`), `s09.upd.kaspersky.com` (`80.231.123.139`), `s10.upd.kaspersky.com` (`80.231.123.131`), `s10.upd.kaspersky.com` (`80.231.123.133`), `s10.upd.kaspersky.com` (`80.231.123.139`), `s11.upd.kaspersky.com` (`80.231.123.131`), `s11.upd.kaspersky.com` (`80.231.123.133`), `s11.upd.kaspersky.com` (`80.231.123.139`), `s13.upd.kaspersky.com` (`80.231.123.131`), `s13.upd.kaspersky.com` (`80.231.123.139`), `s14.upd.kaspersky.com` (`80.231.123.131`), `s14.upd.kaspersky.com` (`80.231.123.133`), `s15.upd.kaspersky.com` (`80.231.123.133`), `s15.upd.kaspersky.com` (`80.231.123.139`), `s16.upd.kaspersky.com` (`80.231.123.131`), `s16.upd.kaspersky.com` (`80.231.123.133`), `s16.upd.kaspersky.com` (`80.231.123.139`), `s17.upd.kaspersky.com` (`80.231.123.131`), `s17.upd.kaspersky.com` (`80.231.123.133`), `s17.upd.kaspersky.com` (`80.231.123.139`), `s18.upd.kaspersky.com` (`80.231.123.133`), `s18.upd.kaspersky.com` (`80.231.123.139`), `s19.upd.kaspersky.com` (`80.231.123.131`), `s19.upd.kaspersky.com` (`80.231.123.133`), `s19.upd.kaspersky.com` (`80.231.123.139`) |
 | `80.231.8.0/21` | `80.231.0.0/16` | Нет наблюдений |
 | `80.231.11.0/24` | `80.231.0.0/16` | Нет наблюдений |
 | `80.231.56.0/24` | `80.231.0.0/16` | Нет наблюдений |
@@ -1368,7 +1607,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `66.46.0.0/16` | `66.46.0.0/16` | `downloads.upd.kaspersky.com` (`66.46.92.163`), `s00.upd.kaspersky.com` (`66.46.92.163`), `s02.upd.kaspersky.com` (`66.46.92.163`), `s03.upd.kaspersky.com` (`66.46.92.163`), `s06.upd.kaspersky.com` (`66.46.92.163`), `s07.upd.kaspersky.com` (`66.46.92.163`), `s08.upd.kaspersky.com` (`66.46.92.163`), `s09.upd.kaspersky.com` (`66.46.92.163`) |
+| `66.46.0.0/16` | `66.46.0.0/16` | `downloads.upd.kaspersky.com` (`66.46.92.163`), `s00.upd.kaspersky.com` (`66.46.92.163`), `s02.upd.kaspersky.com` (`66.46.92.163`), `s03.upd.kaspersky.com` (`66.46.92.163`), `s04.upd.kaspersky.com` (`66.46.92.163`), `s05.upd.kaspersky.com` (`66.46.92.163`), `s06.upd.kaspersky.com` (`66.46.92.163`), `s07.upd.kaspersky.com` (`66.46.92.163`), `s08.upd.kaspersky.com` (`66.46.92.163`), `s09.upd.kaspersky.com` (`66.46.92.163`) |
 
 ## AS6619 — SamsungSDS Inc.
 
@@ -1386,6 +1625,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `37.212.0.0/14` | `37.215.15.123/32` | Ручное разрешение `torrent` |
+| `37.215.8.0/21` | `37.215.15.123/32` | Ручное разрешение `torrent` |
 | `178.172.160.0/22` | `178.172.160.0/22` | Ручной импорт |
 | `185.179.81.0/24` | `185.179.81.0/24` | Ручной импорт |
 | `194.158.192.0/19` | `194.158.192.0/19` | `pic.rtbcdn.ru` (`194.158.197.62`), `static.rtbcdn.ru` (`194.158.197.62`) |
@@ -1398,6 +1639,19 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `194.158.212.0/24` | `194.158.192.0/19` | Нет наблюдений |
 | `194.158.213.0/24` | `194.158.192.0/19` | Нет наблюдений |
 | `194.158.216.0/24` | `194.158.192.0/19` | Нет наблюдений |
+
+## AS6752 — ANDORRA TELECOM, S.A.U.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.87.44.0/22` | `185.87.45.163/32` | Ручное разрешение `torrent` |
+| `185.87.44.0/23` | `185.87.45.163/32` | Ручное разрешение `torrent` |
+
+## AS6762 — Telecom Italia Sparkle (Seabone)
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `5.178.40.0/21` | `5.178.40.0/21` | `code.createjs.com` (`5.178.43.112`), `code.createjs.com` (`5.178.43.98`), `sf16-website-login.neutral.ttwstatic.com` (`5.178.43.91`), `sf16-website-login.neutral.ttwstatic.com` (`5.178.43.97`) |
 
 ## AS6774 — BICS (Belgacom)
 
@@ -1416,6 +1670,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `212.220.222.0/23` | `212.220.0.0/16` | Нет наблюдений |
+
+## AS6855 — Slovak Telekom, a.s.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `212.5.192.0/19` | `212.5.199.96/32` | Ручное разрешение `torrent` |
 
 ## AS6856 — AO IK "Informsvyaz-Chernozemye"
 
@@ -1439,13 +1699,19 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `209.51.160.0/19` | `209.51.160.0/19` | `downloads.upd.kaspersky.com` (`209.51.171.230`), `s00.upd.kaspersky.com` (`209.51.171.230`), `s01.upd.kaspersky.com` (`209.51.171.230`), `s03.upd.kaspersky.com` (`209.51.171.230`), `s04.upd.kaspersky.com` (`209.51.171.230`), `s05.upd.kaspersky.com` (`209.51.171.230`), `s06.upd.kaspersky.com` (`209.51.171.230`), `s07.upd.kaspersky.com` (`209.51.171.230`), `s08.upd.kaspersky.com` (`209.51.171.230`), `s09.upd.kaspersky.com` (`209.51.171.230`) |
+| `209.51.160.0/19` | `209.51.160.0/19` | `downloads.upd.kaspersky.com` (`209.51.171.230`), `s00.upd.kaspersky.com` (`209.51.171.230`), `s01.upd.kaspersky.com` (`209.51.171.230`), `s03.upd.kaspersky.com` (`209.51.171.230`), `s04.upd.kaspersky.com` (`209.51.171.230`), `s05.upd.kaspersky.com` (`209.51.171.230`), `s06.upd.kaspersky.com` (`209.51.171.230`), `s07.upd.kaspersky.com` (`209.51.171.230`), `s08.upd.kaspersky.com` (`209.51.171.230`), `s09.upd.kaspersky.com` (`209.51.171.230`), `s16.upd.kaspersky.com` (`209.51.171.230`) |
 
 ## AS7377 — University of California, San Diego
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `44.0.0.0/9` | `44.32.144.0/22` | Входной ASN `AS210756`, Ручной импорт |
+
+## AS7418 — TELEFÓNICA CHILE S.A.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `190.22.0.0/16` | `190.22.34.84/32` | Ручное разрешение `torrent` |
 
 ## AS7552 — Viettel Group
 
@@ -1942,6 +2208,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `116.111.248.0/22` | `116.96.0.0/12` | Нет наблюдений |
 | `116.111.252.0/22` | `116.96.0.0/12` | Нет наблюдений |
 
+## AS7941 — Internet Archive
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `207.241.224.0/20` | `207.241.226.111/32`, `207.241.231.226/32` | Ручное разрешение `torrent` |
+| `207.241.226.0/24` | `207.241.226.111/32` | Ручное разрешение `torrent` |
+| `207.241.231.0/24` | `207.241.231.226/32` | Ручное разрешение `torrent` |
+
 ## AS7979 — Servers.com, Inc.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -1997,6 +2271,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `194.226.116.0/23` | `194.226.0.0/16` | Входной ASN `AS8291`, Ручной импорт |
 | `194.226.118.0/23` | `194.226.0.0/16` | Входной ASN `AS8291`, Ручной импорт |
 
+## AS8334 — JOINT-STOCK COMPANY "TELEPORT TELECOM"
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `46.188.0.0/17` | `46.188.15.49/32` | Ручное разрешение `torrent` |
+
 ## AS8342 — JSC RTComm.RU
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -2021,11 +2301,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `5.189.208.0/21` | `5.189.192.0/19` | Ручной импорт |
 | `5.189.209.0/24` | `5.189.192.0/19` | Ручной импорт |
 | `5.189.214.0/24` | `5.189.192.0/19` | Ручной импорт |
+| `77.66.128.0/17` | `77.66.192.200/32` | Ручное разрешение `torrent` |
 | `77.105.187.0/24` | `77.105.176.0/20` | Ручной импорт |
 | `81.195.0.0/16` | `81.195.169.0/24` | Ручной импорт |
 | `81.195.169.0/24` | `81.195.169.0/24` | Ручной импорт |
 | `89.169.80.0/20` | `89.169.80.0/20` | `qp-storage.media.mts.ru` (`89.169.90.10`), `qp-storage.media.mts.ru` (`89.169.90.11`) |
 | `89.169.88.0/24` | `89.169.80.0/20` | Нет наблюдений |
+| `94.243.8.0/21` | `94.243.15.248/32` | Ручное разрешение `torrent` |
 | `176.118.16.0/20` | `176.118.16.0/20` | `itms.ru` (`176.118.20.99`) |
 | `176.118.18.0/23` | `176.118.16.0/20` | Нет наблюдений |
 | `176.118.20.0/22` | `176.118.16.0/20` | `itms.ru` (`176.118.20.99`) |
@@ -2038,7 +2320,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `212.30.174.0/24` | `212.30.128.0/18` | Нет наблюдений |
 | `212.30.184.0/23` | `212.30.128.0/18` | Нет наблюдений |
 | `212.30.191.0/24` | `212.30.128.0/18` | Нет наблюдений |
-| `212.109.208.0/21` | `212.109.208.0/21` | `c60.img.avito.st` (`212.109.211.137`), `c70.img.avito.st` (`212.109.211.136`), `c70.img.avito.st` (`212.109.211.137`), `c80.img.avito.st` (`212.109.211.136`), `c80.img.avito.st` (`212.109.211.137`), `c90.img.avito.st` (`212.109.211.136`), `c90.img.avito.st` (`212.109.211.137`), `cdn.3dnews.ru` (`212.109.211.136`), `cdn.dostaevsky.ru` (`212.109.211.136`), `cdn.dostaevsky.ru` (`212.109.211.137`), `qcdnfront.winline.ru` (`212.109.211.136`), `qcdnfront.winline.ru` (`212.109.211.137`), `qcdnwsys.winline.ru` (`212.109.211.136`), `qcdnwsys.winline.ru` (`212.109.211.137`), `rstatic.citilink.ru` (`212.109.211.136`), `static.yoomoney.ru` (`212.109.211.136`), `static.yoomoney.ru` (`212.109.211.137`) |
+| `212.109.208.0/21` | `212.109.208.0/21` | `c60.img.avito.st` (`212.109.211.136`), `c60.img.avito.st` (`212.109.211.137`), `c70.img.avito.st` (`212.109.211.136`), `c70.img.avito.st` (`212.109.211.137`), `c80.img.avito.st` (`212.109.211.136`), `c80.img.avito.st` (`212.109.211.137`), `c90.img.avito.st` (`212.109.211.136`), `c90.img.avito.st` (`212.109.211.137`), `cdn.3dnews.ru` (`212.109.211.136`), `cdn.dostaevsky.ru` (`212.109.211.136`), `cdn.dostaevsky.ru` (`212.109.211.137`), `qcdnfront.winline.ru` (`212.109.211.136`), `qcdnfront.winline.ru` (`212.109.211.137`), `qcdnwsys.winline.ru` (`212.109.211.136`), `qcdnwsys.winline.ru` (`212.109.211.137`), `rstatic.citilink.ru` (`212.109.211.136`), `rstatic.citilink.ru` (`212.109.211.137`), `static.yoomoney.ru` (`212.109.211.136`), `static.yoomoney.ru` (`212.109.211.137`) |
 | `212.109.214.0/23` | `212.109.208.0/21` | Нет наблюдений |
 | `212.188.0.0/17` | `212.188.0.0/17` | `ext-cloudcdn-rukzn01mts-01.cdn.yandex.net` (`212.188.75.5`), `ext-strm-rukzn01mts-01.strm.yandex.net` (`212.188.75.6`), `p.typekit.net` (`212.188.39.43`), `p.typekit.net` (`212.188.39.72`), `river-3-301.rtbcdn.ru` (`212.188.44.109`), `river-3-393.rtbcdn.ru` (`212.188.44.125`), `vk60-1.vkuser.net` (`212.188.25.34`), `vk60-2.vkuser.net` (`212.188.25.35`) |
 | `212.188.4.0/24` | `212.188.0.0/17` | Нет наблюдений |
@@ -2073,12 +2355,26 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `94.24.192.0/18` | `94.24.192.0/18` | `ext-cloudcdn-rucek04intsv-01.cdn.yandex.net` (`94.24.247.230`) |
 
+## AS8400 — Telekom Srbija a.d.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `178.220.0.0/15` | `178.220.151.201/32` | Ручное разрешение `torrent` |
+
 ## AS8402 — PJSC Vimpelcom
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `62.205.160.0/19` | `62.205.160.0/19` | `river-3-3119.rtbcdn.ru` (`62.205.160.69`) |
 | `62.205.167.0/24` | `62.205.160.0/19` | Нет наблюдений |
+| `83.102.128.0/17` | `83.102.180.21/32` | Ручное разрешение `torrent` |
+| `89.178.0.0/15` | `89.179.241.50/32` | Ручное разрешение `torrent` |
+| `89.179.0.0/16` | `89.179.241.50/32` | Ручное разрешение `torrent` |
+| `95.24.0.0/13` | `95.24.150.218/32`, `95.25.82.39/32`, `95.25.211.89/32`, `95.26.152.116/32` | Ручное разрешение `torrent` |
+| `95.24.0.0/15` | `95.24.150.218/32`, `95.25.82.39/32`, `95.25.211.89/32` | Ручное разрешение `torrent` |
+| `95.24.148.0/22` | `95.24.150.218/32` | Ручное разрешение `torrent` |
+| `95.26.0.0/15` | `95.26.152.116/32` | Ручное разрешение `torrent` |
+| `95.26.152.0/23` | `95.26.152.116/32` | Ручное разрешение `torrent` |
 | `128.72.0.0/14` | `128.75.224.0/19` | Нет наблюдений |
 
 ## AS8456 — Bogazici University
@@ -2100,6 +2396,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `193.140.204.0/24` | `193.140.0.0/16` | Нет наблюдений |
 | `193.140.208.0/21` | `193.140.0.0/16` | Нет наблюдений |
 | `193.140.213.0/24` | `193.140.0.0/16` | Нет наблюдений |
+
+## AS8473 — Bahnhof AB
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `79.136.0.0/17` | `79.136.39.16/32` | Ручное разрешение `torrent` |
+
+## AS8491 — Scientific-Production Enterprise Business Sviaz Holding LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `89.188.160.0/19` | `89.188.167.0/24` | Нет наблюдений |
 
 ## AS8492 — "OBIT" Ltd.
 
@@ -2160,6 +2468,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `84.47.178.0/24` | `84.47.178.0/24` | `river-4-417.rtbcdn.ru` (`84.47.178.146`) |
 | `213.208.168.0/23` | `213.208.168.0/23` | Ручной импорт |
 
+## AS8680 — Sure (Guernsey) Limited
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `62.68.160.0/19` | `62.68.175.203/32` | Ручное разрешение `torrent` |
+| `62.68.175.0/24` | `62.68.175.203/32` | Ручное разрешение `torrent` |
+
 ## AS8732 — JSC Comcor
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -2212,7 +2527,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `31.222.226.0/24` | `31.222.226.0/24` | `20.img.avito.st` (`31.222.226.212`), `30.img.avito.st` (`31.222.226.212`), `50.img.avito.st` (`31.222.226.212`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`31.222.226.200`), `ads-storage.avito.ru` (`31.222.226.212`), `cdn-2.facecast.net` (`31.222.226.194`), `static.avito.ru` (`31.222.226.212`), `static.okko.tv` (`31.222.226.200`), `www.avito.st` (`31.222.226.212`) |
+| `31.222.226.0/24` | `31.222.226.0/24` | `20.img.avito.st` (`31.222.226.212`), `30.img.avito.st` (`31.222.226.212`), `40.img.avito.st` (`31.222.226.212`), `50.img.avito.st` (`31.222.226.212`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`31.222.226.200`), `ads-storage.avito.ru` (`31.222.226.212`), `cdn-2.facecast.net` (`31.222.226.194`), `static.avito.ru` (`31.222.226.212`), `static.okko.tv` (`31.222.226.200`), `www.avito.st` (`31.222.226.212`) |
 | `88.210.36.0/23` | `88.210.36.0/23` | `20.img.avito.st` (`88.210.36.215`), `30.img.avito.st` (`88.210.36.215`), `50.img.avito.st` (`88.210.36.215`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`88.210.36.203`), `ads-storage.avito.ru` (`88.210.36.215`), `cdn-2.facecast.net` (`88.210.36.162`), `cdn.retailrocket.ru` (`88.210.36.208`), `static.avito.ru` (`88.210.36.215`), `static.okko.tv` (`88.210.36.203`), `www.avito.st` (`88.210.36.215`) |
 
 ## AS8851 — GCI Network Solutions Limited
@@ -2290,7 +2605,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `31.131.196.0/23` | `31.131.196.0/23` | `c60.img.avito.st` (`31.131.197.240`), `c70.img.avito.st` (`31.131.197.240`), `c90.img.avito.st` (`31.131.197.240`), `cdn.3dnews.ru` (`31.131.197.240`), `cdn.dostaevsky.ru` (`31.131.197.240`), `qcdnfront.winline.ru` (`31.131.197.240`), `qcdnwsys.winline.ru` (`31.131.197.240`), `rstatic.citilink.ru` (`31.131.197.240`), `static.yoomoney.ru` (`31.131.197.240`) |
+| `31.131.196.0/23` | `31.131.196.0/23` | `c60.img.avito.st` (`31.131.197.240`), `c70.img.avito.st` (`31.131.197.240`), `c80.img.avito.st` (`31.131.197.240`), `c90.img.avito.st` (`31.131.197.240`), `cdn.3dnews.ru` (`31.131.197.240`), `cdn.dostaevsky.ru` (`31.131.197.240`), `qcdnfront.winline.ru` (`31.131.197.240`), `qcdnwsys.winline.ru` (`31.131.197.240`), `rstatic.citilink.ru` (`31.131.197.240`), `static.yoomoney.ru` (`31.131.197.240`) |
 | `37.230.237.0/24` | `37.230.128.0/17` | Ручной импорт |
 | `83.172.48.0/21` | `83.172.48.0/21` | `salam-spbsed-ihome2-d184.rtbcdn.ru` (`83.172.52.170`) |
 
@@ -2376,6 +2691,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `147.45.109.0/24` | `147.45.109.0/24` | `t.dsp.nitrortb.ru` (`147.45.109.27`) |
 | `176.57.223.0/24` | `176.57.223.0/24` | `sentry.timeweb.cloud` (`176.57.223.40`), `sentry.timeweb.net` (`176.57.223.40`) |
 | `176.124.211.0/24` | `176.124.211.0/24` | `rtb.alfasense.com` (`176.124.211.107`) |
+| `186.246.3.0/24` | `186.246.3.0/24` | `monet-ads.online` (`186.246.3.150`) |
 | `188.225.21.0/24` | `188.225.21.0/24` | Ручной импорт |
 | `188.225.82.0/24` | `188.225.82.0/24` | `rtb.alfasense.com` (`188.225.82.14`) |
 | `200.165.231.0/24` | `200.165.231.0/24` | `t.dsp.abdm.ru` (`200.165.231.191`) |
@@ -2383,6 +2699,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `200.169.191.0/24` | `200.169.191.0/24` | `t.fabuza.ru` (`200.169.191.240`), `uxr.is` (`200.169.191.240`) |
 | `201.51.6.0/24` | `201.51.6.0/24` | `pushv2.devtek.ru` (`201.51.6.249`) |
 | `217.78.234.0/24` | `217.78.234.0/24` | `s3.twcstorage.ru` (`217.78.234.145`) |
+
+## AS9141 — P4 Sp. z o.o.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `87.207.128.0/17` | `87.207.166.229/32` | Ручное разрешение `torrent` |
 
 ## AS9198 — JSC Kazakhtelecom
 
@@ -2405,14 +2727,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `88.204.252.0/24` | `88.204.128.0/17` | Нет наблюдений |
 | `88.204.254.0/24` | `88.204.128.0/17` | Нет наблюдений |
 | `88.204.255.0/24` | `88.204.128.0/17` | Нет наблюдений |
-| `89.218.0.0/16` | `89.218.0.0/16` | `20.img.avito.st` (`89.218.82.58`), `50.img.avito.st` (`89.218.82.58`), `ads-storage.avito.ru` (`89.218.82.58`), `cdn-c.skcrtxr.com` (`89.218.82.187`), `cdn-s01.rambler.ru` (`89.218.82.187`), `cdn-v.skcrtxr.com` (`89.218.82.187`), `cdn-video.cloud.ru` (`89.218.82.187`), `cdn.cloud.ru` (`89.218.82.187`), `cdn.retailrocket.ru` (`89.218.82.24`), `cdn.skcrtxr.com` (`89.218.82.187`), `cstatic-ru-cv.weborama-tech.ru` (`89.218.82.187`), `main-cdn.sbermegamarket.ru` (`89.218.82.187`), `st.top100.ru` (`89.218.82.187`), `static.avito.ru` (`89.218.82.58`), `static.videonow.ru` (`89.218.82.187`) |
+| `89.218.0.0/16` | `89.218.0.0/16` | `20.img.avito.st` (`89.218.82.58`), `50.img.avito.st` (`89.218.82.58`), `ads-storage.avito.ru` (`89.218.82.58`), `cdn-c.skcrtxr.com` (`89.218.82.187`), `cdn-s01.rambler.ru` (`89.218.82.187`), `cdn-v.skcrtxr.com` (`89.218.82.187`), `cdn-video.cloud.ru` (`89.218.82.187`), `cdn.cloud.ru` (`89.218.82.187`), `cdn.dsp-rambler.ru` (`89.218.82.187`), `cdn.retailrocket.ru` (`89.218.82.24`), `cdn.skcrtxr.com` (`89.218.82.187`), `cstatic-ru-cv.weborama-tech.ru` (`89.218.82.187`), `main-cdn.sbermegamarket.ru` (`89.218.82.187`), `st.top100.ru` (`89.218.82.187`), `static.avito.ru` (`89.218.82.58`), `static.videonow.ru` (`89.218.82.187`) |
 | `89.218.0.0/19` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.15.0/24` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.32.0/20` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.48.0/21` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.57.0/24` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.58.0/24` | `89.218.0.0/16` | Нет наблюдений |
-| `89.218.64.0/19` | `89.218.0.0/16` | `20.img.avito.st` (`89.218.82.58`), `50.img.avito.st` (`89.218.82.58`), `ads-storage.avito.ru` (`89.218.82.58`), `cdn-c.skcrtxr.com` (`89.218.82.187`), `cdn-s01.rambler.ru` (`89.218.82.187`), `cdn-v.skcrtxr.com` (`89.218.82.187`), `cdn-video.cloud.ru` (`89.218.82.187`), `cdn.cloud.ru` (`89.218.82.187`), `cdn.retailrocket.ru` (`89.218.82.24`), `cdn.skcrtxr.com` (`89.218.82.187`), `cstatic-ru-cv.weborama-tech.ru` (`89.218.82.187`), `main-cdn.sbermegamarket.ru` (`89.218.82.187`), `st.top100.ru` (`89.218.82.187`), `static.avito.ru` (`89.218.82.58`), `static.videonow.ru` (`89.218.82.187`) |
+| `89.218.64.0/19` | `89.218.0.0/16` | `20.img.avito.st` (`89.218.82.58`), `50.img.avito.st` (`89.218.82.58`), `ads-storage.avito.ru` (`89.218.82.58`), `cdn-c.skcrtxr.com` (`89.218.82.187`), `cdn-s01.rambler.ru` (`89.218.82.187`), `cdn-v.skcrtxr.com` (`89.218.82.187`), `cdn-video.cloud.ru` (`89.218.82.187`), `cdn.cloud.ru` (`89.218.82.187`), `cdn.dsp-rambler.ru` (`89.218.82.187`), `cdn.retailrocket.ru` (`89.218.82.24`), `cdn.skcrtxr.com` (`89.218.82.187`), `cstatic-ru-cv.weborama-tech.ru` (`89.218.82.187`), `main-cdn.sbermegamarket.ru` (`89.218.82.187`), `st.top100.ru` (`89.218.82.187`), `static.avito.ru` (`89.218.82.58`), `static.videonow.ru` (`89.218.82.187`) |
 | `89.218.71.0/24` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.96.0/20` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.112.0/22` | `89.218.0.0/16` | Нет наблюдений |
@@ -2429,10 +2751,52 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `89.218.224.0/21` | `89.218.0.0/16` | Нет наблюдений |
 | `89.218.232.0/21` | `89.218.0.0/16` | Нет наблюдений |
 
+## AS9498 — Bharti Airtel Ltd.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `182.72.0.0/16` | `182.72.138.186/32` | Ручное разрешение `torrent` |
+| `182.72.138.0/24` | `182.72.138.186/32` | Ручное разрешение `torrent` |
+
+## AS9541 — Cyber Internet Services (Pvt) Ltd.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `101.53.225.0/24` | `101.53.225.214/32` | Ручное разрешение `torrent` |
+| `101.53.233.0/24` | `101.53.233.88/32` | Ручное разрешение `torrent` |
+| `103.18.14.0/24` | `103.18.14.11/32` | Ручное разрешение `torrent` |
+| `103.213.112.0/24` | `103.213.112.160/32` | Ручное разрешение `torrent` |
+| `139.135.43.0/24` | `139.135.43.132/32` | Ручное разрешение `torrent` |
+| `144.48.128.0/21` | `144.48.130.181/32` | Ручное разрешение `torrent` |
+| `144.48.130.0/24` | `144.48.130.181/32` | Ручное разрешение `torrent` |
+| `202.47.48.0/21` | `202.47.53.197/32` | Ручное разрешение `torrent` |
+| `202.47.53.0/24` | `202.47.53.197/32` | Ручное разрешение `torrent` |
+
+## AS9808 — China Mobile Backbone
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `36.128.0.0/10` | `36.151.74.42/32` | Ручное разрешение `torrent` |
+
+## AS9829 — BSNL (Bharat Sanchar Nigam Ltd)
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `59.97.240.0/20` | `59.97.248.79/32` | Ручное разрешение `torrent` |
+
+## AS10620 — Telmex Colombia S.A.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `181.50.20.0/22` | `181.50.23.8/32` | Ручное разрешение `torrent` |
+
 ## AS12389 — PJSC Rostelecom
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `2.60.0.0/14` | `2.63.200.46/32` | Ручное разрешение `torrent` |
+| `2.63.200.0/23` | `2.63.200.46/32` | Ручное разрешение `torrent` |
+| `2.63.200.0/24` | `2.63.200.46/32` | Ручное разрешение `torrent` |
 | `5.136.0.0/13` | `5.136.0.0/13` | `2fa-gd.rt.ru` (`5.143.229.69`), `2fa-gd.rt.ru` (`5.143.230.69`), `izbirkom.ru` (`5.143.246.137`), `keyastromgate.rt.ru` (`5.143.229.53`), `keyastromgate.rt.ru` (`5.143.230.53`) |
 | `5.136.0.0/15` | `5.136.0.0/13` | Нет наблюдений |
 | `5.136.0.0/21` | `5.136.0.0/13` | Нет наблюдений |
@@ -2486,7 +2850,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `5.139.236.0/23` | `5.136.0.0/13` | Нет наблюдений |
 | `5.139.240.0/21` | `5.136.0.0/13` | Нет наблюдений |
 | `5.139.248.0/21` | `5.136.0.0/13` | Нет наблюдений |
-| `5.140.0.0/19` | `5.136.0.0/13` | Нет наблюдений |
+| `5.140.0.0/19` | `5.136.0.0/13` | Ручное разрешение `torrent` |
 | `5.140.32.0/20` | `5.136.0.0/13` | Нет наблюдений |
 | `5.140.48.0/20` | `5.136.0.0/13` | Нет наблюдений |
 | `5.140.64.0/19` | `5.136.0.0/13` | Нет наблюдений |
@@ -2793,6 +3157,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `87.226.211.0/24` | `87.226.128.0/17` | Нет наблюдений |
 | `87.226.212.0/24` | `87.226.128.0/17` | Нет наблюдений |
 | `87.226.238.0/24` | `87.226.128.0/17` | Нет наблюдений |
+| `88.147.128.0/17` | `88.147.185.20/32` | Ручное разрешение `torrent` |
 | `92.50.192.0/18` | `92.50.192.0/18` | `bitrix24.team` (`92.50.195.50`) |
 | `92.50.211.0/24` | `92.50.192.0/18` | Нет наблюдений |
 | `92.50.222.0/24` | `92.50.192.0/18` | Нет наблюдений |
@@ -2814,7 +3179,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `95.156.97.0/24` | `95.156.64.0/18` | Нет наблюдений |
 | `95.156.114.0/24` | `95.156.64.0/18` | Нет наблюдений |
 | `95.156.126.0/24` | `95.156.64.0/18` | Нет наблюдений |
-| `95.167.0.0/16` | `95.167.0.0/16` | `b2c.passport.rt.ru` (`95.167.23.1`), `blogcdn.rt.ru` (`95.167.23.25`), `crl.kaspersky.com` (`95.167.139.3`), `pic.rtbcdn.ru` (`95.167.133.3`), `rt-api.rt.ru` (`95.167.23.25`), `rt-static-cdn.rt.ru` (`95.167.23.23`), `rt-static.rt.ru` (`95.167.23.23`), `s04.upd.kaspersky.com` (`95.167.139.13`), `s05.upd.kaspersky.com` (`95.167.139.13`), `s06.upd.kaspersky.com` (`95.167.139.13`), `s11.upd.kaspersky.com` (`95.167.139.6`), `s12.upd.kaspersky.com` (`95.167.139.6`), `s13.upd.kaspersky.com` (`95.167.139.6`), `s14.upd.kaspersky.com` (`95.167.139.6`), `s19.upd.kaspersky.com` (`95.167.139.6`), `spb.rt.ru` (`95.167.23.6`), `static.rtbcdn.ru` (`95.167.133.3`), `www.rt.ru` (`95.167.23.6`) |
+| `95.167.0.0/16` | `95.167.0.0/16` | `b2c.passport.rt.ru` (`95.167.23.1`), `blogcdn.rt.ru` (`95.167.23.25`), `crl.kaspersky.com` (`95.167.139.3`), `downloads.upd.kaspersky.com` (`95.167.139.13`), `pic.rtbcdn.ru` (`95.167.133.3`), `rt-api.rt.ru` (`95.167.23.25`), `rt-static-cdn.rt.ru` (`95.167.23.23`), `rt-static.rt.ru` (`95.167.23.23`), `s04.upd.kaspersky.com` (`95.167.139.13`), `s05.upd.kaspersky.com` (`95.167.139.13`), `s06.upd.kaspersky.com` (`95.167.139.13`), `s11.upd.kaspersky.com` (`95.167.139.6`), `s12.upd.kaspersky.com` (`95.167.139.6`), `s13.upd.kaspersky.com` (`95.167.139.6`), `s14.upd.kaspersky.com` (`95.167.139.6`), `s17.upd.kaspersky.com` (`95.167.139.6`), `s19.upd.kaspersky.com` (`95.167.139.6`), `spb.rt.ru` (`95.167.23.6`), `static.rtbcdn.ru` (`95.167.133.3`), `www.rt.ru` (`95.167.23.6`) |
 | `95.167.136.0/24` | `95.167.0.0/16` | Нет наблюдений |
 | `95.167.156.0/24` | `95.167.0.0/16` | Нет наблюдений |
 | `95.167.157.0/24` | `95.167.0.0/16` | Нет наблюдений |
@@ -3045,6 +3410,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `194.158.194.0/24` | `194.158.192.0/19` | Нет наблюдений |
 | `194.158.195.0/24` | `194.158.192.0/19` | Нет наблюдений |
 
+## AS12479 — Orange Espagne SA
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `207.66.0.0/18` | `207.66.21.18/32` | Ручное разрешение `torrent` |
+| `207.66.0.0/19` | `207.66.21.18/32` | Ручное разрешение `torrent` |
+| `207.66.16.0/21` | `207.66.21.18/32` | Ручное разрешение `torrent` |
+
 ## AS12516 — WEBORAMA SA
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -3143,12 +3516,28 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `5.189.198.0/24` | `5.189.192.0/19` | Ручной импорт |
 | `5.189.199.0/24` | `5.189.192.0/19` | Ручной импорт |
 
+## AS12874 — Fastweb SpA
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `93.32.0.0/12` | `93.34.91.77/32` | Ручное разрешение `torrent` |
+| `93.32.0.0/13` | `93.34.91.77/32` | Ручное разрешение `torrent` |
+| `93.32.0.0/14` | `93.34.91.77/32` | Ручное разрешение `torrent` |
+| `93.34.0.0/15` | `93.34.91.77/32` | Ручное разрешение `torrent` |
+
+## AS12876 — Scaleway
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `62.210.0.0/16` | `62.210.181.17/32` | Ручное разрешение `torrent` |
+| `212.129.0.0/18` | `212.129.33.59/32` | Ручное разрешение `torrent` |
+
 ## AS13004 — Serbian Open Exchange DOO
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `91.245.214.0/24` | `91.245.214.0/24` | `snap.licdn.com` (`91.245.214.18`), `snap.licdn.com` (`91.245.214.41`), `use.typekit.net` (`91.245.214.16`), `use.typekit.net` (`91.245.214.24`) |
-| `188.120.127.0/24` | `188.120.127.0/24` | `p.typekit.net` (`188.120.127.73`), `p.typekit.net` (`188.120.127.74`) |
+| `188.120.127.0/24` | `188.120.127.0/24` | `code.createjs.com` (`188.120.127.75`), `code.createjs.com` (`188.120.127.91`), `p.typekit.net` (`188.120.127.73`), `p.typekit.net` (`188.120.127.74`) |
 
 ## AS13056 — PJSC Rostelecom
 
@@ -3237,12 +3626,24 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `2a02:6b8:24::/48` | `2a02:6b8::/29` | Входной ASN `AS13238` |
 | `2a02:6b8:215::/48` | `2a02:6b8::/29` | Входной ASN `AS13238` |
 
+## AS13335 — Cloudflare, Inc.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `104.19.16.0/20` | `104.19.22.23/32`, `104.19.22.28/32` | Ручное разрешение `torrent` |
+
 ## AS14061 — DigitalOcean LLC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `167.172.48.0/20` | `167.172.48.0/20` | `myip.ru` (`167.172.54.177`) |
 | `167.172.80.0/20` | `167.172.80.0/20` | `market.my.games` (`167.172.85.158`), `store.my.games` (`167.172.85.158`) |
+
+## AS14080 — Telmex Colombia S.A.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `181.48.0.0/13` | `181.50.23.8/32` | Ручное разрешение `torrent` |
 
 ## AS14127 — Iland Internet Solutions Corporation
 
@@ -3256,6 +3657,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `130.117.5.0/24` | `130.117.0.0/16` | Нет наблюдений |
+
+## AS14618 — Amazon.com, Inc.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `52.200.0.0/13` | `52.204.46.16/32` | Ручное разрешение `torrent` |
+| `54.156.0.0/14` | `54.156.25.148/32` | Ручное разрешение `torrent` |
+| `54.236.128.0/17` | `54.236.240.48/32` | Ручное разрешение `torrent` |
 
 ## AS14979 — Aeronet Wireless
 
@@ -3352,16 +3761,30 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `15.204.0.0/17` | `15.204.110.111/32` | Ручное разрешение `torrent` |
 | `37.187.0.0/16` | `37.187.0.0/16` | `pixel.onaudience.com` (`37.187.82.222`), `pixel.onaudience.com` (`37.187.82.52`) |
 | `40.160.0.0/17` | `40.160.0.0/17` | `rtb.adbustr.com` (`40.160.65.189`) |
 | `51.38.0.0/16` | `51.38.0.0/16` | `pixel.onaudience.com` (`51.38.30.15`), `pixel.onaudience.com` (`51.38.30.32`) |
 | `51.68.0.0/16` | `51.68.0.0/16` | `dsp.nrich.ai` (`51.68.39.188`) |
+| `51.222.0.0/16` | `51.222.82.36/32` | Ручное разрешение `torrent` |
 | `51.254.0.0/15` | `51.254.0.0/15` | `dsp.nrich.ai` (`51.255.68.171`) |
+| `54.36.0.0/16` | `54.36.166.50/32` | Ручное разрешение `torrent` |
 | `57.128.192.0/18` | `57.128.192.0/18` | `fonts.bunny.net` (`57.128.232.77`), `fonts.bunny.net` (`57.128.232.80`) |
 | `79.137.0.0/17` | `79.137.0.0/17` | `pixel.onaudience.com` (`79.137.99.232`) |
+| `87.98.128.0/17` | `87.98.162.88/32` | Ручное разрешение `torrent` |
 | `91.134.0.0/16` | `91.134.0.0/16` | `pixel.onaudience.com` (`91.134.85.186`), `pixel.onaudience.com` (`91.134.85.63`) |
+| `94.23.0.0/16` | `94.23.207.177/32` | Ручное разрешение `torrent` |
+| `135.125.128.0/17` | `135.125.198.235/32` | Ручное разрешение `torrent` |
 | `148.113.128.0/17` | `148.113.128.0/17` | `pixel.onaudience.com` (`148.113.153.93`), `pixel.onaudience.com` (`148.113.153.94`) |
 | `162.19.128.0/17` | `162.19.128.0/17` | `rtb.adbustr.com` (`162.19.222.184`) |
+| `184.174.97.0/24` | `184.174.97.26/32` | Ручное разрешение `torrent` |
+| `192.99.0.0/16` | `192.99.100.68/32` | Ручное разрешение `torrent` |
+
+## AS16301 — PJSC Rostelecom
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `213.148.160.0/19` | `213.148.160.112/32` | Ручное разрешение `torrent` |
 
 ## AS16321 — Petersburg Internet Network ltd.
 
@@ -3397,7 +3820,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `194.186.221.0/24` | `194.186.0.0/16` | Нет наблюдений |
 | `195.239.218.0/24` | `195.239.0.0/16` | Нет наблюдений |
 | `195.239.227.0/24` | `195.239.0.0/16` | Нет наблюдений |
-| `217.118.84.0/24` | `217.118.84.0/24` | `1cd5c3c7d5a445d59c7f73b38cf6da12.ops.beeline.ru` (`217.118.84.80`), `ahqxch4jsbfbpfeqzy7c3tg-adr.ops.beeline.ru` (`217.118.84.80`), `aphhgpgh2f9bey38z7o5ipg-adr.ops.beeline.ru` (`217.118.84.80`), `ayddkp62ljobfjy2xvjuleq-adr.ops.beeline.ru` (`217.118.84.80`) |
+| `217.118.84.0/24` | `217.118.84.0/24` | `1cd5c3c7d5a445d59c7f73b38cf6da12.ops.beeline.ru` (`217.118.84.80`), `1cfcee684da84d79a21730432fc15b1f.ops.beeline.ru` (`217.118.84.80`), `ahqxch4jsbfbpfeqzy7c3tg-adr.ops.beeline.ru` (`217.118.84.80`), `aphhgpgh2f9bey38z7o5ipg-adr.ops.beeline.ru` (`217.118.84.80`), `ayddkp62ljobfjy2xvjuleq-adr.ops.beeline.ru` (`217.118.84.80`), `fcpe.beeline.ru` (`217.118.84.32`) |
 | `217.118.87.0/24` | `217.118.87.0/24` | Ручной импорт |
 
 ## AS16491 — ViaSat, Inc.
@@ -3410,9 +3833,25 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `3.128.0.0/10` | `3.170.185.4/32`, `3.170.185.16/32`, `3.170.185.50/32`, `3.170.185.58/32` | Ручное разрешение `torrent` |
+| `3.170.184.0/22` | `3.170.185.4/32`, `3.170.185.16/32`, `3.170.185.50/32`, `3.170.185.58/32` | Ручное разрешение `torrent` |
+| `35.160.0.0/12` | `35.167.175.140/32` | Ручное разрешение `torrent` |
+| `35.160.0.0/13` | `35.167.175.140/32` | Ручное разрешение `torrent` |
+| `52.32.0.0/11` | `52.58.128.163/32` | Ручное разрешение `torrent` |
+| `52.58.0.0/15` | `52.58.128.163/32` | Ручное разрешение `torrent` |
+| `52.192.0.0/12` | `52.204.46.16/32` | Ручное разрешение `torrent` |
 | `52.208.0.0/13` | `52.208.237.0/24` | `ssp-statistics.dsp.nt.technology` (`52.208.237.126`) |
-| `54.144.0.0/12` | `54.154.123.0/24` | `ssp-statistics.dsp.nt.technology` (`54.154.123.78`) |
+| `54.144.0.0/12` | `54.154.123.0/24`, `54.156.25.148/32` | `ssp-statistics.dsp.nt.technology` (`54.154.123.78`) |
 | `54.154.0.0/16` | `54.154.123.0/24` | `ssp-statistics.dsp.nt.technology` (`54.154.123.78`) |
+| `54.160.0.0/12` | `54.171.63.35/32` | Ручное разрешение `torrent` |
+| `54.171.0.0/16` | `54.171.63.35/32` | Ручное разрешение `torrent` |
+| `54.224.0.0/12` | `54.236.240.48/32` | Ручное разрешение `torrent` |
+
+## AS16616 — Country Wireless
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `162.244.200.0/21` | `162.244.207.107/32` | Ручное разрешение `torrent` |
 
 ## AS16633 — N-able Technologies, Inc.
 
@@ -3427,13 +3866,33 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `66.46.216.0/24` | `66.46.0.0/16` | Нет наблюдений |
 
+## AS17557 — Pakistan Telecommunication Company Limited
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `182.176.0.0/12` | `182.190.213.192/32` | Ручное разрешение `torrent` |
+
 ## AS17561 — LARUS Limited
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `177.122.192.0/24` | `177.122.192.0/23` | Входной ASN `AS51115` |
-| `177.122.193.0/24` | `177.122.192.0/23` | Входной ASN `AS51115` |
+| `177.122.26.0/24` | `177.122.26.0/24` | Входной ASN `AS51115` |
+| `177.122.76.0/24` | `177.122.76.0/24` | Входной ASN `AS51115` |
+| `177.122.192.0/24` | `177.122.192.0/22` | Входной ASN `AS51115` |
+| `177.122.193.0/24` | `177.122.192.0/22` | Входной ASN `AS51115` |
+| `177.122.194.0/24` | `177.122.192.0/22` | Входной ASN `AS51115` |
+| `177.122.195.0/24` | `177.122.192.0/22` | Входной ASN `AS197482` |
+| `177.122.225.0/24` | `177.122.225.0/24` | Входной ASN `AS51115` |
+| `191.133.147.0/24` | `191.133.147.0/24` | Входной ASN `AS51115` |
 | `191.133.168.0/24` | `191.133.168.0/24` | Входной ASN `AS51115` |
+| `191.133.246.0/24` | `191.133.246.0/23` | Входной ASN `AS51115` |
+| `191.133.247.0/24` | `191.133.246.0/23` | Входной ASN `AS51115` |
+
+## AS17816 — China Unicom Guangdong Province Network
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `163.142.0.0/16` | `163.142.84.72/32` | Ручное разрешение `torrent` |
 
 ## AS18821 — Iosocket LLC
 
@@ -3446,6 +3905,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `213.244.143.0/24` | `213.244.128.0/18` | Нет наблюдений |
+
+## AS19318 — Interserver, Inc
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `69.10.32.0/19` | `69.10.32.0/19` | `inv-nets.admixer.net` (`69.10.32.226`) |
+| `69.10.32.0/20` | `69.10.32.0/19` | `inv-nets.admixer.net` (`69.10.32.226`) |
+| `69.10.48.0/20` | `69.10.32.0/19` | Нет наблюдений |
 
 ## AS19437 — SECURED SERVERS LLC
 
@@ -3460,6 +3927,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `74.119.117.0/24` | `74.119.117.0/24` | `dis.criteo.com` (`74.119.117.57`) |
 | `74.119.118.0/24` | `74.119.118.0/24` | `dis.criteo.com` (`74.119.118.103`) |
 
+## AS20011 — Dimension Data
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `196.210.0.0/16` | `196.210.108.235/32` | Ручное разрешение `torrent` |
+| `196.210.0.0/17` | `196.210.108.235/32` | Ручное разрешение `torrent` |
+| `196.210.108.0/24` | `196.210.108.235/32` | Ручное разрешение `torrent` |
+
 ## AS20454 — SECURED SERVERS LLC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -3471,6 +3946,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `131.153.14.0/23` | `131.153.8.0/21` | Нет наблюдений |
 | `131.153.52.0/22` | `131.153.52.0/22` | `sync.adkernel.com` (`131.153.52.72`) |
 | `131.153.52.0/24` | `131.153.52.0/22` | `sync.adkernel.com` (`131.153.52.72`) |
+
+## AS20473 — The Constant Company, LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `144.202.32.0/20` | `144.202.44.119/32` | Ручное разрешение `torrent` |
 
 ## AS20485 — JSC TransTeleCom
 
@@ -3515,17 +3996,23 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `80.68.240.0/20` | `80.68.240.0/20` | `edge-upvideo.rbc.ru` (`80.68.253.120`), `edge-upvideo.rbc.ru` (`80.68.253.121`), `edge-upvideo.rbc.ru` (`80.68.253.122`), `s.rbk.ru` (`80.68.253.17`), `s0.rbk.ru` (`80.68.253.18`) |
+| `80.68.240.0/20` | `80.68.240.0/20` | `edge-upvideo.rbc.ru` (`80.68.253.120`), `edge-upvideo.rbc.ru` (`80.68.253.121`), `edge-upvideo.rbc.ru` (`80.68.253.122`), `s.rbk.ru` (`80.68.253.17`), `s0.rbk.ru` (`80.68.253.18`), `www.rbc.ru` (`80.68.253.80`), `www.rbc.ru` (`80.68.253.82`), `www.rbc.ru` (`80.68.253.94`), `www.rbc.ru` (`80.68.253.96`) |
 | `80.68.240.0/22` | `80.68.240.0/20` | Нет наблюдений |
 | `80.68.244.0/24` | `80.68.240.0/20` | Нет наблюдений |
 | `80.68.246.0/23` | `80.68.240.0/20` | Нет наблюдений |
 | `80.68.248.0/22` | `80.68.240.0/20` | Нет наблюдений |
 | `80.68.250.0/23` | `80.68.240.0/20` | Нет наблюдений |
 | `80.68.252.0/24` | `80.68.240.0/20` | Нет наблюдений |
-| `80.68.253.0/24` | `80.68.240.0/20` | `edge-upvideo.rbc.ru` (`80.68.253.120`), `edge-upvideo.rbc.ru` (`80.68.253.121`), `edge-upvideo.rbc.ru` (`80.68.253.122`), `s.rbk.ru` (`80.68.253.17`), `s0.rbk.ru` (`80.68.253.18`) |
+| `80.68.253.0/24` | `80.68.240.0/20` | `edge-upvideo.rbc.ru` (`80.68.253.120`), `edge-upvideo.rbc.ru` (`80.68.253.121`), `edge-upvideo.rbc.ru` (`80.68.253.122`), `s.rbk.ru` (`80.68.253.17`), `s0.rbk.ru` (`80.68.253.18`), `www.rbc.ru` (`80.68.253.80`), `www.rbc.ru` (`80.68.253.82`), `www.rbc.ru` (`80.68.253.94`), `www.rbc.ru` (`80.68.253.96`) |
 | `80.68.255.0/24` | `80.68.240.0/20` | Нет наблюдений |
-| `185.72.228.0/22` | `185.72.228.0/22` | `edge-upvideo.rbc.ru` (`185.72.229.124`), `edge-upvideo.rbc.ru` (`185.72.229.125`), `edge-upvideo.rbc.ru` (`185.72.229.126`), `s.rbk.ru` (`185.72.229.17`), `s0.rbk.ru` (`185.72.229.18`) |
+| `185.72.228.0/22` | `185.72.228.0/22` | `edge-upvideo.rbc.ru` (`185.72.229.124`), `edge-upvideo.rbc.ru` (`185.72.229.125`), `edge-upvideo.rbc.ru` (`185.72.229.126`), `s.rbk.ru` (`185.72.229.17`), `s0.rbk.ru` (`185.72.229.18`), `www.rbc.ru` (`185.72.229.105`), `www.rbc.ru` (`185.72.229.86`), `www.rbc.ru` (`185.72.229.87`), `www.rbc.ru` (`185.72.229.88`) |
 | `185.72.228.0/24` | `185.72.228.0/22` | Нет наблюдений |
+
+## AS20910 — Bite Latvia (Baltcom)
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `93.177.192.0/18` | `93.177.207.75/32` | Ручное разрешение `torrent` |
 
 ## AS21030 — Cluster LLC
 
@@ -3613,6 +4100,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `92.38.208.0/22` | `92.38.128.0/17` | Ручной импорт |
 | `95.163.148.0/22` | `95.163.0.0/16` | Ручной импорт |
+| `184.174.0.0/17` | `184.174.97.26/32` | Ручное разрешение `torrent` |
 
 ## AS21859 — Zenlayer Inc
 
@@ -3632,6 +4120,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `174.137.185.0/24` | `174.137.128.0/18` | Нет наблюдений |
 | `174.137.186.0/24` | `174.137.128.0/18` | Нет наблюдений |
 
+## AS22773 — Cox Communications, LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `68.96.0.0/12` | `68.100.176.228/32` | Ручное разрешение `torrent` |
+| `68.100.0.0/16` | `68.100.176.228/32` | Ручное разрешение `torrent` |
+
 ## AS22989 — Free Software Foundation, Inc.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -3644,6 +4139,20 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `104.238.220.0/24` | `104.238.220.0/24` | `extreme-ip-lookup.com` (`104.238.220.224`) |
 | `199.127.61.0/24` | `199.127.61.0/24` | `extreme-ip-lookup.com` (`199.127.61.113`) |
+
+## AS23535 — HostRocket.com, Inc.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `216.120.224.0/20` | `216.120.235.135/32` | Ручное разрешение `torrent` |
+
+## AS23700 — PT Link Net Tbk
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `118.136.0.0/15` | `118.137.67.241/32` | Ручное разрешение `torrent` |
+| `118.137.0.0/16` | `118.137.67.241/32` | Ручное разрешение `torrent` |
+| `118.137.64.0/19` | `118.137.67.241/32` | Ручное разрешение `torrent` |
 
 ## AS23724 — China Telecom Beijing IDC Network
 
@@ -3947,7 +4456,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `81.19.64.0/19` | `81.19.64.0/19` | `afisha.ru` (`81.19.92.84`), `afisha.ru` (`81.19.92.85`), `afisha.ru` (`81.19.92.86`), `egg.afisha.ru` (`81.19.92.84`), `egg.afisha.ru` (`81.19.92.85`), `egg.afisha.ru` (`81.19.92.86`), `gazeta.ru` (`81.19.72.0`), `gazeta.ru` (`81.19.72.1`), `gazeta.ru` (`81.19.72.2`), `graph.afisha.ru` (`81.19.92.84`), `graph.afisha.ru` (`81.19.92.85`), `graph.afisha.ru` (`81.19.92.86`), `icdn.lenta.ru` (`81.19.72.32`), `icdn.lenta.ru` (`81.19.72.33`), `icdn.lenta.ru` (`81.19.72.34`), `img-ng.rl0.ru` (`81.19.83.40`), `img-ng.rl0.ru` (`81.19.83.41`), `img-ng.rl0.ru` (`81.19.83.42`), `img.gazeta.ru` (`81.19.72.0`), `img.gazeta.ru` (`81.19.72.1`), `img.gazeta.ru` (`81.19.72.2`), `img11.rl0.ru` (`81.19.83.40`), `img11.rl0.ru` (`81.19.83.41`), `img11.rl0.ru` (`81.19.83.42`), `img12.rl0.ru` (`81.19.83.40`), `img12.rl0.ru` (`81.19.83.41`), `img12.rl0.ru` (`81.19.83.42`), `img13.rl0.ru` (`81.19.83.40`), `img13.rl0.ru` (`81.19.83.41`), `img13.rl0.ru` (`81.19.83.42`), `img14.rl0.ru` (`81.19.83.40`), `img14.rl0.ru` (`81.19.83.41`), `img14.rl0.ru` (`81.19.83.42`), `img15.rl0.ru` (`81.19.83.40`), `img15.rl0.ru` (`81.19.83.41`), `img15.rl0.ru` (`81.19.83.42`), `img16.rl0.ru` (`81.19.83.40`), `img16.rl0.ru` (`81.19.83.41`), `img16.rl0.ru` (`81.19.83.42`), `img17.rl0.ru` (`81.19.83.40`), `img17.rl0.ru` (`81.19.83.41`), `img17.rl0.ru` (`81.19.83.42`), `img18.rl0.ru` (`81.19.83.40`), `img18.rl0.ru` (`81.19.83.41`), `img18.rl0.ru` (`81.19.83.42`), `img19.rl0.ru` (`81.19.83.40`), `img19.rl0.ru` (`81.19.83.41`), `img19.rl0.ru` (`81.19.83.42`), `lenta.ru` (`81.19.72.32`), `lenta.ru` (`81.19.72.33`), `lenta.ru` (`81.19.72.34`), `rcm.rambler.ru` (`81.19.82.56`), `rcm.rambler.ru` (`81.19.82.57`), `rcm.rambler.ru` (`81.19.82.58`), `rcmjs.rambler.ru` (`81.19.82.56`), `rcmjs.rambler.ru` (`81.19.82.57`), `rcmjs.rambler.ru` (`81.19.82.58`), `s1.afisha.ru` (`81.19.92.80`), `s1.afisha.ru` (`81.19.92.81`), `s1.afisha.ru` (`81.19.92.82`), `sentry-saas.rambler-co.ru` (`81.19.73.31`), `static.gazeta.ru` (`81.19.72.0`), `static.gazeta.ru` (`81.19.72.1`), `static.gazeta.ru` (`81.19.72.2`), `vp.rambler.ru` (`81.19.87.48`), `www.afisha.ru` (`81.19.92.84`), `www.afisha.ru` (`81.19.92.85`), `www.afisha.ru` (`81.19.92.86`), `www.gazeta.ru` (`81.19.72.0`), `www.gazeta.ru` (`81.19.72.1`), `www.gazeta.ru` (`81.19.72.2`) |
+| `81.19.64.0/19` | `81.19.64.0/19` | `afisha.ru` (`81.19.92.84`), `afisha.ru` (`81.19.92.85`), `afisha.ru` (`81.19.92.86`), `api.vp.rambler.ru` (`81.19.87.48`), `egg.afisha.ru` (`81.19.92.84`), `egg.afisha.ru` (`81.19.92.85`), `egg.afisha.ru` (`81.19.92.86`), `err.lenta.ru` (`81.19.72.36`), `err.lenta.ru` (`81.19.72.37`), `err.lenta.ru` (`81.19.72.38`), `gazeta.ru` (`81.19.72.0`), `gazeta.ru` (`81.19.72.1`), `gazeta.ru` (`81.19.72.2`), `graph.afisha.ru` (`81.19.92.84`), `graph.afisha.ru` (`81.19.92.85`), `graph.afisha.ru` (`81.19.92.86`), `hlsvod.rambler.eaglecdn.com` (`81.19.87.40`), `hlsvod.rambler.eaglecdn.com` (`81.19.87.41`), `hlsvod.rambler.eaglecdn.com` (`81.19.87.42`), `hlsvod.rambler.eaglecdn.com` (`81.19.87.43`), `hlsvod.rambler.eaglecdn.com` (`81.19.87.44`), `icdn.lenta.ru` (`81.19.72.32`), `icdn.lenta.ru` (`81.19.72.33`), `icdn.lenta.ru` (`81.19.72.34`), `img-ng.rl0.ru` (`81.19.83.40`), `img-ng.rl0.ru` (`81.19.83.41`), `img-ng.rl0.ru` (`81.19.83.42`), `img.gazeta.ru` (`81.19.72.0`), `img.gazeta.ru` (`81.19.72.1`), `img.gazeta.ru` (`81.19.72.2`), `img11.rl0.ru` (`81.19.83.40`), `img11.rl0.ru` (`81.19.83.41`), `img11.rl0.ru` (`81.19.83.42`), `img12.rl0.ru` (`81.19.83.40`), `img12.rl0.ru` (`81.19.83.41`), `img12.rl0.ru` (`81.19.83.42`), `img13.rl0.ru` (`81.19.83.40`), `img13.rl0.ru` (`81.19.83.41`), `img13.rl0.ru` (`81.19.83.42`), `img14.rl0.ru` (`81.19.83.40`), `img14.rl0.ru` (`81.19.83.41`), `img14.rl0.ru` (`81.19.83.42`), `img15.rl0.ru` (`81.19.83.40`), `img15.rl0.ru` (`81.19.83.41`), `img15.rl0.ru` (`81.19.83.42`), `img16.rl0.ru` (`81.19.83.40`), `img16.rl0.ru` (`81.19.83.41`), `img16.rl0.ru` (`81.19.83.42`), `img17.rl0.ru` (`81.19.83.40`), `img17.rl0.ru` (`81.19.83.41`), `img17.rl0.ru` (`81.19.83.42`), `img18.rl0.ru` (`81.19.83.40`), `img18.rl0.ru` (`81.19.83.41`), `img18.rl0.ru` (`81.19.83.42`), `img19.rl0.ru` (`81.19.83.40`), `img19.rl0.ru` (`81.19.83.41`), `img19.rl0.ru` (`81.19.83.42`), `lenta.ru` (`81.19.72.32`), `lenta.ru` (`81.19.72.33`), `lenta.ru` (`81.19.72.34`), `rcm.rambler.ru` (`81.19.82.56`), `rcm.rambler.ru` (`81.19.82.57`), `rcm.rambler.ru` (`81.19.82.58`), `rcmjs.rambler.ru` (`81.19.82.56`), `rcmjs.rambler.ru` (`81.19.82.57`), `rcmjs.rambler.ru` (`81.19.82.58`), `s1.afisha.ru` (`81.19.92.80`), `s1.afisha.ru` (`81.19.92.81`), `s1.afisha.ru` (`81.19.92.82`), `s2.afisha.ru` (`81.19.92.80`), `s2.afisha.ru` (`81.19.92.81`), `s2.afisha.ru` (`81.19.92.82`), `sentry-saas.rambler-co.ru` (`81.19.73.31`), `static.eaglecdn.com` (`81.19.87.28`), `static.gazeta.ru` (`81.19.72.0`), `static.gazeta.ru` (`81.19.72.1`), `static.gazeta.ru` (`81.19.72.2`), `static.rambler.ru` (`81.19.82.12`), `vp.rambler.ru` (`81.19.87.48`), `www.afisha.ru` (`81.19.92.84`), `www.afisha.ru` (`81.19.92.85`), `www.afisha.ru` (`81.19.92.86`), `www.gazeta.ru` (`81.19.72.0`), `www.gazeta.ru` (`81.19.72.1`), `www.gazeta.ru` (`81.19.72.2`) |
 
 ## AS24739 — JSC "Severen-Telecom"
 
@@ -4038,7 +4547,11 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `5.9.0.0/16` | `5.9.56.0/24` | `ia.box` (`5.9.56.235`) |
 | `37.27.0.0/16` | `37.27.121.0/24` | `sync.zentotem.net` (`37.27.121.155`), `sync.zentotem.net` (`37.27.121.156`) |
 | `62.238.0.0/17` | `62.238.15.0/24` | `luxcdn.com` (`62.238.15.232`), `s.luxcdn.com` (`62.238.15.232`) |
+| `65.109.0.0/16` | `65.109.28.17/32`, `65.109.28.33/32` | Ручное разрешение `torrent` |
 | `88.99.0.0/16` | `88.99.125.0/24` | `api.sypexgeo.net` (`88.99.125.123`) |
+| `95.216.0.0/16` | `95.216.3.11/32`, `95.216.3.28/32` | Ручное разрешение `torrent` |
+| `95.217.0.0/16` | `95.217.80.20/32`, `95.217.80.22/32` | Ручное разрешение `torrent` |
+| `116.202.0.0/16` | `116.202.167.0/24` | `inv-nets.admixer.net` (`116.202.167.133`) |
 | `138.201.0.0/16` | `138.201.229.0/24` | `x.cnt.my` (`138.201.229.242`) |
 | `159.69.0.0/16` | `159.69.197.0/24` | `stat.tildacdn.com` (`159.69.197.202`) |
 | `178.104.0.0/15` | `178.104.21.0/24` | `luxcdn.com` (`178.104.21.52`), `s.luxcdn.com` (`178.104.21.52`) |
@@ -4383,6 +4896,19 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `95.163.192.0/20` | `95.163.0.0/16` | Ручной импорт |
 
+## AS26599 — Telefônica Brasil
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `177.172.0.0/14` | `177.172.66.244/32` | Ручное разрешение `torrent` |
+| `177.172.0.0/15` | `177.172.66.244/32` | Ручное разрешение `torrent` |
+
+## AS26666 — Interserver, Inc
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `69.10.50.0/24` | `69.10.32.0/19` | Нет наблюдений |
+
 ## AS27257 — Webair Internet Development Company Inc.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -4397,6 +4923,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `174.137.155.0/24` | `174.137.128.0/18` | Нет наблюдений |
 | `174.137.166.0/24` | `174.137.128.0/18` | Нет наблюдений |
 | `174.137.169.0/24` | `174.137.128.0/18` | Нет наблюдений |
+
+## AS28220 — Alares Internet
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `186.236.192.0/19` | `186.236.208.21/32` | Ручное разрешение `torrent` |
+| `186.236.208.0/21` | `186.236.208.21/32` | Ручное разрешение `torrent` |
 
 ## AS28317 — NAVEGALO S.A.
 
@@ -4439,6 +4972,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `178.162.192.0/18` | `178.162.242.56/32` | Ручное разрешение `torrent` |
 | `212.95.32.0/19` | `212.95.32.0/19` | `ck.silvermob.com` (`212.95.41.186`), `ck.silvermob.com` (`212.95.58.28`) |
 
 ## AS28761 — CrimeaCom South LLC
@@ -4534,22 +5068,22 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `62.109.0.0/20` | `62.109.0.0/20` | `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.0.133`), `2002--slt.stbid.ru` (`62.109.0.133`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.0.133`) |
-| `62.109.0.0/21` | `62.109.0.0/20` | `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.0.133`), `2002--slt.stbid.ru` (`62.109.0.133`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.0.133`) |
+| `62.109.0.0/20` | `62.109.0.0/20` | `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.0.133`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.0.133`), `2002--slt.stbid.ru` (`62.109.0.133`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.0.133`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.0.133`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.0.133`) |
+| `62.109.0.0/21` | `62.109.0.0/20` | `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.0.133`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.0.133`), `2002--slt.stbid.ru` (`62.109.0.133`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.0.133`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.0.133`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.0.133`) |
 | `62.109.8.0/21` | `62.109.0.0/20` | Нет наблюдений |
-| `62.109.24.0/22` | `62.109.24.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.24.241`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.27.65`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.24.241`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.27.65`), `2002--slt.stbid.ru` (`62.109.24.241`), `2002--slt.stbid.ru` (`62.109.27.65`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.24.241`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.27.65`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.24.241`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.27.65`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.24.241`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.27.65`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.24.241`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.27.65`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.24.241`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.27.65`) |
-| `62.109.28.0/22` | `62.109.24.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.173`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.207`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.221`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.244`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.150`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.70`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.16`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.173`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.207`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.215`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.221`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.244`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.29.239`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.30.150`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.30.70`), `2002--slt.stbid.ru` (`62.109.28.16`), `2002--slt.stbid.ru` (`62.109.28.173`), `2002--slt.stbid.ru` (`62.109.28.207`), `2002--slt.stbid.ru` (`62.109.28.215`), `2002--slt.stbid.ru` (`62.109.28.221`), `2002--slt.stbid.ru` (`62.109.28.244`), `2002--slt.stbid.ru` (`62.109.29.239`), `2002--slt.stbid.ru` (`62.109.30.150`), `2002--slt.stbid.ru` (`62.109.30.70`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.173`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.207`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.221`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.244`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.29.239`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.30.150`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.30.70`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.16`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.173`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.215`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.29.239`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.150`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.70`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.173`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.215`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.244`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.29.239`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.30.150`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.30.70`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.16`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.173`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.215`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.221`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.244`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.29.239`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.30.150`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.30.70`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.173`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.215`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.221`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.244`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.29.239`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.150`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.70`) |
-| `62.181.53.0/24` | `62.181.53.0/24` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.181.53.2`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.181.53.2`), `2002--slt.stbid.ru` (`62.181.53.2`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.181.53.2`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.181.53.2`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.181.53.2`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.181.53.2`) |
+| `62.109.24.0/22` | `62.109.24.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.24.241`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.27.65`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`62.109.24.241`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`62.109.27.65`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.24.241`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.27.65`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.24.241`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.27.65`), `2002--slt.stbid.ru` (`62.109.24.241`), `2002--slt.stbid.ru` (`62.109.27.65`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.24.241`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.27.65`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.24.241`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.27.65`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.24.241`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.27.65`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.24.241`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.27.65`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.24.241`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.27.65`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.24.241`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.27.65`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.24.241`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.27.65`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.24.241`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.27.65`) |
+| `62.109.28.0/22` | `62.109.24.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.173`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.207`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.221`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.244`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.29.239`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.150`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.70`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`62.109.28.207`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`62.109.28.221`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`62.109.30.150`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`62.109.30.70`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.28.173`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.28.207`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.28.221`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.28.244`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.30.150`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`62.109.30.70`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.16`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.173`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.207`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.215`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.221`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.28.244`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.29.239`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.30.150`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.109.30.70`), `2002--slt.stbid.ru` (`62.109.28.16`), `2002--slt.stbid.ru` (`62.109.28.173`), `2002--slt.stbid.ru` (`62.109.28.207`), `2002--slt.stbid.ru` (`62.109.28.215`), `2002--slt.stbid.ru` (`62.109.28.221`), `2002--slt.stbid.ru` (`62.109.28.244`), `2002--slt.stbid.ru` (`62.109.29.239`), `2002--slt.stbid.ru` (`62.109.30.150`), `2002--slt.stbid.ru` (`62.109.30.70`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.28.173`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.28.207`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.28.215`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.28.221`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.28.244`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.29.239`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.30.150`), `5----6b1c14c02994523148d53648.stbid.ru` (`62.109.30.70`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.173`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.207`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.221`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.28.244`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.29.239`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.30.150`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.109.30.70`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.16`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.173`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.215`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.221`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.244`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.29.239`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.150`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.70`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.173`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.215`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.221`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.28.244`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.29.239`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.30.150`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.109.30.70`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.28.16`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.28.173`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.28.221`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.29.239`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.30.150`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.109.30.70`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.28.173`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.28.207`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.28.221`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.28.244`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.29.239`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.30.150`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`62.109.30.70`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.16`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.173`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.215`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.221`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.28.244`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.29.239`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.30.150`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.109.30.70`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.173`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.215`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.221`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.28.244`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.29.239`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.150`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.109.30.70`) |
+| `62.181.53.0/24` | `62.181.53.0/24` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.181.53.2`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`62.181.53.2`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`62.181.53.2`), `2002--slt.stbid.ru` (`62.181.53.2`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`62.181.53.2`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.181.53.2`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`62.181.53.2`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`62.181.53.2`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`62.181.53.2`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`62.181.53.2`) |
 | `62.181.54.0/23` | `62.181.54.0/23` | `s3.programmatica.com` (`62.181.54.57`), `s3.programmatica.com` (`62.181.54.59`) |
 | `77.246.156.0/22` | `77.246.156.0/22` | `sync.programmatica.com` (`77.246.157.204`), `sync.programmatica.com` (`77.246.157.45`) |
 | `77.246.156.0/23` | `77.246.156.0/22` | `sync.programmatica.com` (`77.246.157.204`), `sync.programmatica.com` (`77.246.157.45`) |
 | `77.246.158.0/23` | `77.246.156.0/22` | Нет наблюдений |
-| `78.24.216.0/21` | `78.24.216.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.191`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.194`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.221.171`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.216.191`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.216.194`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.216.224`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.221.171`), `2002--slt.stbid.ru` (`78.24.216.191`), `2002--slt.stbid.ru` (`78.24.216.194`), `2002--slt.stbid.ru` (`78.24.216.224`), `2002--slt.stbid.ru` (`78.24.221.171`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`78.24.216.191`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`78.24.216.224`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`78.24.221.171`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.191`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.224`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.221.171`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`78.24.216.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`78.24.216.224`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`78.24.221.171`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`78.24.216.191`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`78.24.216.224`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`78.24.221.171`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.191`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.224`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.221.171`) |
-| `80.87.192.0/23` | `80.87.192.0/22` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.192.36`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.192.36`), `2002--slt.stbid.ru` (`80.87.192.36`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.192.36`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.192.36`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.192.36`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.192.36`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.192.36`) |
-| `80.87.194.0/23` | `80.87.192.0/22` | `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.194.210`), `2002--slt.stbid.ru` (`80.87.194.210`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.194.210`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.194.210`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.194.210`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.194.210`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.194.210`) |
-| `80.87.198.0/23` | `80.87.198.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.111`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.24`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.198.111`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.198.24`), `2002--slt.stbid.ru` (`80.87.198.111`), `2002--slt.stbid.ru` (`80.87.198.24`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.198.111`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.198.24`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.111`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.24`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.198.111`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.198.24`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.198.111`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.198.24`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.111`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.24`) |
-| `82.146.40.0/21` | `82.146.40.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.44.30`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`82.146.44.30`), `2002--slt.stbid.ru` (`82.146.44.30`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`82.146.44.30`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.44.30`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`82.146.44.30`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`82.146.44.30`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.44.30`) |
-| `82.146.48.0/23` | `82.146.48.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.48.146`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`82.146.48.146`), `2002--slt.stbid.ru` (`82.146.48.146`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`82.146.48.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.48.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`82.146.48.146`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`82.146.48.146`) |
+| `78.24.216.0/21` | `78.24.216.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.191`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.194`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.221.171`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`78.24.216.191`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`78.24.216.224`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`78.24.221.171`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`78.24.216.194`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`78.24.221.171`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.216.191`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.216.194`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.216.224`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`78.24.221.171`), `2002--slt.stbid.ru` (`78.24.216.191`), `2002--slt.stbid.ru` (`78.24.216.194`), `2002--slt.stbid.ru` (`78.24.216.224`), `2002--slt.stbid.ru` (`78.24.221.171`), `5----6b1c14c02994523148d53648.stbid.ru` (`78.24.216.194`), `5----6b1c14c02994523148d53648.stbid.ru` (`78.24.221.171`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`78.24.216.191`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`78.24.216.224`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`78.24.221.171`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.191`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.224`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.221.171`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`78.24.216.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`78.24.216.224`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`78.24.221.171`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`78.24.216.191`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`78.24.216.194`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`78.24.216.224`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`78.24.221.171`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`78.24.216.191`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`78.24.221.171`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`78.24.216.191`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`78.24.216.194`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`78.24.216.224`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`78.24.221.171`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.191`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.194`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.216.224`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`78.24.221.171`) |
+| `80.87.192.0/23` | `80.87.192.0/22` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.192.36`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`80.87.192.36`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.192.36`), `2002--slt.stbid.ru` (`80.87.192.36`), `5----6b1c14c02994523148d53648.stbid.ru` (`80.87.192.36`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.192.36`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.192.36`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.192.36`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`80.87.192.36`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`80.87.192.36`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.192.36`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.192.36`) |
+| `80.87.194.0/23` | `80.87.192.0/22` | `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`80.87.194.210`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`80.87.194.210`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.194.210`), `2002--slt.stbid.ru` (`80.87.194.210`), `5----6b1c14c02994523148d53648.stbid.ru` (`80.87.194.210`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.194.210`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.194.210`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.194.210`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`80.87.194.210`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`80.87.194.210`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.194.210`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.194.210`) |
+| `80.87.198.0/23` | `80.87.198.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.111`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.24`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`80.87.198.111`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`80.87.198.24`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`80.87.198.111`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`80.87.198.24`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.198.111`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`80.87.198.24`), `2002--slt.stbid.ru` (`80.87.198.111`), `2002--slt.stbid.ru` (`80.87.198.24`), `5----6b1c14c02994523148d53648.stbid.ru` (`80.87.198.111`), `5----6b1c14c02994523148d53648.stbid.ru` (`80.87.198.24`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.198.111`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`80.87.198.24`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.111`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.24`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.198.111`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`80.87.198.24`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`80.87.198.111`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`80.87.198.24`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`80.87.198.111`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`80.87.198.24`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.198.111`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`80.87.198.24`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.111`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`80.87.198.24`) |
+| `82.146.40.0/21` | `82.146.40.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.44.30`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`82.146.44.30`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`82.146.44.30`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`82.146.44.30`), `2002--slt.stbid.ru` (`82.146.44.30`), `5----6b1c14c02994523148d53648.stbid.ru` (`82.146.44.30`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`82.146.44.30`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.44.30`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`82.146.44.30`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`82.146.44.30`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`82.146.44.30`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`82.146.44.30`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.44.30`) |
+| `82.146.48.0/23` | `82.146.48.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.48.146`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`82.146.48.146`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`82.146.48.146`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`82.146.48.146`), `2002--slt.stbid.ru` (`82.146.48.146`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`82.146.48.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.48.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`82.146.48.146`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`82.146.48.146`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`82.146.48.146`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`82.146.48.146`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`82.146.48.146`) |
 | `82.202.160.0/23` | `82.202.160.0/19` | Ручной импорт |
 | `82.202.162.0/23` | `82.202.160.0/19` | `sync.programmatica.com` (`82.202.163.202`), `sync.programmatica.com` (`82.202.163.203`) |
 | `82.202.165.0/24` | `82.202.160.0/19` | Ручной импорт |
@@ -4559,24 +5093,24 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `82.202.172.0/23` | `82.202.160.0/19` | Ручной импорт |
 | `82.202.174.0/23` | `82.202.160.0/19` | Ручной импорт |
 | `85.198.118.0/23` | `85.198.118.0/23` | `s3.programmatica.com` (`85.198.119.33`) |
-| `92.63.96.0/21` | `92.63.96.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.236`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`92.63.98.236`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`92.63.98.76`), `2002--slt.stbid.ru` (`92.63.98.236`), `2002--slt.stbid.ru` (`92.63.98.76`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`92.63.98.236`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`92.63.98.76`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.236`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.76`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`92.63.98.236`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`92.63.98.76`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`92.63.98.236`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`92.63.98.76`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.236`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.76`) |
-| `185.43.4.0/23` | `185.43.4.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.43.4.87`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.43.4.87`), `2002--slt.stbid.ru` (`185.43.4.87`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.43.4.87`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.43.4.87`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.43.4.87`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.43.4.87`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.43.4.87`) |
-| `185.146.156.0/23` | `185.146.156.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.146.156.136`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.146.156.136`), `2002--slt.stbid.ru` (`185.146.156.136`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.146.156.136`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.146.156.136`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.146.156.136`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.146.156.136`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.146.156.136`) |
-| `188.120.224.0/20` | `188.120.224.0/20` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.233.146`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.233.146`), `2002--slt.stbid.ru` (`188.120.233.146`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.233.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.233.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.233.146`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`188.120.233.146`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.233.146`) |
-| `188.120.240.0/21` | `188.120.240.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.245.54`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.246.182`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.247.136`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.241.43`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.241.47`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.241.50`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.245.54`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.246.182`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.247.136`), `2002--slt.stbid.ru` (`188.120.241.43`), `2002--slt.stbid.ru` (`188.120.241.47`), `2002--slt.stbid.ru` (`188.120.241.50`), `2002--slt.stbid.ru` (`188.120.245.54`), `2002--slt.stbid.ru` (`188.120.246.182`), `2002--slt.stbid.ru` (`188.120.247.136`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.245.54`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.246.182`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.247.136`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.245.54`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.246.182`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.245.54`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.246.182`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.247.136`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`188.120.245.54`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`188.120.246.182`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.245.54`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.246.182`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.247.136`) |
-| `213.159.214.0/23` | `213.159.214.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`213.159.214.226`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`213.159.214.226`), `2002--slt.stbid.ru` (`213.159.214.226`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`213.159.214.226`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`213.159.214.226`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`213.159.214.226`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`213.159.214.226`) |
+| `92.63.96.0/21` | `92.63.96.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.236`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.76`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`92.63.98.236`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`92.63.98.76`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`92.63.98.236`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`92.63.98.76`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`92.63.98.236`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`92.63.98.76`), `2002--slt.stbid.ru` (`92.63.98.236`), `2002--slt.stbid.ru` (`92.63.98.76`), `5----6b1c14c02994523148d53648.stbid.ru` (`92.63.98.236`), `5----6b1c14c02994523148d53648.stbid.ru` (`92.63.98.76`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`92.63.98.236`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`92.63.98.76`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.236`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.76`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`92.63.98.236`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`92.63.98.76`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`92.63.98.236`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`92.63.98.76`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`92.63.98.236`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`92.63.98.76`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`92.63.98.236`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`92.63.98.76`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.236`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`92.63.98.76`) |
+| `185.43.4.0/23` | `185.43.4.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.43.4.87`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.43.4.87`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.43.4.87`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.43.4.87`), `2002--slt.stbid.ru` (`185.43.4.87`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.43.4.87`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.43.4.87`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.43.4.87`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.43.4.87`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.43.4.87`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.43.4.87`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.43.4.87`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.43.4.87`) |
+| `185.146.156.0/23` | `185.146.156.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.146.156.136`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.146.156.136`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.146.156.136`), `2002--slt.stbid.ru` (`185.146.156.136`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.146.156.136`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.146.156.136`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.146.156.136`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.146.156.136`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.146.156.136`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.146.156.136`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.146.156.136`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.146.156.136`) |
+| `188.120.224.0/20` | `188.120.224.0/20` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.233.146`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`188.120.233.146`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`188.120.233.146`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.233.146`), `2002--slt.stbid.ru` (`188.120.233.146`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.233.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.233.146`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.233.146`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`188.120.233.146`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`188.120.233.146`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`188.120.233.146`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.233.146`) |
+| `188.120.240.0/21` | `188.120.240.0/21` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.245.54`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.246.182`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.247.136`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`188.120.245.54`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`188.120.246.182`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`188.120.247.136`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`188.120.245.54`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`188.120.246.182`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.241.43`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.241.47`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.241.50`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.245.54`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.246.182`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`188.120.247.136`), `2002--slt.stbid.ru` (`188.120.241.43`), `2002--slt.stbid.ru` (`188.120.241.47`), `2002--slt.stbid.ru` (`188.120.241.50`), `2002--slt.stbid.ru` (`188.120.245.54`), `2002--slt.stbid.ru` (`188.120.246.182`), `2002--slt.stbid.ru` (`188.120.247.136`), `4--000022d46b1c1311d34a0001ef0fef03--r.stbid.ru` (`188.120.241.43`), `4--000022d46b1c1311d34a0001ef0fef03--r.stbid.ru` (`188.120.241.47`), `4--000022d46b1c1311d34a0001ef0fef03--r.stbid.ru` (`188.120.241.50`), `4--000022d46b1c1328898f0001cfcf8403--r.stbid.ru` (`188.120.241.43`), `4--000022d46b1c1328898f0001cfcf8403--r.stbid.ru` (`188.120.241.47`), `4--000022d46b1c1328898f0001cfcf8403--r.stbid.ru` (`188.120.241.50`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stbid.ru` (`188.120.241.43`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stbid.ru` (`188.120.241.47`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stbid.ru` (`188.120.241.50`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru` (`188.120.241.43`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru` (`188.120.241.47`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru` (`188.120.241.50`), `5----6b1c14c02994523148d53648.stbid.ru` (`188.120.245.54`), `5----6b1c14c02994523148d53648.stbid.ru` (`188.120.246.182`), `5----6b1c14c02994523148d53648.stbid.ru` (`188.120.247.136`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.245.54`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.246.182`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`188.120.247.136`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.245.54`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.246.182`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.245.54`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.246.182`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`188.120.247.136`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`188.120.245.54`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`188.120.246.182`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`188.120.247.136`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`188.120.245.54`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`188.120.246.182`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`188.120.247.136`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`188.120.245.54`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`188.120.246.182`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`188.120.247.136`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.245.54`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.246.182`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`188.120.247.136`) |
+| `213.159.214.0/23` | `213.159.214.0/23` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`213.159.214.226`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`213.159.214.226`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`213.159.214.226`), `2002--slt.stbid.ru` (`213.159.214.226`), `5----6b1c14c02994523148d53648.stbid.ru` (`213.159.214.226`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`213.159.214.226`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`213.159.214.226`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`213.159.214.226`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`213.159.214.226`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`213.159.214.226`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`213.159.214.226`) |
 
 ## AS29209 — MTS PJSC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `217.66.144.0/22` | `217.66.144.0/22` | `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.33`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.34`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.35`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.36`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.37`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.38`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.39`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.40`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.41`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.42`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.33`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.34`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.35`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.36`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.37`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.38`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.39`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.40`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.41`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.42`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.33`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.34`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.35`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.36`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.37`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.38`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.39`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.40`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.41`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.42`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.33`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.34`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.35`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.36`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.37`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.38`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.39`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.40`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.41`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.42`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.33`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.34`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.35`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.36`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.37`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.38`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.39`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.40`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.41`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.42`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.33`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.34`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.35`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.36`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.37`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.38`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.39`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.40`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.41`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.42`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.33`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.34`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.35`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.36`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.37`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.38`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.39`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.40`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.41`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.42`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.33`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.34`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.35`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.36`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.37`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.38`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.39`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.40`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.41`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.42`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.33`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.34`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.35`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.36`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.37`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.38`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.39`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.40`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.41`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.42`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.33`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.34`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.35`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.36`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.37`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.38`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.39`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.40`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.41`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.42`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.33`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.34`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.35`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.36`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.37`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.38`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.39`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.40`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.41`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.42`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.33`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.34`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.35`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.36`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.37`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.38`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.39`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.40`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.41`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.42`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.33`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.34`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.35`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.36`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.37`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.38`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.39`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.40`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.41`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.42`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.33`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.34`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.35`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.36`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.37`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.38`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.39`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.40`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.41`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.42`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.33`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.34`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.35`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.36`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.37`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.38`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.39`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.40`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.41`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.42`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.33`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.34`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.35`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.36`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.37`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.38`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.39`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.40`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.41`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.42`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.33`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.34`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.35`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.36`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.37`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.38`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.39`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.40`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.41`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.42`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.33`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.34`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.35`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.36`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.37`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.38`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.39`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.40`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.41`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.42`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.33`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.34`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.35`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.36`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.37`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.38`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.39`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.40`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.41`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.42`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.33`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.34`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.35`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.36`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.37`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.38`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.39`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.40`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.41`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.42`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.33`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.34`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.35`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.36`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.37`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.38`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.39`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.40`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.41`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.42`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.33`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.34`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.35`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.36`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.37`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.38`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.39`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.40`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.41`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.42`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.33`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.34`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.35`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.36`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.37`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.38`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.39`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.40`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.41`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.42`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.33`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.34`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.35`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.36`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.37`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.38`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.39`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.40`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.41`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.42`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.33`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.34`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.35`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.36`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.37`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.38`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.39`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.40`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.41`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.42`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.33`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.34`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.35`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.36`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.37`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.38`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.39`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.40`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.41`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.42`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.33`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.34`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.35`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.36`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.37`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.38`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.39`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.40`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.41`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.42`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.33`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.34`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.35`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.36`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.37`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.38`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.39`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.40`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.41`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.42`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.33`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.34`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.35`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.36`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.37`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.38`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.39`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.40`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.41`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.42`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.33`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.34`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.35`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.36`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.37`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.38`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.39`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.40`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.41`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.42`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.33`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.34`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.35`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.36`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.37`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.38`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.39`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.40`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.41`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.42`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.33`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.34`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.35`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.36`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.37`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.38`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.39`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.40`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.41`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.42`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.33`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.34`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.35`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.36`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.37`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.38`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.39`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.40`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.41`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.42`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.33`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.34`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.35`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.36`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.37`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.38`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.39`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.40`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.41`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.42`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.33`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.34`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.35`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.36`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.37`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.38`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.39`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.40`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.41`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.42`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.33`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.34`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.35`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.36`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.37`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.38`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.39`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.40`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.41`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.42`), `sm.rtb.mts.ru` (`217.66.147.33`), `sm.rtb.mts.ru` (`217.66.147.34`), `sm.rtb.mts.ru` (`217.66.147.35`), `sm.rtb.mts.ru` (`217.66.147.36`), `sm.rtb.mts.ru` (`217.66.147.37`), `sm.rtb.mts.ru` (`217.66.147.38`), `sm.rtb.mts.ru` (`217.66.147.39`), `sm.rtb.mts.ru` (`217.66.147.40`), `sm.rtb.mts.ru` (`217.66.147.41`), `sm.rtb.mts.ru` (`217.66.147.42`), `vma.mts.ru` (`217.66.147.33`), `vma.mts.ru` (`217.66.147.34`), `vma.mts.ru` (`217.66.147.35`), `vma.mts.ru` (`217.66.147.36`), `vma.mts.ru` (`217.66.147.37`), `vma.mts.ru` (`217.66.147.38`), `vma.mts.ru` (`217.66.147.39`), `vma.mts.ru` (`217.66.147.40`), `vma.mts.ru` (`217.66.147.41`), `vma.mts.ru` (`217.66.147.42`) |
+| `217.66.144.0/22` | `217.66.144.0/22` | `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.33`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.34`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.35`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.36`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.37`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.38`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.39`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.40`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.41`), `05f091ec-f8af-4ec0-a1ac-f24cb224bde8.dsp.mts.ru` (`217.66.147.42`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.33`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.34`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.35`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.36`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.37`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.38`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.39`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.40`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.41`), `2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru` (`217.66.147.42`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.33`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.34`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.35`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.36`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.37`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.38`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.39`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.40`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.41`), `20b6425d-3a25-4a96-94c3-d99808c1e115.dsp.mts.ru` (`217.66.147.42`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.33`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.34`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.35`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.36`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.37`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.38`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.39`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.40`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.41`), `29ad5757-b91a-4bc4-b0b8-541ff6006691.dsp.mts.ru` (`217.66.147.42`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.33`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.34`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.35`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.36`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.37`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.38`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.39`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.40`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.41`), `2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru` (`217.66.147.42`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.33`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.34`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.35`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.36`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.37`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.38`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.39`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.40`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.41`), `2d72f456-9464-4a26-aeab-0679df624314.dsp.mts.ru` (`217.66.147.42`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.33`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.34`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.35`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.36`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.37`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.38`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.39`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.40`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.41`), `2e486159-267c-4f86-8a28-1378002e9152.dsp.mts.ru` (`217.66.147.42`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.33`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.34`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.35`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.36`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.37`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.38`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.39`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.40`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.41`), `368dd807-8012-41d4-8c12-0d98b0301361.dsp.mts.ru` (`217.66.147.42`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.33`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.34`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.35`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.36`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.37`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.38`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.39`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.40`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.41`), `4ad557c7-b12e-42fb-bfa0-1e564f6fc987.dsp.mts.ru` (`217.66.147.42`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.33`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.34`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.35`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.36`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.37`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.38`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.39`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.40`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.41`), `4b28490f-0ae8-44c4-8dae-e29056497a9c.dsp.mts.ru` (`217.66.147.42`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.33`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.34`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.35`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.36`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.37`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.38`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.39`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.40`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.41`), `5095a4f5-36b4-45fc-bdb0-3f12c7c86f65.dsp.mts.ru` (`217.66.147.42`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.33`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.34`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.35`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.36`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.37`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.38`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.39`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.40`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.41`), `5f2df96c-8ae5-4783-9ea2-ecb925c16fc8.dsp.mts.ru` (`217.66.147.42`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.33`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.34`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.35`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.36`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.37`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.38`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.39`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.40`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.41`), `6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru` (`217.66.147.42`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.33`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.34`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.35`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.36`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.37`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.38`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.39`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.40`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.41`), `6bde7577-e911-4285-b5c1-ef19db8b7923.dsp.mts.ru` (`217.66.147.42`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.33`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.34`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.35`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.36`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.37`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.38`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.39`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.40`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.41`), `6c33c3a5-03f8-41f5-93aa-3e6b1356c88d.dsp.mts.ru` (`217.66.147.42`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.33`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.34`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.35`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.36`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.37`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.38`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.39`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.40`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.41`), `77758efa-e3dd-43c6-bffd-3b8829009f71.dsp.mts.ru` (`217.66.147.42`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.33`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.34`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.35`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.36`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.37`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.38`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.39`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.40`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.41`), `84add78c-4fda-4a23-8729-2dd2882d3e42.dsp.mts.ru` (`217.66.147.42`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.33`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.34`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.35`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.36`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.37`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.38`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.39`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.40`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.41`), `8c60ffd2-0691-41c7-ae58-31b1508e7ac0.dsp.mts.ru` (`217.66.147.42`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.33`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.34`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.35`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.36`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.37`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.38`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.39`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.40`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.41`), `8f9f8ed2-175f-4ffb-a767-af054d3091e2.dsp.mts.ru` (`217.66.147.42`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.33`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.34`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.35`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.36`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.37`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.38`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.39`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.40`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.41`), `905d1c94-a2bb-4db4-bc15-214627ec4779.dsp.mts.ru` (`217.66.147.42`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.33`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.34`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.35`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.36`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.37`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.38`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.39`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.40`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.41`), `94136a9f-293a-44eb-9a23-998b9d815ba1.dsp.mts.ru` (`217.66.147.42`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.33`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.34`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.35`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.36`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.37`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.38`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.39`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.40`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.41`), `97674d9c-2922-4456-b098-255892063172.dsp.mts.ru` (`217.66.147.42`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.33`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.34`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.35`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.36`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.37`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.38`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.39`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.40`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.41`), `9b919a95-7b12-4059-907a-1b85107a2299.dsp.mts.ru` (`217.66.147.42`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.33`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.34`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.35`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.36`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.37`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.38`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.39`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.40`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.41`), `9cd683fd-1873-488f-93ef-877a7c1d148d.dsp.mts.ru` (`217.66.147.42`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.33`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.34`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.35`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.36`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.37`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.38`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.39`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.40`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.41`), `ad1658d4-e109-4504-91c0-35228bab964d.dsp.mts.ru` (`217.66.147.42`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.33`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.34`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.35`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.36`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.37`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.38`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.39`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.40`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.41`), `b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru` (`217.66.147.42`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.33`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.34`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.35`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.36`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.37`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.38`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.39`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.40`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.41`), `c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru` (`217.66.147.42`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.33`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.34`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.35`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.36`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.37`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.38`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.39`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.40`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.41`), `c6b067e7-5309-4fa8-b3ab-ec5fe6c98629.dsp.mts.ru` (`217.66.147.42`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.33`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.34`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.35`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.36`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.37`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.38`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.39`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.40`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.41`), `c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru` (`217.66.147.42`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.33`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.34`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.35`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.36`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.37`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.38`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.39`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.40`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.41`), `c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru` (`217.66.147.42`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.33`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.34`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.35`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.36`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.37`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.38`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.39`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.40`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.41`), `d26e0371-4904-4dbb-8810-bdc36887f93f.dsp.mts.ru` (`217.66.147.42`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.33`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.34`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.35`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.36`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.37`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.38`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.39`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.40`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.41`), `d463ecc8-6ba7-4a9d-92f8-e0a62709d679.dsp.mts.ru` (`217.66.147.42`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.33`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.34`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.35`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.36`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.37`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.38`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.39`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.40`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.41`), `dacf3f00-926c-40e5-a925-6146d4c35dab.dsp.mts.ru` (`217.66.147.42`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.33`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.34`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.35`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.36`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.37`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.38`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.39`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.40`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.41`), `dba22fd5-8007-485c-ab7c-07fadf3161fe.dsp.mts.ru` (`217.66.147.42`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.33`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.34`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.35`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.36`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.37`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.38`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.39`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.40`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.41`), `e4a0e47e-51b2-4321-8d22-8e85b84732df.dsp.mts.ru` (`217.66.147.42`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.33`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.34`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.35`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.36`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.37`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.38`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.39`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.40`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.41`), `e6ae6a4a-f665-4480-aabf-4c838165834d.dsp.mts.ru` (`217.66.147.42`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.33`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.34`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.35`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.36`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.37`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.38`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.39`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.40`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.41`), `e9252003-b88e-47a5-961a-d5d01a13046a.dsp.mts.ru` (`217.66.147.42`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.33`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.34`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.35`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.36`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.37`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.38`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.39`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.40`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.41`), `eac9628e-8819-4514-9cda-02203eb05a79.dsp.mts.ru` (`217.66.147.42`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.33`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.34`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.35`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.36`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.37`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.38`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.39`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.40`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.41`), `ed950735-16cc-4550-8ba8-73250d8d578d.dsp.mts.ru` (`217.66.147.42`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.33`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.34`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.35`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.36`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.37`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.38`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.39`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.40`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.41`), `f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru` (`217.66.147.42`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.33`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.34`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.35`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.36`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.37`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.38`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.39`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.40`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.41`), `f4c97d91-3463-4cfe-b468-d786b9eedda8.dsp.mts.ru` (`217.66.147.42`), `sm.rtb.mts.ru` (`217.66.147.33`), `sm.rtb.mts.ru` (`217.66.147.34`), `sm.rtb.mts.ru` (`217.66.147.35`), `sm.rtb.mts.ru` (`217.66.147.36`), `sm.rtb.mts.ru` (`217.66.147.37`), `sm.rtb.mts.ru` (`217.66.147.38`), `sm.rtb.mts.ru` (`217.66.147.39`), `sm.rtb.mts.ru` (`217.66.147.40`), `sm.rtb.mts.ru` (`217.66.147.41`), `sm.rtb.mts.ru` (`217.66.147.42`), `vma.mts.ru` (`217.66.147.33`), `vma.mts.ru` (`217.66.147.34`), `vma.mts.ru` (`217.66.147.35`), `vma.mts.ru` (`217.66.147.36`), `vma.mts.ru` (`217.66.147.37`), `vma.mts.ru` (`217.66.147.38`), `vma.mts.ru` (`217.66.147.39`), `vma.mts.ru` (`217.66.147.40`), `vma.mts.ru` (`217.66.147.41`), `vma.mts.ru` (`217.66.147.42`) |
 
 ## AS29226 — MasterTel
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `185.115.92.0/22` | `185.115.92.0/22` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.194`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.195`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.196`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.197`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.198`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.199`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.200`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.201`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.202`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.203`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.207`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.194`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.195`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.196`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.197`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.198`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.199`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.200`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.201`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.202`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.203`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.204`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.205`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.206`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.207`), `2002--slt.stbid.ru` (`185.115.93.194`), `2002--slt.stbid.ru` (`185.115.93.195`), `2002--slt.stbid.ru` (`185.115.93.196`), `2002--slt.stbid.ru` (`185.115.93.197`), `2002--slt.stbid.ru` (`185.115.93.198`), `2002--slt.stbid.ru` (`185.115.93.199`), `2002--slt.stbid.ru` (`185.115.93.200`), `2002--slt.stbid.ru` (`185.115.93.201`), `2002--slt.stbid.ru` (`185.115.93.202`), `2002--slt.stbid.ru` (`185.115.93.203`), `2002--slt.stbid.ru` (`185.115.93.204`), `2002--slt.stbid.ru` (`185.115.93.205`), `2002--slt.stbid.ru` (`185.115.93.206`), `2002--slt.stbid.ru` (`185.115.93.207`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.194`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.195`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.196`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.197`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.198`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.199`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.200`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.201`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.202`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.203`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.195`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.196`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.197`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.198`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.199`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.200`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.201`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.202`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.203`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.195`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.196`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.197`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.198`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.199`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.200`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.201`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.202`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.203`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.194`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.195`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.196`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.197`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.198`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.199`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.200`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.201`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.202`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.203`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.194`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.195`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.196`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.197`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.198`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.199`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.200`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.201`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.202`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.203`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.207`), `match.targetrtb.com` (`185.115.92.104`) |
+| `185.115.92.0/22` | `185.115.92.0/22` | `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.194`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.195`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.196`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.197`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.198`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.199`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.200`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.201`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.202`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.203`), `02a50816-f4a7-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.207`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.194`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.195`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.196`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.197`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.198`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.199`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.200`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.201`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.202`), `1013--dekzdee1ztbvn0xkwgd2bs5hsfgydq.stbid.ru` (`185.115.93.203`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.194`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.195`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.196`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.197`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.198`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.199`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.200`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.202`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.203`), `1013--tu4vovrsbhizzvoxbkphohzta0tnzq.stbid.ru` (`185.115.93.207`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.194`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.195`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.196`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.197`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.198`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.199`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.200`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.201`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.202`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.203`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.204`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.205`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.206`), `1025--ifehc6cdna2eu43cmzrfazsfof5fsn2dgn2go---1.stbid.ru` (`185.115.93.207`), `2002--slt.stbid.ru` (`185.115.93.194`), `2002--slt.stbid.ru` (`185.115.93.195`), `2002--slt.stbid.ru` (`185.115.93.196`), `2002--slt.stbid.ru` (`185.115.93.197`), `2002--slt.stbid.ru` (`185.115.93.198`), `2002--slt.stbid.ru` (`185.115.93.199`), `2002--slt.stbid.ru` (`185.115.93.200`), `2002--slt.stbid.ru` (`185.115.93.201`), `2002--slt.stbid.ru` (`185.115.93.202`), `2002--slt.stbid.ru` (`185.115.93.203`), `2002--slt.stbid.ru` (`185.115.93.204`), `2002--slt.stbid.ru` (`185.115.93.205`), `2002--slt.stbid.ru` (`185.115.93.206`), `2002--slt.stbid.ru` (`185.115.93.207`), `4--000022d46b1c1311d34a0001ef0fef03--r.stableid.online` (`185.115.93.208`), `4--000022d46b1c1311d34a0001ef0fef03--r.stableid.online` (`185.115.93.209`), `4--000022d46b1c1311d34a0001ef0fef03--r.stbid.ru` (`185.115.93.204`), `4--000022d46b1c1311d34a0001ef0fef03--r.stbid.ru` (`185.115.93.205`), `4--000022d46b1c1311d34a0001ef0fef03--r.stbid.ru` (`185.115.93.206`), `4--000022d46b1c1328898f0001cfcf8403--r.stableid.online` (`185.115.93.208`), `4--000022d46b1c1328898f0001cfcf8403--r.stableid.online` (`185.115.93.209`), `4--000022d46b1c1328898f0001cfcf8403--r.stbid.ru` (`185.115.93.204`), `4--000022d46b1c1328898f0001cfcf8403--r.stbid.ru` (`185.115.93.205`), `4--000022d46b1c1328898f0001cfcf8403--r.stbid.ru` (`185.115.93.206`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stableid.online` (`185.115.93.208`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stableid.online` (`185.115.93.209`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stbid.ru` (`185.115.93.204`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stbid.ru` (`185.115.93.205`), `4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stbid.ru` (`185.115.93.206`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stableid.online` (`185.115.93.208`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stableid.online` (`185.115.93.209`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru` (`185.115.93.204`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru` (`185.115.93.205`), `4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru` (`185.115.93.206`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.195`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.197`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.198`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.199`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.200`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.201`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.202`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.203`), `5----6b1c14c02994523148d53648.stbid.ru` (`185.115.93.207`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.194`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.195`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.196`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.197`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.198`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.199`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.200`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.201`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.202`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.203`), `5--2--6b1a0bce0a5f8aacda138092.stbid.ru` (`185.115.93.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.195`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.196`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.197`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.198`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.199`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.200`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.201`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.202`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.203`), `b15b77f4-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.207`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.194`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.195`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.196`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.197`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.198`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.199`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.200`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.201`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.202`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.203`), `b15b77f4-f43f-11f1-8c81-002590c82436.n6.sync.bumlam.com` (`185.115.93.207`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.194`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.195`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.196`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.197`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.198`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.199`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.200`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.201`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.202`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.203`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n1.sync.bumlam.com` (`185.115.93.207`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.194`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.195`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.196`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.197`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.198`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.199`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.200`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.201`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.202`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.203`), `b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com` (`185.115.93.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.194`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.195`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.196`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.197`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.198`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.199`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.200`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.201`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.202`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.203`), `e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com` (`185.115.93.207`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.194`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.195`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.196`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.197`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.198`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.199`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.200`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.201`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.202`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.203`), `e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com` (`185.115.93.207`), `match.targetrtb.com` (`185.115.92.104`) |
 | `195.133.216.0/22` | `195.133.216.0/22` | Ручной импорт |
 | `195.133.219.0/24` | `195.133.216.0/22` | Ручной импорт |
 | `195.208.80.0/20` | `195.208.0.0/17` | Ручной импорт |
@@ -4585,7 +5119,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `46.46.184.0/22` | `46.46.184.0/22` | `downloads.upd.kaspersky.com` (`46.46.184.59`), `s08.upd.kaspersky.com` (`46.46.184.59`), `s09.upd.kaspersky.com` (`46.46.184.59`), `s10.upd.kaspersky.com` (`46.46.184.59`), `s12.upd.kaspersky.com` (`46.46.184.59`), `s16.upd.kaspersky.com` (`46.46.184.59`), `s17.upd.kaspersky.com` (`46.46.184.59`) |
+| `46.46.184.0/22` | `46.46.184.0/22` | `downloads.upd.kaspersky.com` (`46.46.184.59`), `s08.upd.kaspersky.com` (`46.46.184.59`), `s09.upd.kaspersky.com` (`46.46.184.59`), `s10.upd.kaspersky.com` (`46.46.184.59`), `s11.upd.kaspersky.com` (`46.46.184.59`), `s12.upd.kaspersky.com` (`46.46.184.59`), `s15.upd.kaspersky.com` (`46.46.184.59`), `s16.upd.kaspersky.com` (`46.46.184.59`), `s17.upd.kaspersky.com` (`46.46.184.59`) |
 
 ## AS29528 — ERC - Financial Logistics Ltd.
 
@@ -4632,6 +5166,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `68.67.176.0/23` | `68.67.176.0/20` | Нет наблюдений |
 | `68.67.186.0/24` | `68.67.176.0/20` | Нет наблюдений |
 | `104.254.148.0/22` | `104.254.148.0/22` | `ib.adnxs.com` (`104.254.148.251`), `ib.adnxs.com` (`104.254.148.252`), `ib.adnxs.com` (`104.254.150.241`), `ib.adnxs.com` (`104.254.151.36`), `ib.adnxs.com` (`104.254.151.60`), `ib.adnxs.com` (`104.254.151.68`), `ib.adnxs.com` (`104.254.151.69`) |
+
+## AS30217 — Desync Networks
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `208.83.20.0/24` | `208.83.20.20/32` | Ручное разрешение `torrent` |
 
 ## AS30922 — MTS PJSC
 
@@ -4717,7 +5257,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `62.64.0.0/19` | `62.64.16.0/20` | Ручной импорт |
 | `83.149.0.0/18` | `83.149.14.0/24` | Нет наблюдений |
 | `84.204.0.0/16` | `84.204.53.0/24` | Нет наблюдений |
-| `178.176.0.0/14` | `178.176.0.0/14` | `ams2-cdn.2gis.com` (`178.176.128.128`), `c60.img.avito.st` (`178.178.110.40`), `c90.img.avito.st` (`178.178.110.40`), `cdn.3dnews.ru` (`178.178.110.40`), `cdn.newyear.mail.ru` (`178.176.128.128`), `cdn.vkcloud-static.kz` (`178.176.128.203`), `cdn.vkcloud-static.ru` (`178.176.128.203`), `cdnn21.imgria.ru` (`178.176.128.128`), `mosmetro.ru` (`178.178.127.20`), `prodapp.mosmetro.ru` (`178.178.127.20`), `qcdnfront.winline.ru` (`178.178.110.40`), `qcdnwsys.winline.ru` (`178.178.110.40`), `rstatic.citilink.ru` (`178.178.110.40`), `static.mosmetro.ru` (`178.178.127.20`), `static.yoomoney.ru` (`178.178.110.40`) |
+| `178.176.0.0/14` | `178.176.0.0/14` | `ams2-cdn.2gis.com` (`178.176.128.128`), `c60.img.avito.st` (`178.178.110.40`), `c90.img.avito.st` (`178.178.110.40`), `cdn.3dnews.ru` (`178.178.110.40`), `cdn.alfasense.net` (`178.176.128.203`), `cdn.newyear.mail.ru` (`178.176.128.128`), `cdn.vkcloud-static.kz` (`178.176.128.203`), `cdn.vkcloud-static.ru` (`178.176.128.203`), `cdnn21.imgria.ru` (`178.176.128.128`), `mosmetro.ru` (`178.178.127.20`), `prodapp.mosmetro.ru` (`178.178.127.20`), `qcdnfront.winline.ru` (`178.178.110.40`), `qcdnwsys.winline.ru` (`178.178.110.40`), `rstatic.citilink.ru` (`178.178.110.40`), `static.mosmetro.ru` (`178.178.127.20`), `static.yoomoney.ru` (`178.178.110.40`) |
 | `178.176.50.0/23` | `178.176.0.0/14` | Нет наблюдений |
 | `178.176.66.0/23` | `178.176.0.0/14` | Нет наблюдений |
 | `178.176.68.0/24` | `178.176.0.0/14` | Нет наблюдений |
@@ -4727,7 +5267,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `178.176.80.0/22` | `178.176.0.0/14` | Нет наблюдений |
 | `178.176.84.0/22` | `178.176.0.0/14` | Нет наблюдений |
 | `178.176.88.0/24` | `178.176.0.0/14` | Нет наблюдений |
-| `178.176.128.0/24` | `178.176.0.0/14` | `ams2-cdn.2gis.com` (`178.176.128.128`), `cdn.newyear.mail.ru` (`178.176.128.128`), `cdn.vkcloud-static.kz` (`178.176.128.203`), `cdn.vkcloud-static.ru` (`178.176.128.203`), `cdnn21.imgria.ru` (`178.176.128.128`) |
+| `178.176.128.0/24` | `178.176.0.0/14` | `ams2-cdn.2gis.com` (`178.176.128.128`), `cdn.alfasense.net` (`178.176.128.203`), `cdn.newyear.mail.ru` (`178.176.128.128`), `cdn.vkcloud-static.kz` (`178.176.128.203`), `cdn.vkcloud-static.ru` (`178.176.128.203`), `cdnn21.imgria.ru` (`178.176.128.128`) |
 | `178.176.130.0/24` | `178.176.0.0/14` | Нет наблюдений |
 | `178.176.131.0/24` | `178.176.0.0/14` | Нет наблюдений |
 | `178.176.132.0/23` | `178.176.0.0/14` | Нет наблюдений |
@@ -5221,6 +5761,24 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `193.140.174.0/24` | `193.140.0.0/16` | Нет наблюдений |
 | `193.140.175.0/24` | `193.140.0.0/16` | Нет наблюдений |
 
+## AS31898 — Oracle Cloud
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `164.152.104.0/21` | `164.152.110.70/32` | Ручное разрешение `torrent` |
+
+## AS32872 — Difficult Computing, LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `23.157.120.0/24` | `23.157.120.14/32` | Ручное разрешение `torrent` |
+
+## AS33363 — Charter Communications LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `35.136.0.0/13` | `35.142.17.192/32` | Ручное разрешение `torrent` |
+
 ## AS33842 — Citytelecom LLC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -5320,6 +5878,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `193.140.71.0/24` | `193.140.0.0/16` | Нет наблюдений |
 
+## AS34533 — JSC "ER-Telecom Holding" Samara branch
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `85.113.32.0/19` | `85.113.58.74/32` | Ручное разрешение `torrent` |
+
 ## AS34545 — Webinar Tehnologii OOO
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -5418,9 +5982,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `46.235.184.0/23` | `46.235.184.0/21` | `aeroflot.ru` (`46.235.184.68`), `aeroflot.ru` (`46.235.185.73`), `cdn.betcity.ru` (`46.235.184.38`), `cdn1.tu-tu.ru` (`46.235.184.192`), `cdn2.tu-tu.ru` (`46.235.184.56`), `data.nalog.ru` (`46.235.184.211`), `gu-st.ru` (`46.235.184.152`), `gu-st.ru` (`46.235.184.195`), `gu-st.ru` (`46.235.184.197`), `gu-st.ru` (`46.235.184.89`), `gu-st.ru` (`46.235.185.169`), `rum-jobs.ngenix.net` (`46.235.184.104`), `static.bumlam.com` (`46.235.184.62`), `static.bumlam.com` (`46.235.184.99`), `www.aeroflot.ru` (`46.235.184.68`), `www.aeroflot.ru` (`46.235.185.73`), `www.nalog.gov.ru` (`46.235.184.211`) |
 | `46.235.184.0/24` | `46.235.184.0/21` | `aeroflot.ru` (`46.235.184.68`), `cdn.betcity.ru` (`46.235.184.38`), `cdn1.tu-tu.ru` (`46.235.184.192`), `cdn2.tu-tu.ru` (`46.235.184.56`), `data.nalog.ru` (`46.235.184.211`), `gu-st.ru` (`46.235.184.152`), `gu-st.ru` (`46.235.184.195`), `gu-st.ru` (`46.235.184.197`), `gu-st.ru` (`46.235.184.89`), `rum-jobs.ngenix.net` (`46.235.184.104`), `static.bumlam.com` (`46.235.184.62`), `static.bumlam.com` (`46.235.184.99`), `www.aeroflot.ru` (`46.235.184.68`), `www.nalog.gov.ru` (`46.235.184.211`) |
 | `46.235.185.0/24` | `46.235.184.0/21` | `aeroflot.ru` (`46.235.185.73`), `gu-st.ru` (`46.235.185.169`), `www.aeroflot.ru` (`46.235.185.73`) |
-| `46.235.186.0/24` | `46.235.184.0/21` | `aeroflot.ru` (`46.235.186.41`), `aeroflot.ru` (`46.235.186.67`), `ascon.ru` (`46.235.186.159`), `cnt-lbrc-itv01.restream-media.net` (`46.235.186.227`), `cnt-m7-itv01.restream-media.net` (`46.235.186.227`), `cnt-m7-itv04.restream-media.net` (`46.235.186.227`), `data.nalog.ru` (`46.235.186.77`), `images.restream-media.net` (`46.235.186.225`), `images.restream-media.net` (`46.235.186.233`), `images.restream-media.net` (`46.235.186.244`), `images.restream-media.net` (`46.235.186.250`), `images.restream-media.net` (`46.235.186.252`), `wink.ru` (`46.235.186.238`), `wink.ru` (`46.235.186.254`), `www.aeroflot.ru` (`46.235.186.41`), `www.aeroflot.ru` (`46.235.186.67`), `www.nalog.gov.ru` (`46.235.186.77`) |
+| `46.235.186.0/24` | `46.235.184.0/21` | `aeroflot.ru` (`46.235.186.41`), `aeroflot.ru` (`46.235.186.67`), `ascon.ru` (`46.235.186.159`), `cnt-lbrc-itv01.restream-media.net` (`46.235.186.227`), `cnt-lbrc-itv02.restream-media.net` (`46.235.186.227`), `cnt-lbrc-itv04.restream-media.net` (`46.235.186.227`), `cnt-m7-itv01.restream-media.net` (`46.235.186.227`), `cnt-m7-itv02.restream-media.net` (`46.235.186.227`), `cnt-m7-itv04.restream-media.net` (`46.235.186.227`), `cnt-odcv-itv02.restream-media.net` (`46.235.186.227`), `data.nalog.ru` (`46.235.186.77`), `images.restream-media.net` (`46.235.186.225`), `images.restream-media.net` (`46.235.186.233`), `images.restream-media.net` (`46.235.186.244`), `images.restream-media.net` (`46.235.186.250`), `images.restream-media.net` (`46.235.186.252`), `wink.ru` (`46.235.186.238`), `wink.ru` (`46.235.186.254`), `www.aeroflot.ru` (`46.235.186.41`), `www.aeroflot.ru` (`46.235.186.67`), `www.nalog.gov.ru` (`46.235.186.77`) |
 | `46.235.187.0/24` | `46.235.184.0/21` | Входной ASN `AS34879` |
-| `46.235.188.0/23` | `46.235.184.0/21` | `aeroflot.ru` (`46.235.188.64`), `cdn.betcity.ru` (`46.235.189.172`), `cnt-lbrc-itv01.restream-media.net` (`46.235.189.194`), `cnt-lbrc-itv01.restream-media.net` (`46.235.189.207`), `cnt-m7-itv01.restream-media.net` (`46.235.189.194`), `cnt-m7-itv01.restream-media.net` (`46.235.189.207`), `cnt-m7-itv04.restream-media.net` (`46.235.189.194`), `cnt-m7-itv04.restream-media.net` (`46.235.189.207`), `data.nalog.ru` (`46.235.188.74`), `data.nalog.ru` (`46.235.188.75`), `gu-st.ru` (`46.235.188.129`), `gu-st.ru` (`46.235.188.152`), `gu-st.ru` (`46.235.188.157`), `gu-st.ru` (`46.235.188.171`), `gu-st.ru` (`46.235.188.172`), `gu-st.ru` (`46.235.188.179`), `gu-st.ru` (`46.235.188.251`), `gu-st.ru` (`46.235.189.44`), `gu-st.ru` (`46.235.189.64`), `gu-st.ru` (`46.235.189.79`), `gu-st.ru` (`46.235.189.7`), `images.restream-media.net` (`46.235.189.192`), `images.restream-media.net` (`46.235.189.193`), `images.restream-media.net` (`46.235.189.195`), `images.restream-media.net` (`46.235.189.196`), `images.restream-media.net` (`46.235.189.197`), `images.restream-media.net` (`46.235.189.198`), `images.restream-media.net` (`46.235.189.199`), `images.restream-media.net` (`46.235.189.202`), `images.restream-media.net` (`46.235.189.204`), `images.restream-media.net` (`46.235.189.205`), `images.restream-media.net` (`46.235.189.206`), `rostics.ru` (`46.235.188.128`), `rum-jobs.ngenix.net` (`46.235.188.162`), `rum-jobs.ngenix.net` (`46.235.188.210`), `rum-static.ngenix.net` (`46.235.189.80`), `rum.ngenix.net` (`46.235.189.80`), `static.bumlam.com` (`46.235.189.134`), `static.bumlam.com` (`46.235.189.150`), `static.bumlam.com` (`46.235.189.154`), `static.bumlam.com` (`46.235.189.162`), `static.terratraf.com` (`46.235.189.150`), `static.terratraf.io` (`46.235.189.150`), `wink.ru` (`46.235.189.201`), `www.aeroflot.ru` (`46.235.188.64`), `www.nalog.gov.ru` (`46.235.188.74`), `www.nalog.gov.ru` (`46.235.188.75`) |
+| `46.235.188.0/23` | `46.235.184.0/21` | `aeroflot.ru` (`46.235.188.64`), `cdn.betcity.ru` (`46.235.189.172`), `cnt-lbrc-itv01.restream-media.net` (`46.235.189.194`), `cnt-lbrc-itv01.restream-media.net` (`46.235.189.207`), `cnt-lbrc-itv02.restream-media.net` (`46.235.189.194`), `cnt-lbrc-itv02.restream-media.net` (`46.235.189.207`), `cnt-lbrc-itv04.restream-media.net` (`46.235.189.194`), `cnt-lbrc-itv04.restream-media.net` (`46.235.189.207`), `cnt-m7-itv01.restream-media.net` (`46.235.189.194`), `cnt-m7-itv01.restream-media.net` (`46.235.189.207`), `cnt-m7-itv02.restream-media.net` (`46.235.189.194`), `cnt-m7-itv02.restream-media.net` (`46.235.189.207`), `cnt-m7-itv04.restream-media.net` (`46.235.189.194`), `cnt-m7-itv04.restream-media.net` (`46.235.189.207`), `cnt-odcv-itv02.restream-media.net` (`46.235.189.194`), `cnt-odcv-itv02.restream-media.net` (`46.235.189.207`), `data.nalog.ru` (`46.235.188.74`), `data.nalog.ru` (`46.235.188.75`), `gu-st.ru` (`46.235.188.129`), `gu-st.ru` (`46.235.188.152`), `gu-st.ru` (`46.235.188.157`), `gu-st.ru` (`46.235.188.171`), `gu-st.ru` (`46.235.188.172`), `gu-st.ru` (`46.235.188.179`), `gu-st.ru` (`46.235.188.251`), `gu-st.ru` (`46.235.189.44`), `gu-st.ru` (`46.235.189.64`), `gu-st.ru` (`46.235.189.79`), `gu-st.ru` (`46.235.189.7`), `images.restream-media.net` (`46.235.189.192`), `images.restream-media.net` (`46.235.189.193`), `images.restream-media.net` (`46.235.189.195`), `images.restream-media.net` (`46.235.189.196`), `images.restream-media.net` (`46.235.189.197`), `images.restream-media.net` (`46.235.189.198`), `images.restream-media.net` (`46.235.189.199`), `images.restream-media.net` (`46.235.189.202`), `images.restream-media.net` (`46.235.189.204`), `images.restream-media.net` (`46.235.189.205`), `images.restream-media.net` (`46.235.189.206`), `rostics.ru` (`46.235.188.128`), `rum-jobs.ngenix.net` (`46.235.188.162`), `rum-jobs.ngenix.net` (`46.235.188.210`), `rum-static.ngenix.net` (`46.235.189.80`), `rum.ngenix.net` (`46.235.189.80`), `static.bumlam.com` (`46.235.189.134`), `static.bumlam.com` (`46.235.189.150`), `static.bumlam.com` (`46.235.189.154`), `static.bumlam.com` (`46.235.189.162`), `static.terratraf.com` (`46.235.189.150`), `static.terratraf.io` (`46.235.189.150`), `wink.ru` (`46.235.189.201`), `www.aeroflot.ru` (`46.235.188.64`), `www.nalog.gov.ru` (`46.235.188.74`), `www.nalog.gov.ru` (`46.235.188.75`) |
 | `46.235.190.0/23` | `46.235.184.0/21` | `cdn1.tu-tu.ru` (`46.235.190.126`), `cdn4.tu-tu.ru` (`46.235.190.252`), `rostics.ru` (`46.235.191.41`), `static.terratraf.com` (`46.235.191.171`), `static.terratraf.io` (`46.235.191.171`), `tele2.ru` (`46.235.190.98`) |
 | `78.41.104.0/24` | `78.41.104.0/21` | Входной ASN `AS34879` |
 | `78.41.105.0/24` | `78.41.104.0/21` | Входной ASN `AS34879` |
@@ -5428,7 +5992,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `78.41.107.0/24` | `78.41.104.0/21` | Входной ASN `AS34879` |
 | `78.41.108.0/24` | `78.41.104.0/21` | Входной ASN `AS34879` |
 | `78.41.109.0/24` | `78.41.104.0/21` | Входной ASN `AS34879` |
-| `78.41.110.0/23` | `78.41.104.0/21` | `aeroflot.ru` (`78.41.110.238`), `aeroflot.ru` (`78.41.110.46`), `aeroflot.ru` (`78.41.111.207`), `aeroflot.ru` (`78.41.111.224`), `bs.serving-sys.ru` (`78.41.110.79`), `clientsapi-nx-i.pb06e2-resources.ru` (`78.41.110.114`), `clientsapi-nx-i.pb06e2-resources.ru` (`78.41.111.236`), `clientsapi-nx-i.pb06e2-resources.ru` (`78.41.111.252`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.0`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.16`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.18`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.19`), `cnt-m7-itv01.restream-media.net` (`78.41.111.0`), `cnt-m7-itv01.restream-media.net` (`78.41.111.16`), `cnt-m7-itv01.restream-media.net` (`78.41.111.18`), `cnt-m7-itv01.restream-media.net` (`78.41.111.19`), `cnt-m7-itv04.restream-media.net` (`78.41.111.0`), `cnt-m7-itv04.restream-media.net` (`78.41.111.16`), `cnt-m7-itv04.restream-media.net` (`78.41.111.18`), `cnt-m7-itv04.restream-media.net` (`78.41.111.19`), `data.nalog.ru` (`78.41.110.74`), `data.nalog.ru` (`78.41.110.75`), `gu-st.ru` (`78.41.110.157`), `gu-st.ru` (`78.41.111.101`), `gu-st.ru` (`78.41.111.72`), `images.restream-media.net` (`78.41.111.26`), `line-nx-i.pb06e2-resources.ru` (`78.41.110.114`), `line-nx-i.pb06e2-resources.ru` (`78.41.111.236`), `line-nx-i.pb06e2-resources.ru` (`78.41.111.252`), `tele2.ru` (`78.41.111.154`), `tele2.ru` (`78.41.111.37`), `wink.ru` (`78.41.111.11`), `wink.ru` (`78.41.111.199`), `wink.ru` (`78.41.111.3`), `www.aeroflot.ru` (`78.41.110.238`), `www.aeroflot.ru` (`78.41.110.46`), `www.aeroflot.ru` (`78.41.111.207`), `www.aeroflot.ru` (`78.41.111.224`) |
+| `78.41.110.0/23` | `78.41.104.0/21` | `aeroflot.ru` (`78.41.110.238`), `aeroflot.ru` (`78.41.110.46`), `aeroflot.ru` (`78.41.111.207`), `aeroflot.ru` (`78.41.111.224`), `bs.serving-sys.ru` (`78.41.110.79`), `clientsapi-nx-i.pb06e2-resources.ru` (`78.41.110.114`), `clientsapi-nx-i.pb06e2-resources.ru` (`78.41.111.236`), `clientsapi-nx-i.pb06e2-resources.ru` (`78.41.111.252`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.0`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.16`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.18`), `cnt-lbrc-itv01.restream-media.net` (`78.41.111.19`), `cnt-lbrc-itv02.restream-media.net` (`78.41.111.0`), `cnt-lbrc-itv02.restream-media.net` (`78.41.111.16`), `cnt-lbrc-itv02.restream-media.net` (`78.41.111.18`), `cnt-lbrc-itv02.restream-media.net` (`78.41.111.19`), `cnt-lbrc-itv04.restream-media.net` (`78.41.111.0`), `cnt-lbrc-itv04.restream-media.net` (`78.41.111.16`), `cnt-lbrc-itv04.restream-media.net` (`78.41.111.18`), `cnt-lbrc-itv04.restream-media.net` (`78.41.111.19`), `cnt-m7-itv01.restream-media.net` (`78.41.111.0`), `cnt-m7-itv01.restream-media.net` (`78.41.111.16`), `cnt-m7-itv01.restream-media.net` (`78.41.111.18`), `cnt-m7-itv01.restream-media.net` (`78.41.111.19`), `cnt-m7-itv02.restream-media.net` (`78.41.111.0`), `cnt-m7-itv02.restream-media.net` (`78.41.111.16`), `cnt-m7-itv02.restream-media.net` (`78.41.111.18`), `cnt-m7-itv02.restream-media.net` (`78.41.111.19`), `cnt-m7-itv04.restream-media.net` (`78.41.111.0`), `cnt-m7-itv04.restream-media.net` (`78.41.111.16`), `cnt-m7-itv04.restream-media.net` (`78.41.111.18`), `cnt-m7-itv04.restream-media.net` (`78.41.111.19`), `cnt-odcv-itv02.restream-media.net` (`78.41.111.0`), `cnt-odcv-itv02.restream-media.net` (`78.41.111.16`), `cnt-odcv-itv02.restream-media.net` (`78.41.111.18`), `cnt-odcv-itv02.restream-media.net` (`78.41.111.19`), `data.nalog.ru` (`78.41.110.74`), `data.nalog.ru` (`78.41.110.75`), `gu-st.ru` (`78.41.110.157`), `gu-st.ru` (`78.41.111.101`), `gu-st.ru` (`78.41.111.72`), `images.restream-media.net` (`78.41.111.26`), `line-nx-i.pb06e2-resources.ru` (`78.41.110.114`), `line-nx-i.pb06e2-resources.ru` (`78.41.111.236`), `line-nx-i.pb06e2-resources.ru` (`78.41.111.252`), `tele2.ru` (`78.41.111.154`), `tele2.ru` (`78.41.111.37`), `wink.ru` (`78.41.111.11`), `wink.ru` (`78.41.111.199`), `wink.ru` (`78.41.111.3`), `www.aeroflot.ru` (`78.41.110.238`), `www.aeroflot.ru` (`78.41.110.46`), `www.aeroflot.ru` (`78.41.111.207`), `www.aeroflot.ru` (`78.41.111.224`) |
 | `93.93.88.0/23` | `93.93.88.0/21` | `aeroflot.ru` (`93.93.89.38`), `bs.serving-sys.ru` (`93.93.89.119`), `bs.serving-sys.ru` (`93.93.89.121`), `bs.serving-sys.ru` (`93.93.89.51`), `data.nalog.ru` (`93.93.89.165`), `data.nalog.ru` (`93.93.89.166`), `data.nalog.ru` (`93.93.89.182`), `images.restream-media.net` (`93.93.89.141`), `images.restream-media.net` (`93.93.89.142`), `images.restream-media.net` (`93.93.89.147`), `images.restream-media.net` (`93.93.89.156`), `images.restream-media.net` (`93.93.89.159`), `static.bumlam.com` (`93.93.88.29`), `wink.ru` (`93.93.89.134`), `wink.ru` (`93.93.89.154`), `www.aeroflot.ru` (`93.93.89.38`) |
 | `93.93.90.0/24` | `93.93.88.0/21` | Входной ASN `AS34879` |
 | `93.93.91.0/24` | `93.93.88.0/21` | `aeroflot.ru` (`93.93.91.63`), `bs.serving-sys.ru` (`93.93.91.115`), `gu-st.ru` (`93.93.91.103`), `gu-st.ru` (`93.93.91.133`), `gu-st.ru` (`93.93.91.187`), `gu-st.ru` (`93.93.91.201`), `gu-st.ru` (`93.93.91.220`), `gu-st.ru` (`93.93.91.88`), `www.aeroflot.ru` (`93.93.91.63`) |
@@ -5466,22 +6030,22 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `195.209.70.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.71.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.73.0/24` | `195.209.64.0/18` | `a3285272891-s73767.cdn.ngenix.net` (`195.209.73.59`) |
-| `195.209.74.0/24` | `195.209.64.0/18` | `gu-st.ru` (`195.209.74.122`), `gu-st.ru` (`195.209.74.54`), `gu-st.ru` (`195.209.74.92`) |
+| `195.209.74.0/24` | `195.209.64.0/18` | `a3285273130-s73767.cdn.ngenix.net` (`195.209.74.42`), `gu-st.ru` (`195.209.74.122`), `gu-st.ru` (`195.209.74.54`), `gu-st.ru` (`195.209.74.92`) |
 | `195.209.75.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.76.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.77.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.78.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.79.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
-| `195.209.80.0/24` | `195.209.64.0/18` | `bs.serving-sys.ru` (`195.209.80.215`), `cnt-lbrc-itv01.restream-media.net` (`195.209.80.206`), `cnt-m7-itv01.restream-media.net` (`195.209.80.206`), `cnt-m7-itv04.restream-media.net` (`195.209.80.206`), `images.restream-media.net` (`195.209.80.192`), `images.restream-media.net` (`195.209.80.195`), `images.restream-media.net` (`195.209.80.197`), `rum-jobs.ngenix.net` (`195.209.80.191`), `rum-jobs.ngenix.net` (`195.209.80.45`), `static.bumlam.com` (`195.209.80.115`), `static.bumlam.com` (`195.209.80.149`), `static.bumlam.com` (`195.209.80.157`), `static.bumlam.com` (`195.209.80.170`), `static.bumlam.com` (`195.209.80.172`), `wink.ru` (`195.209.80.198`), `wink.ru` (`195.209.80.201`) |
-| `195.209.81.0/24` | `195.209.64.0/18` | `ascon.ru` (`195.209.81.46`), `bs.serving-sys.ru` (`195.209.81.65`), `bs.serving-sys.ru` (`195.209.81.97`), `cdn4.tu-tu.ru` (`195.209.81.127`), `cnt-lbrc-itv01.restream-media.net` (`195.209.81.195`), `cnt-m7-itv01.restream-media.net` (`195.209.81.195`), `cnt-m7-itv04.restream-media.net` (`195.209.81.195`), `images.restream-media.net` (`195.209.81.197`), `images.restream-media.net` (`195.209.81.200`), `images.restream-media.net` (`195.209.81.201`), `images.restream-media.net` (`195.209.81.205`), `static.bumlam.com` (`195.209.81.145`), `static.bumlam.com` (`195.209.81.177`), `static.bumlam.com` (`195.209.81.180`) |
-| `195.209.82.0/24` | `195.209.64.0/18` | `aeroflot.ru` (`195.209.82.227`), `aeroflot.ru` (`195.209.82.84`), `ascon.ru` (`195.209.82.53`), `bs.serving-sys.ru` (`195.209.82.165`), `cdn4.tu-tu.ru` (`195.209.82.124`), `cnt-lbrc-itv01.restream-media.net` (`195.209.82.192`), `cnt-m7-itv01.restream-media.net` (`195.209.82.192`), `cnt-m7-itv04.restream-media.net` (`195.209.82.192`), `images.restream-media.net` (`195.209.82.196`), `images.restream-media.net` (`195.209.82.202`), `www.aeroflot.ru` (`195.209.82.227`), `www.aeroflot.ru` (`195.209.82.84`) |
-| `195.209.83.0/24` | `195.209.64.0/18` | `aeroflot.ru` (`195.209.83.189`), `aeroflot.ru` (`195.209.83.214`), `aeroflot.ru` (`195.209.83.222`), `aeroflot.ru` (`195.209.83.235`), `bs.serving-sys.ru` (`195.209.83.254`), `cnt-lbrc-itv01.restream-media.net` (`195.209.83.192`), `cnt-m7-itv01.restream-media.net` (`195.209.83.192`), `cnt-m7-itv04.restream-media.net` (`195.209.83.192`), `www.aeroflot.ru` (`195.209.83.189`), `www.aeroflot.ru` (`195.209.83.214`), `www.aeroflot.ru` (`195.209.83.222`), `www.aeroflot.ru` (`195.209.83.235`) |
+| `195.209.80.0/24` | `195.209.64.0/18` | `bs.serving-sys.ru` (`195.209.80.215`), `cnt-lbrc-itv01.restream-media.net` (`195.209.80.206`), `cnt-lbrc-itv02.restream-media.net` (`195.209.80.206`), `cnt-lbrc-itv04.restream-media.net` (`195.209.80.206`), `cnt-m7-itv01.restream-media.net` (`195.209.80.206`), `cnt-m7-itv02.restream-media.net` (`195.209.80.206`), `cnt-m7-itv04.restream-media.net` (`195.209.80.206`), `cnt-odcv-itv02.restream-media.net` (`195.209.80.206`), `images.restream-media.net` (`195.209.80.192`), `images.restream-media.net` (`195.209.80.195`), `images.restream-media.net` (`195.209.80.197`), `rum-jobs.ngenix.net` (`195.209.80.191`), `rum-jobs.ngenix.net` (`195.209.80.45`), `static.bumlam.com` (`195.209.80.115`), `static.bumlam.com` (`195.209.80.149`), `static.bumlam.com` (`195.209.80.157`), `static.bumlam.com` (`195.209.80.170`), `static.bumlam.com` (`195.209.80.172`), `wink.ru` (`195.209.80.198`), `wink.ru` (`195.209.80.201`) |
+| `195.209.81.0/24` | `195.209.64.0/18` | `ascon.ru` (`195.209.81.46`), `bs.serving-sys.ru` (`195.209.81.65`), `bs.serving-sys.ru` (`195.209.81.97`), `cdn4.tu-tu.ru` (`195.209.81.127`), `cnt-lbrc-itv01.restream-media.net` (`195.209.81.195`), `cnt-lbrc-itv02.restream-media.net` (`195.209.81.195`), `cnt-lbrc-itv04.restream-media.net` (`195.209.81.195`), `cnt-m7-itv01.restream-media.net` (`195.209.81.195`), `cnt-m7-itv02.restream-media.net` (`195.209.81.195`), `cnt-m7-itv04.restream-media.net` (`195.209.81.195`), `cnt-odcv-itv02.restream-media.net` (`195.209.81.195`), `images.restream-media.net` (`195.209.81.197`), `images.restream-media.net` (`195.209.81.200`), `images.restream-media.net` (`195.209.81.201`), `images.restream-media.net` (`195.209.81.205`), `static.bumlam.com` (`195.209.81.145`), `static.bumlam.com` (`195.209.81.177`), `static.bumlam.com` (`195.209.81.180`) |
+| `195.209.82.0/24` | `195.209.64.0/18` | `aeroflot.ru` (`195.209.82.227`), `aeroflot.ru` (`195.209.82.84`), `ascon.ru` (`195.209.82.53`), `bs.serving-sys.ru` (`195.209.82.165`), `cdn4.tu-tu.ru` (`195.209.82.124`), `cnt-lbrc-itv01.restream-media.net` (`195.209.82.192`), `cnt-lbrc-itv02.restream-media.net` (`195.209.82.192`), `cnt-lbrc-itv04.restream-media.net` (`195.209.82.192`), `cnt-m7-itv01.restream-media.net` (`195.209.82.192`), `cnt-m7-itv02.restream-media.net` (`195.209.82.192`), `cnt-m7-itv04.restream-media.net` (`195.209.82.192`), `cnt-odcv-itv02.restream-media.net` (`195.209.82.192`), `images.restream-media.net` (`195.209.82.196`), `images.restream-media.net` (`195.209.82.202`), `www.aeroflot.ru` (`195.209.82.227`), `www.aeroflot.ru` (`195.209.82.84`) |
+| `195.209.83.0/24` | `195.209.64.0/18` | `aeroflot.ru` (`195.209.83.189`), `aeroflot.ru` (`195.209.83.214`), `aeroflot.ru` (`195.209.83.222`), `aeroflot.ru` (`195.209.83.235`), `bs.serving-sys.ru` (`195.209.83.254`), `cnt-lbrc-itv01.restream-media.net` (`195.209.83.192`), `cnt-lbrc-itv02.restream-media.net` (`195.209.83.192`), `cnt-lbrc-itv04.restream-media.net` (`195.209.83.192`), `cnt-m7-itv01.restream-media.net` (`195.209.83.192`), `cnt-m7-itv02.restream-media.net` (`195.209.83.192`), `cnt-m7-itv04.restream-media.net` (`195.209.83.192`), `cnt-odcv-itv02.restream-media.net` (`195.209.83.192`), `www.aeroflot.ru` (`195.209.83.189`), `www.aeroflot.ru` (`195.209.83.214`), `www.aeroflot.ru` (`195.209.83.222`), `www.aeroflot.ru` (`195.209.83.235`) |
 | `195.209.85.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
-| `195.209.86.0/24` | `195.209.64.0/18` | `cnt-lbrc-itv01.restream-media.net` (`195.209.86.201`), `cnt-m7-itv01.restream-media.net` (`195.209.86.201`), `cnt-m7-itv04.restream-media.net` (`195.209.86.201`), `images.restream-media.net` (`195.209.86.203`), `static.terratraf.io` (`195.209.86.158`) |
+| `195.209.86.0/24` | `195.209.64.0/18` | `cnt-lbrc-itv01.restream-media.net` (`195.209.86.201`), `cnt-lbrc-itv02.restream-media.net` (`195.209.86.201`), `cnt-lbrc-itv04.restream-media.net` (`195.209.86.201`), `cnt-m7-itv01.restream-media.net` (`195.209.86.201`), `cnt-m7-itv02.restream-media.net` (`195.209.86.201`), `cnt-m7-itv04.restream-media.net` (`195.209.86.201`), `cnt-odcv-itv02.restream-media.net` (`195.209.86.201`), `images.restream-media.net` (`195.209.86.203`), `static.terratraf.io` (`195.209.86.158`) |
 | `195.209.87.0/24` | `195.209.64.0/18` | `cdn.dom.gosuslugi.ru` (`195.209.87.45`), `images.restream-media.net` (`195.209.87.192`), `images.restream-media.net` (`195.209.87.204`), `images.restream-media.net` (`195.209.87.205`), `static.bumlam.com` (`195.209.87.173`), `static.terratraf.com` (`195.209.87.173`), `static.terratraf.io` (`195.209.87.173`) |
 | `195.209.88.0/24` | `195.209.64.0/18` | `bs.serving-sys.ru` (`195.209.88.12`), `bs.serving-sys.ru` (`195.209.88.166`), `bs.serving-sys.ru` (`195.209.88.242`), `cdn.dom.gosuslugi.ru` (`195.209.88.40`), `images.restream-media.net` (`195.209.88.192`), `images.restream-media.net` (`195.209.88.196`), `images.restream-media.net` (`195.209.88.198`), `images.restream-media.net` (`195.209.88.199`), `images.restream-media.net` (`195.209.88.204`), `static.bumlam.com` (`195.209.88.162`), `static.terratraf.com` (`195.209.88.162`), `static.terratraf.io` (`195.209.88.162`) |
 | `195.209.89.0/24` | `195.209.64.0/18` | `cdn.dom.gosuslugi.ru` (`195.209.89.23`), `images.restream-media.net` (`195.209.89.192`), `images.restream-media.net` (`195.209.89.195`), `images.restream-media.net` (`195.209.89.205`), `static.bumlam.com` (`195.209.89.7`), `static.bumlam.com` (`195.209.89.9`), `static.terratraf.com` (`195.209.89.7`), `static.terratraf.io` (`195.209.89.7`) |
-| `195.209.90.0/24` | `195.209.64.0/18` | `cdn.dom.gosuslugi.ru` (`195.209.90.23`), `cnt-lbrc-itv01.restream-media.net` (`195.209.90.193`), `cnt-m7-itv01.restream-media.net` (`195.209.90.193`), `cnt-m7-itv04.restream-media.net` (`195.209.90.193`), `images.restream-media.net` (`195.209.90.198`), `images.restream-media.net` (`195.209.90.199`), `images.restream-media.net` (`195.209.90.202`), `images.restream-media.net` (`195.209.90.204`), `static.bumlam.com` (`195.209.90.6`), `static.terratraf.com` (`195.209.90.6`), `static.terratraf.io` (`195.209.90.6`) |
+| `195.209.90.0/24` | `195.209.64.0/18` | `cdn.dom.gosuslugi.ru` (`195.209.90.23`), `cnt-lbrc-itv01.restream-media.net` (`195.209.90.193`), `cnt-lbrc-itv02.restream-media.net` (`195.209.90.193`), `cnt-lbrc-itv04.restream-media.net` (`195.209.90.193`), `cnt-m7-itv01.restream-media.net` (`195.209.90.193`), `cnt-m7-itv02.restream-media.net` (`195.209.90.193`), `cnt-m7-itv04.restream-media.net` (`195.209.90.193`), `cnt-odcv-itv02.restream-media.net` (`195.209.90.193`), `images.restream-media.net` (`195.209.90.198`), `images.restream-media.net` (`195.209.90.199`), `images.restream-media.net` (`195.209.90.202`), `images.restream-media.net` (`195.209.90.204`), `static.bumlam.com` (`195.209.90.6`), `static.terratraf.com` (`195.209.90.6`), `static.terratraf.io` (`195.209.90.6`) |
 | `195.209.92.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.93.0/24` | `195.209.64.0/18` | Входной ASN `AS34879`, Ручной импорт |
 | `195.209.94.0/24` | `195.209.64.0/18` | `a3285278385-s73767.cdn.ngenix.net` (`195.209.94.177`) |
@@ -5504,11 +6068,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `212.193.150.0/23` | `212.193.144.0/20` | Входной ASN `AS34879`, Ручной импорт |
 | `212.193.150.0/24` | `212.193.144.0/20` | Входной ASN `AS34879`, Ручной импорт |
 | `212.193.151.0/24` | `212.193.144.0/20` | Входной ASN `AS34879`, Ручной импорт |
-| `212.193.155.0/24` | `212.193.144.0/20` | `bs.serving-sys.ru` (`212.193.155.62`), `bs.serving-sys.ru` (`212.193.155.72`), `bs.serving-sys.ru` (`212.193.155.80`), `cdn.dom.gosuslugi.ru` (`212.193.155.52`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.241`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.249`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.253`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.254`), `cnt-m7-itv01.restream-media.net` (`212.193.155.241`), `cnt-m7-itv01.restream-media.net` (`212.193.155.249`), `cnt-m7-itv01.restream-media.net` (`212.193.155.253`), `cnt-m7-itv01.restream-media.net` (`212.193.155.254`), `cnt-m7-itv04.restream-media.net` (`212.193.155.241`), `cnt-m7-itv04.restream-media.net` (`212.193.155.249`), `cnt-m7-itv04.restream-media.net` (`212.193.155.253`), `cnt-m7-itv04.restream-media.net` (`212.193.155.254`), `data.nalog.ru` (`212.193.155.41`), `data.nalog.ru` (`212.193.155.42`), `images.restream-media.net` (`212.193.155.242`), `images.restream-media.net` (`212.193.155.252`), `www.nalog.gov.ru` (`212.193.155.41`), `www.nalog.gov.ru` (`212.193.155.42`) |
-| `212.193.156.0/23` | `212.193.144.0/20` | `cdn1.tu-tu.ru` (`212.193.157.173`), `cdn1.tu-tu.ru` (`212.193.157.199`), `cdn2.tu-tu.ru` (`212.193.156.185`), `cdn2.tu-tu.ru` (`212.193.157.87`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.250`), `cnt-m7-itv01.restream-media.net` (`212.193.157.248`), `cnt-m7-itv01.restream-media.net` (`212.193.157.249`), `cnt-m7-itv01.restream-media.net` (`212.193.157.250`), `cnt-m7-itv04.restream-media.net` (`212.193.157.248`), `cnt-m7-itv04.restream-media.net` (`212.193.157.249`), `cnt-m7-itv04.restream-media.net` (`212.193.157.250`), `data.nalog.ru` (`212.193.157.164`), `gu-st.ru` (`212.193.156.205`), `gu-st.ru` (`212.193.156.251`), `gu-st.ru` (`212.193.157.127`), `gu-st.ru` (`212.193.157.189`), `gu-st.ru` (`212.193.157.25`), `gu-st.ru` (`212.193.157.40`), `images.restream-media.net` (`212.193.157.243`), `images.restream-media.net` (`212.193.157.245`), `images.restream-media.net` (`212.193.157.246`), `images.restream-media.net` (`212.193.157.247`), `images.restream-media.net` (`212.193.157.251`), `rostics.ru` (`212.193.157.159`), `rostics.ru` (`212.193.157.24`), `static.terratraf.io` (`212.193.157.66`), `wink.ru` (`212.193.157.252`) |
+| `212.193.155.0/24` | `212.193.144.0/20` | `bs.serving-sys.ru` (`212.193.155.62`), `bs.serving-sys.ru` (`212.193.155.72`), `bs.serving-sys.ru` (`212.193.155.80`), `cdn.dom.gosuslugi.ru` (`212.193.155.52`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.241`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.249`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.253`), `cnt-lbrc-itv01.restream-media.net` (`212.193.155.254`), `cnt-lbrc-itv02.restream-media.net` (`212.193.155.241`), `cnt-lbrc-itv02.restream-media.net` (`212.193.155.249`), `cnt-lbrc-itv02.restream-media.net` (`212.193.155.253`), `cnt-lbrc-itv02.restream-media.net` (`212.193.155.254`), `cnt-lbrc-itv04.restream-media.net` (`212.193.155.241`), `cnt-lbrc-itv04.restream-media.net` (`212.193.155.249`), `cnt-lbrc-itv04.restream-media.net` (`212.193.155.253`), `cnt-lbrc-itv04.restream-media.net` (`212.193.155.254`), `cnt-m7-itv01.restream-media.net` (`212.193.155.241`), `cnt-m7-itv01.restream-media.net` (`212.193.155.249`), `cnt-m7-itv01.restream-media.net` (`212.193.155.253`), `cnt-m7-itv01.restream-media.net` (`212.193.155.254`), `cnt-m7-itv02.restream-media.net` (`212.193.155.241`), `cnt-m7-itv02.restream-media.net` (`212.193.155.249`), `cnt-m7-itv02.restream-media.net` (`212.193.155.253`), `cnt-m7-itv02.restream-media.net` (`212.193.155.254`), `cnt-m7-itv04.restream-media.net` (`212.193.155.241`), `cnt-m7-itv04.restream-media.net` (`212.193.155.249`), `cnt-m7-itv04.restream-media.net` (`212.193.155.253`), `cnt-m7-itv04.restream-media.net` (`212.193.155.254`), `cnt-odcv-itv02.restream-media.net` (`212.193.155.241`), `cnt-odcv-itv02.restream-media.net` (`212.193.155.249`), `cnt-odcv-itv02.restream-media.net` (`212.193.155.253`), `cnt-odcv-itv02.restream-media.net` (`212.193.155.254`), `data.nalog.ru` (`212.193.155.41`), `data.nalog.ru` (`212.193.155.42`), `images.restream-media.net` (`212.193.155.242`), `images.restream-media.net` (`212.193.155.252`), `www.nalog.gov.ru` (`212.193.155.41`), `www.nalog.gov.ru` (`212.193.155.42`) |
+| `212.193.156.0/23` | `212.193.144.0/20` | `cdn1.tu-tu.ru` (`212.193.157.173`), `cdn1.tu-tu.ru` (`212.193.157.199`), `cdn2.tu-tu.ru` (`212.193.156.185`), `cdn2.tu-tu.ru` (`212.193.157.87`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.250`), `cnt-lbrc-itv02.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv02.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv02.restream-media.net` (`212.193.157.250`), `cnt-lbrc-itv04.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv04.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv04.restream-media.net` (`212.193.157.250`), `cnt-m7-itv01.restream-media.net` (`212.193.157.248`), `cnt-m7-itv01.restream-media.net` (`212.193.157.249`), `cnt-m7-itv01.restream-media.net` (`212.193.157.250`), `cnt-m7-itv02.restream-media.net` (`212.193.157.248`), `cnt-m7-itv02.restream-media.net` (`212.193.157.249`), `cnt-m7-itv02.restream-media.net` (`212.193.157.250`), `cnt-m7-itv04.restream-media.net` (`212.193.157.248`), `cnt-m7-itv04.restream-media.net` (`212.193.157.249`), `cnt-m7-itv04.restream-media.net` (`212.193.157.250`), `cnt-odcv-itv02.restream-media.net` (`212.193.157.248`), `cnt-odcv-itv02.restream-media.net` (`212.193.157.249`), `cnt-odcv-itv02.restream-media.net` (`212.193.157.250`), `data.nalog.ru` (`212.193.157.164`), `gu-st.ru` (`212.193.156.205`), `gu-st.ru` (`212.193.156.251`), `gu-st.ru` (`212.193.157.127`), `gu-st.ru` (`212.193.157.189`), `gu-st.ru` (`212.193.157.25`), `gu-st.ru` (`212.193.157.40`), `images.restream-media.net` (`212.193.157.243`), `images.restream-media.net` (`212.193.157.245`), `images.restream-media.net` (`212.193.157.246`), `images.restream-media.net` (`212.193.157.247`), `images.restream-media.net` (`212.193.157.251`), `rostics.ru` (`212.193.157.159`), `rostics.ru` (`212.193.157.24`), `static.terratraf.io` (`212.193.157.66`), `wink.ru` (`212.193.157.252`) |
 | `212.193.156.0/24` | `212.193.144.0/20` | `cdn2.tu-tu.ru` (`212.193.156.185`), `gu-st.ru` (`212.193.156.205`), `gu-st.ru` (`212.193.156.251`) |
-| `212.193.157.0/24` | `212.193.144.0/20` | `cdn1.tu-tu.ru` (`212.193.157.173`), `cdn1.tu-tu.ru` (`212.193.157.199`), `cdn2.tu-tu.ru` (`212.193.157.87`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.250`), `cnt-m7-itv01.restream-media.net` (`212.193.157.248`), `cnt-m7-itv01.restream-media.net` (`212.193.157.249`), `cnt-m7-itv01.restream-media.net` (`212.193.157.250`), `cnt-m7-itv04.restream-media.net` (`212.193.157.248`), `cnt-m7-itv04.restream-media.net` (`212.193.157.249`), `cnt-m7-itv04.restream-media.net` (`212.193.157.250`), `data.nalog.ru` (`212.193.157.164`), `gu-st.ru` (`212.193.157.127`), `gu-st.ru` (`212.193.157.189`), `gu-st.ru` (`212.193.157.25`), `gu-st.ru` (`212.193.157.40`), `images.restream-media.net` (`212.193.157.243`), `images.restream-media.net` (`212.193.157.245`), `images.restream-media.net` (`212.193.157.246`), `images.restream-media.net` (`212.193.157.247`), `images.restream-media.net` (`212.193.157.251`), `rostics.ru` (`212.193.157.159`), `rostics.ru` (`212.193.157.24`), `static.terratraf.io` (`212.193.157.66`), `wink.ru` (`212.193.157.252`) |
+| `212.193.157.0/24` | `212.193.144.0/20` | `cdn1.tu-tu.ru` (`212.193.157.173`), `cdn1.tu-tu.ru` (`212.193.157.199`), `cdn2.tu-tu.ru` (`212.193.157.87`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv01.restream-media.net` (`212.193.157.250`), `cnt-lbrc-itv02.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv02.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv02.restream-media.net` (`212.193.157.250`), `cnt-lbrc-itv04.restream-media.net` (`212.193.157.248`), `cnt-lbrc-itv04.restream-media.net` (`212.193.157.249`), `cnt-lbrc-itv04.restream-media.net` (`212.193.157.250`), `cnt-m7-itv01.restream-media.net` (`212.193.157.248`), `cnt-m7-itv01.restream-media.net` (`212.193.157.249`), `cnt-m7-itv01.restream-media.net` (`212.193.157.250`), `cnt-m7-itv02.restream-media.net` (`212.193.157.248`), `cnt-m7-itv02.restream-media.net` (`212.193.157.249`), `cnt-m7-itv02.restream-media.net` (`212.193.157.250`), `cnt-m7-itv04.restream-media.net` (`212.193.157.248`), `cnt-m7-itv04.restream-media.net` (`212.193.157.249`), `cnt-m7-itv04.restream-media.net` (`212.193.157.250`), `cnt-odcv-itv02.restream-media.net` (`212.193.157.248`), `cnt-odcv-itv02.restream-media.net` (`212.193.157.249`), `cnt-odcv-itv02.restream-media.net` (`212.193.157.250`), `data.nalog.ru` (`212.193.157.164`), `gu-st.ru` (`212.193.157.127`), `gu-st.ru` (`212.193.157.189`), `gu-st.ru` (`212.193.157.25`), `gu-st.ru` (`212.193.157.40`), `images.restream-media.net` (`212.193.157.243`), `images.restream-media.net` (`212.193.157.245`), `images.restream-media.net` (`212.193.157.246`), `images.restream-media.net` (`212.193.157.247`), `images.restream-media.net` (`212.193.157.251`), `rostics.ru` (`212.193.157.159`), `rostics.ru` (`212.193.157.24`), `static.terratraf.io` (`212.193.157.66`), `wink.ru` (`212.193.157.252`) |
 | `212.193.159.0/24` | `212.193.144.0/20` | Входной ASN `AS34879`, Ручной импорт |
+
+## AS34927 — iFog GmbH
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `45.134.88.0/24` | `45.134.88.121/32` | Ручное разрешение `torrent` |
+| `193.148.251.0/24` | `193.148.251.143/32` | Ручное разрешение `torrent` |
 
 ## AS34959 — KVIKTEL LLC
 
@@ -5554,6 +6125,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `85.174.140.0/23` | `85.172.0.0/14` | Нет наблюдений |
+| `212.3.128.0/19` | `212.3.128.46/32` | Ручное разрешение `torrent` |
 
 ## AS35177 — PJSC Rostelecom
 
@@ -5651,6 +6223,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `154.201.0.0/16` | `154.201.75.73/32` | Ручное разрешение `torrent` |
+| `154.212.0.0/16` | `154.212.206.56/32` | Ручное разрешение `torrent` |
 | `156.225.96.0/19` | `156.225.97.0/24`, `156.225.109.0/24` | Нет наблюдений |
 
 ## AS36057 — Webair Internet Development Company Inc.
@@ -5666,6 +6240,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `174.137.187.0/24` | `174.137.128.0/18` | Нет наблюдений |
 | `174.137.189.0/24` | `174.137.128.0/18` | Нет наблюдений |
 
+## AS36352 — HostPapa
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `23.94.174.0/24` | `23.94.174.203/32` | Ручное разрешение `torrent` |
+| `107.174.45.0/24` | `107.174.45.243/32` | Ручное разрешение `torrent` |
+| `216.144.239.0/24` | `216.144.239.90/32` | Ручное разрешение `torrent` |
+
 ## AS37552 — Comium Gambia Ltd.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -5676,9 +6258,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `8.138.0.0/16` | `8.138.133.68/32` | Ручное разрешение `torrent` |
+| `8.138.128.0/17` | `8.138.133.68/32` | Ручное разрешение `torrent` |
 | `112.124.0.0/14` | `112.124.0.0/17` | Ручной импорт |
 | `112.124.0.0/16` | `112.124.0.0/17` | Ручной импорт |
 | `112.124.0.0/17` | `112.124.0.0/17` | Ручной импорт |
+| `120.78.0.0/15` | `120.78.150.131/32` | Ручное разрешение `torrent` |
+| `120.78.0.0/16` | `120.78.150.131/32` | Ручное разрешение `torrent` |
 
 ## AS38731 — Viettel - CHT Company Ltd
 
@@ -5942,6 +6528,19 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `37.235.128.0/17` | `37.235.241.0/24` | Входной ASN `AS33842` |
 | `193.203.60.0/22` | `193.203.60.0/22` | `ok158-1.vkuser.net` (`193.203.61.98`), `ok158-2.vkuser.net` (`193.203.61.99`), `vk158-1.vkuser.net` (`193.203.60.34`), `vk158-2.vkuser.net` (`193.203.60.35`) |
 
+## AS41275 — Lovitel LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `5.35.112.0/22` | `5.35.114.145/32` | Ручное разрешение `torrent` |
+| `5.35.114.0/23` | `5.35.114.145/32` | Ручное разрешение `torrent` |
+
+## AS41436 — Kamatera Inc
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `5.180.181.0/24` | `5.180.181.234/32` | Ручное разрешение `torrent` |
+
 ## AS41465 — Limited Liability Company VolgoGazTelecom
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -5969,6 +6568,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.162.95.0/24` | `185.162.95.0/24` | `smi2.ru` (`185.162.95.72`), `smi2.ru` (`185.162.95.86`) |
 | `185.174.164.0/24` | `185.174.164.0/24` | Ручной импорт |
 
+## AS41733 — JSC "ER-Telecom Holding"
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `5.18.0.0/16` | `5.18.141.18/32` | Ручное разрешение `torrent` |
+| `5.18.140.0/22` | `5.18.141.18/32` | Ручное разрешение `torrent` |
+
 ## AS41740 — Join-stock company "Internet Exchange"MSK-IX"
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -5982,6 +6588,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `138.124.86.0/24` | `138.124.86.212/32` | Ручное разрешение `torrent` |
 | `194.226.121.0/24` | `194.226.0.0/16` | Ручной импорт |
 
 ## AS41798 — JSC Transtelecom
@@ -6003,6 +6610,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `109.126.0.0/18` | `109.126.3.0/24` | Ручной импорт |
 | `109.126.3.0/24` | `109.126.3.0/24` | Ручной импорт |
+
+## AS42110 — PJSC "Vimpelcom"
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `95.25.82.0/23` | `95.25.82.39/32` | Ручное разрешение `torrent` |
 
 ## AS42121 — The Federal Guard Service of the Russian Federation
 
@@ -6121,15 +6734,23 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `5.228.0.0/16` | `5.228.112.214/32` | Ручное разрешение `torrent` |
+| `5.228.112.0/23` | `5.228.112.214/32` | Ручное разрешение `torrent` |
 | `85.172.171.0/24` | `85.172.0.0/14` | Нет наблюдений |
 
 ## AS42632 — MnogoByte LLC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `83.222.96.0/22` | `83.222.96.0/22` | `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.96.194`), `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.96.198`), `adx.com.ru` (`83.222.96.194`), `adx.com.ru` (`83.222.96.198`), `bid.adx.com.ru` (`83.222.96.194`), `bid.adx.com.ru` (`83.222.96.198`), `ssp.bestssp.com` (`83.222.96.170`) |
-| `83.222.104.0/22` | `83.222.104.0/22` | `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.104.210`), `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.104.234`), `adx.com.ru` (`83.222.104.210`), `adx.com.ru` (`83.222.104.234`), `bid.adx.com.ru` (`83.222.104.210`), `bid.adx.com.ru` (`83.222.104.234`) |
+| `83.222.96.0/22` | `83.222.96.0/22` | `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.96.194`), `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.96.198`), `2-6b1b41e40a5f8aacdabeb096.id.adx.com.ru` (`83.222.96.194`), `2-6b1b41e40a5f8aacdabeb096.id.adx.com.ru` (`83.222.96.198`), `adx.com.ru` (`83.222.96.194`), `adx.com.ru` (`83.222.96.198`), `bid.adx.com.ru` (`83.222.96.194`), `bid.adx.com.ru` (`83.222.96.198`), `ssp.bestssp.com` (`83.222.96.170`) |
+| `83.222.104.0/22` | `83.222.104.0/22` | `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.104.210`), `2-6b1a0bce0a5f8aacda138092.id.adx.com.ru` (`83.222.104.234`), `2-6b1b41e40a5f8aacdabeb096.id.adx.com.ru` (`83.222.104.210`), `2-6b1b41e40a5f8aacdabeb096.id.adx.com.ru` (`83.222.104.234`), `adx.com.ru` (`83.222.104.210`), `adx.com.ru` (`83.222.104.234`), `bid.adx.com.ru` (`83.222.104.210`), `bid.adx.com.ru` (`83.222.104.234`) |
 | `83.222.116.0/22` | `83.222.116.0/22` | `bid.sspnet.tech` (`83.222.116.140`), `bid.sspnet.tech` (`83.222.116.141`) |
+
+## AS42708 — Glesys AB
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.157.220.0/22` | `185.157.221.247/32` | Ручное разрешение `torrent` |
 
 ## AS42745 — Safe Value Limited
 
@@ -6181,6 +6802,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `185.6.44.0/22` | `185.6.47.0/24` | Ручной импорт |
+
+## AS43060 — IPLUS LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `94.158.48.0/20` | `94.158.62.43/32` | Ручное разрешение `torrent` |
+| `94.158.62.0/24` | `94.158.62.43/32` | Ручное разрешение `torrent` |
 
 ## AS43132 — PJSC Rostelecom
 
@@ -6262,6 +6890,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `2a06:a180:22::/48` | `2a06:a180:20::/46` | Ручной импорт |
 | `2a06:a180:23::/48` | `2a06:a180:20::/46` | Ручной импорт |
 
+## AS43350 — NForce Entertainment B.V.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `109.201.128.0/19` | `109.201.134.183/32` | Ручное разрешение `torrent` |
+
 ## AS43362 — Hosting Ltd
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -6310,6 +6944,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `85.159.231.0/24` | `85.159.231.214/32` | Ручное разрешение `torrent` |
+| `194.169.160.0/24` | `194.169.160.46/32` | Ручное разрешение `torrent` |
 | `194.226.49.0/24` | `194.226.0.0/16` | Ручной импорт |
 
 ## AS43647 — "SERVERCORE CIS" FE LLC
@@ -6501,6 +7137,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `85.173.3.0/24` | `85.172.0.0/14` | Нет наблюдений |
 
+## AS44515 — Advania Ísland ehf
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `82.221.0.0/17` | `82.221.103.244/32` | Ручное разрешение `torrent` |
+
 ## AS44534 — YANDEX LLC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -6594,6 +7236,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `185.158.112.0/23` | `185.158.112.0/23` | Ручной импорт |
 
+## AS45102 — Alibaba (US) Technology Co., Ltd.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `47.76.0.0/16` | `47.76.201.250/32` | Ручное разрешение `torrent` |
+| `47.76.128.0/17` | `47.76.201.250/32` | Ручное разрешение `torrent` |
+
 ## AS46475 — Limestone Networks, Inc.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -6641,6 +7290,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `194.226.164.0/24` | `194.226.0.0/16` | Ручной импорт |
 
+## AS47394 — "Albanian Satellite Communications" sh.p.k.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `95.107.160.0/21` | `95.107.161.176/32` | Ручное разрешение `torrent` |
+| `95.107.160.0/22` | `95.107.161.176/32` | Ручное разрешение `torrent` |
+
 ## AS47478 — MSTN CJSC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -6687,7 +7343,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `87.240.166.0/24` | `87.240.128.0/18` | Нет наблюдений |
 | `87.240.167.0/24` | `87.240.128.0/18` | Нет наблюдений |
-| `95.142.204.0/23` | `95.142.192.0/20` | `st1-94.vk.ru` (`95.142.204.188`) |
+| `95.142.204.0/23` | `95.142.192.0/20` | `st1-94.vk.ru` (`95.142.204.188`), `st1-94.vkvideo.ru` (`95.142.204.188`) |
 | `95.142.207.0/24` | `95.142.192.0/20` | Ручной импорт |
 | `95.213.44.0/24` | `95.213.0.0/16` | Нет наблюдений |
 | `95.213.45.0/24` | `95.213.0.0/16` | Нет наблюдений |
@@ -6861,7 +7517,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `89.221.228.0/22` | `89.221.228.0/22` | Входной ASN `AS47764` |
 | `89.221.232.0/22` | `89.221.232.0/21` | Входной ASN `AS47764` |
 | `89.221.235.0/24` | `89.221.232.0/21` | Входной ASN `AS47764` |
-| `89.221.236.0/22` | `89.221.232.0/21` | `a-136311-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-136440-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-136508-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-136561-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-146920-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-146956-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147123-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147236-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147250-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147261-2-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147264-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147285-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147319-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-159088-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-159504-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-161208-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162623-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162748-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162782-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162784-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162793-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-211811-9-260-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-212212-9-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-212268-9-62-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-212293-9-62-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957219-4-5-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957228-4-2039-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957230-4-5-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957527-4-150-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957629-4-62-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-554438-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-604055-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605606-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605882-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605904-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605906-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605954-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-61662-56-150-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-61955-56-600-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-62012-56-600-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-62015-56-600-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69240059-51-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69240128-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241050-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241055-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241306-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241447-51-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241476-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241490-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241622-51-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69653774-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69653777-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69654879-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655071-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655080-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655123-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655126-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655134-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-72992923-8-587-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-72994761-8-587-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-72995203-8-525-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73144668-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73306957-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73307825-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73308175-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73308267-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73309618-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73309837-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73374900-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73374909-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73374987-6-175-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73375663-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73375713-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73375757-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73376357-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73376470-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391181-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391291-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391628-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391883-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73392443-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73392705-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73392873-7-588-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73393048-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73393549-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73393603-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73397792-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73406457-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73406900-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73406973-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73407400-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73407748-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73408166-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73408466-6-175-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73412662-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73412985-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73413931-6-175-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414250-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414539-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414684-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414974-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415058-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415322-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415395-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415558-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415745-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73416289-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73416316-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73416401-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `ads.vk.com` (`89.221.236.19`), `ads.vk.ru` (`89.221.236.19`), `alt-af.attachmail.ru` (`89.221.239.201`), `corp.mail.ru` (`89.221.239.148`), `iv.okcdn.ru` (`89.221.238.46`), `likemore-go.imgsmail.ru` (`89.221.236.29`), `likemore.pms.mail.ru` (`89.221.239.153`), `limg.imgsmail.ru` (`89.221.239.1`), `mail.ru` (`89.221.239.1`), `maps.vk.com` (`89.221.236.15`), `maps.vk.ru` (`89.221.236.15`), `media-advcycle.imgsmail.ru` (`89.221.236.28`), `rum.dzen.ru` (`89.221.238.23`), `smartmedia.mail.ru` (`89.221.236.29`), `static.pulse.mail.ru` (`89.221.236.29`), `target.vk.ru` (`89.221.236.32`), `vk.company` (`89.221.239.148`) |
+| `89.221.236.0/22` | `89.221.232.0/21` | `a-136311-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-136440-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-136508-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-136561-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-136835-1-594-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-146920-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-146956-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147123-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147236-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147250-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147261-2-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147264-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147285-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147319-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147411-2-592-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-147555-42-598-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-159088-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-159504-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-161208-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162623-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162748-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162782-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162784-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-162793-10-599-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-211811-9-260-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-212212-9-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-212268-9-62-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-212293-9-62-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-212375-9-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957219-4-5-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957228-4-2039-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957230-4-5-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957527-4-150-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957629-4-62-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957865-4-5-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957874-4-62-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957877-4-150-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-3957888-4-150-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-554438-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-604055-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605606-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605882-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605904-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605906-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-605954-5-595-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-61662-56-150-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-61955-56-600-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-62012-56-600-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-62015-56-600-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-62181-56-600-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69240059-51-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69240128-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241050-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241055-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241306-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241447-51-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241476-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241490-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241622-51-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69241847-51-138-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69242007-51-585-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69653774-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69653777-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69654879-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655071-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655080-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655123-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655126-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655134-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655369-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655371-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655373-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-69655376-53-586-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-72992923-8-587-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-72994761-8-587-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-72995203-8-525-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73144668-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73306957-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73307825-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73308175-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73308267-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73309618-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73309837-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73374900-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73374909-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73374987-6-175-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73375663-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73375713-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73375757-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73376357-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73376470-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391181-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391291-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391628-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73391883-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73392443-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73392705-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73392873-7-588-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73393048-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73393549-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73393603-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73397792-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73406457-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73406900-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73406973-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73407400-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73407748-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73408166-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73408466-6-175-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73412662-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73412985-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73413931-6-175-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414250-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414539-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414684-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73414974-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415058-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415322-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415395-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415558-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73415745-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73416289-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73416316-6-1-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73416401-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73435106-7-588-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73439995-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73440451-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73440914-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73441833-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73441925-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73442182-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73442244-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73442750-6-575-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `a-73442801-6-77-0nm12d-000.pms.mail.ru` (`89.221.239.217`), `ads.vk.com` (`89.221.236.19`), `ads.vk.ru` (`89.221.236.19`), `alt-af.attachmail.ru` (`89.221.239.201`), `corp.mail.ru` (`89.221.239.148`), `iv.okcdn.ru` (`89.221.238.46`), `likemore-go.imgsmail.ru` (`89.221.236.29`), `likemore.pms.mail.ru` (`89.221.239.153`), `limg.imgsmail.ru` (`89.221.239.1`), `mail.ru` (`89.221.239.1`), `maps.vk.com` (`89.221.236.15`), `maps.vk.ru` (`89.221.236.15`), `media-advcycle.imgsmail.ru` (`89.221.236.28`), `rum.dzen.ru` (`89.221.238.23`), `smartmedia.mail.ru` (`89.221.236.29`), `static.pulse.mail.ru` (`89.221.236.29`), `target.vk.ru` (`89.221.236.32`), `vk.company` (`89.221.239.148`) |
 | `90.156.148.0/22` | `90.156.148.0/22` | Входной ASN `AS47764` |
 | `90.156.151.0/24` | `90.156.148.0/22` | Входной ASN `AS47764` |
 | `90.156.212.0/22` | `90.156.192.0/18` | Входной ASN `AS47764`, Ручной импорт |
@@ -6879,7 +7535,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `95.163.133.0/24` | `95.163.0.0/16` | Входной ASN `AS47764`, Ручной импорт |
 | `95.163.180.0/22` | `95.163.0.0/16` | Входной ASN `AS47764`, Ручной импорт |
 | `95.163.208.0/21` | `95.163.0.0/16` | `campaign.manzanagroup.ru` (`95.163.212.206`) |
-| `95.163.216.0/22` | `95.163.0.0/16` | `531111.ms.dzen.ru` (`95.163.218.255`), `531121.ms.dzen.ru` (`95.163.218.255`), `531311.ms.dzen.ru` (`95.163.218.255`), `531511.ms.dzen.ru` (`95.163.218.255`), `542431.ms.dzen.ru` (`95.163.218.255`), `551121.ms.dzen.ru` (`95.163.218.255`), `551511.ms.dzen.ru` (`95.163.218.255`), `avatars.dzeninfra.ru` (`95.163.218.198`), `dzen.ru` (`95.163.218.220`), `events.maps.vk.ru` (`95.163.216.90`), `maps.mail.ru` (`95.163.216.90`), `s3.dzeninfra.ru` (`95.163.218.198`), `static.dzeninfra.ru` (`95.163.218.197`), `stats.dzen.ru` (`95.163.218.203`), `telemetry.dzen.ru` (`95.163.218.201`), `tiles.maps.vk.ru` (`95.163.216.94`) |
+| `95.163.216.0/22` | `95.163.0.0/16` | `531111.ms.dzen.ru` (`95.163.218.255`), `531121.ms.dzen.ru` (`95.163.218.255`), `531311.ms.dzen.ru` (`95.163.218.255`), `531511.ms.dzen.ru` (`95.163.218.255`), `541311.ms.dzen.ru` (`95.163.218.255`), `541511.ms.dzen.ru` (`95.163.218.255`), `542431.ms.dzen.ru` (`95.163.218.255`), `551121.ms.dzen.ru` (`95.163.218.255`), `551511.ms.dzen.ru` (`95.163.218.255`), `avatars.dzeninfra.ru` (`95.163.218.198`), `dzen.ru` (`95.163.218.220`), `events.maps.vk.ru` (`95.163.216.90`), `maps.mail.ru` (`95.163.216.90`), `s3.dzeninfra.ru` (`95.163.218.198`), `static.dzeninfra.ru` (`95.163.218.197`), `stats.dzen.ru` (`95.163.218.203`), `telemetry.dzen.ru` (`95.163.218.201`), `tiles.maps.vk.ru` (`95.163.216.94`) |
 | `95.163.248.0/21` | `95.163.0.0/16` | `cloud.vk.com` (`95.163.254.192`), `cloud.vk.com` (`95.163.254.193`), `cloud.vk.com` (`95.163.254.194`), `cloud.vk.com` (`95.163.254.195`), `cloud.vk.com` (`95.163.254.196`), `cloud.vk.com` (`95.163.254.197`), `cloud.vk.ru` (`95.163.254.192`), `cloud.vk.ru` (`95.163.254.193`), `cloud.vk.ru` (`95.163.254.194`), `cloud.vk.ru` (`95.163.254.195`), `cloud.vk.ru` (`95.163.254.196`), `cloud.vk.ru` (`95.163.254.197`), `infra.mail.ru` (`95.163.248.1`), `msk.cloud.vk.com` (`95.163.254.192`), `msk.cloud.vk.com` (`95.163.254.193`), `msk.cloud.vk.com` (`95.163.254.194`), `msk.cloud.vk.com` (`95.163.254.195`), `msk.cloud.vk.com` (`95.163.254.196`), `msk.cloud.vk.com` (`95.163.254.197`), `msk.cloud.vk.ru` (`95.163.254.192`), `msk.cloud.vk.ru` (`95.163.254.193`), `msk.cloud.vk.ru` (`95.163.254.194`), `msk.cloud.vk.ru` (`95.163.254.195`), `msk.cloud.vk.ru` (`95.163.254.196`), `msk.cloud.vk.ru` (`95.163.254.197`), `prod-msk.vkcloud-static.ru` (`95.163.254.192`), `prod-msk.vkcloud-static.ru` (`95.163.254.193`), `prod-msk.vkcloud-static.ru` (`95.163.254.194`), `prod-msk.vkcloud-static.ru` (`95.163.254.195`), `prod-msk.vkcloud-static.ru` (`95.163.254.196`), `prod-msk.vkcloud-static.ru` (`95.163.254.197`) |
 | `109.120.180.0/22` | `109.120.180.0/22` | Входной ASN `AS47764` |
 | `109.120.188.0/22` | `109.120.188.0/22` | Входной ASN `AS47764` |
@@ -6888,6 +7544,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `138.16.192.0/20` | `138.16.192.0/20` | `eye.targetads.io` (`138.16.201.27`), `eye.targetads.io` (`138.16.205.131`), `eye.targetads.io` (`138.16.205.140`), `eye.targetads.io` (`138.16.205.230`) |
 | `138.16.240.0/20` | `138.16.240.0/20` | `clientsapi-vk02-i.pb06e2-resources.ru` (`138.16.240.28`), `eye.targetads.io` (`138.16.248.135`), `eye.targetads.io` (`138.16.248.136`), `eye.targetads.io` (`138.16.248.163`), `eye.targetads.io` (`138.16.248.75`), `line-vk02-i.pb06e2-resources.ru` (`138.16.240.28`) |
 | `138.16.240.0/24` | `138.16.240.0/20` | `clientsapi-vk02-i.pb06e2-resources.ru` (`138.16.240.28`), `line-vk02-i.pb06e2-resources.ru` (`138.16.240.28`) |
+| `138.16.241.0/24` | `138.16.240.0/20` | Входной ASN `AS47764` |
 | `146.185.208.0/22` | `146.185.192.0/19` | Входной ASN `AS47764`, Ручной импорт |
 | `146.185.240.0/22` | `146.185.240.0/22` | Входной ASN `AS47764` |
 | `154.86.123.0/24` | `154.86.123.0/24` | Входной ASN `AS47764` |
@@ -6898,9 +7555,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `160.5.208.0/20` | `160.5.208.0/20` | Входной ASN `AS47764` |
 | `161.104.104.0/21` | `161.104.104.0/21` | Входной ASN `AS47764` |
 | `168.113.128.0/20` | `168.113.128.0/20` | `eye.targetads.io` (`168.113.141.187`) |
-| `176.112.168.0/21` | `176.112.168.0/21` | `alt-aj-https.mail.ru` (`176.112.173.130`), `alt-aj-https.mail.ru` (`176.112.173.131`), `alt-aj-https.mail.ru` (`176.112.173.132`), `alt-aj-https.mail.ru` (`176.112.173.133`), `vd272.okcdn.ru` (`176.112.172.53`), `vd287.okcdn.ru` (`176.112.172.62`), `vd292.okcdn.ru` (`176.112.172.67`), `vd340.okcdn.ru` (`176.112.172.79`), `vd341.okcdn.ru` (`176.112.172.80`), `vd381.okcdn.ru` (`176.112.172.86`), `vd405.okcdn.ru` (`176.112.172.119`), `vd447.okcdn.ru` (`176.112.172.92`), `vd465.okcdn.ru` (`176.112.172.100`), `vd469.okcdn.ru` (`176.112.172.104`), `vd696.okcdn.ru` (`176.112.172.12`), `vd704.okcdn.ru` (`176.112.172.20`), `vd710.okcdn.ru` (`176.112.172.26`), `vd711.okcdn.ru` (`176.112.172.27`), `vd717.okcdn.ru` (`176.112.172.33`), `vd719.okcdn.ru` (`176.112.172.35`), `vkcloud-cms-prod.s3.prodcloud.vk.team` (`176.112.170.18`), `vkvd718.okcdn.ru` (`176.112.172.162`) |
+| `176.112.168.0/21` | `176.112.168.0/21` | `alt-aj-https.mail.ru` (`176.112.173.130`), `alt-aj-https.mail.ru` (`176.112.173.131`), `alt-aj-https.mail.ru` (`176.112.173.132`), `alt-aj-https.mail.ru` (`176.112.173.133`), `vd272.okcdn.ru` (`176.112.172.53`), `vd287.okcdn.ru` (`176.112.172.62`), `vd292.okcdn.ru` (`176.112.172.67`), `vd340.okcdn.ru` (`176.112.172.79`), `vd341.okcdn.ru` (`176.112.172.80`), `vd379.okcdn.ru` (`176.112.172.84`), `vd381.okcdn.ru` (`176.112.172.86`), `vd405.okcdn.ru` (`176.112.172.119`), `vd447.okcdn.ru` (`176.112.172.92`), `vd465.okcdn.ru` (`176.112.172.100`), `vd469.okcdn.ru` (`176.112.172.104`), `vd696.okcdn.ru` (`176.112.172.12`), `vd704.okcdn.ru` (`176.112.172.20`), `vd710.okcdn.ru` (`176.112.172.26`), `vd711.okcdn.ru` (`176.112.172.27`), `vd717.okcdn.ru` (`176.112.172.33`), `vd719.okcdn.ru` (`176.112.172.35`), `vkcloud-cms-prod.s3.prodcloud.vk.team` (`176.112.170.18`), `vkvd718.okcdn.ru` (`176.112.172.162`) |
 | `178.22.88.0/21` | `178.22.88.0/21` | Входной ASN `AS47764` |
-| `178.237.16.0/20` | `178.237.16.0/20` | `agent.mail.ru` (`178.237.20.160`), `vd197.okcdn.ru` (`178.237.29.130`), `vd252.okcdn.ru` (`178.237.23.109`), `vd253.okcdn.ru` (`178.237.23.110`), `vd360.okcdn.ru` (`178.237.23.125`), `vd361.okcdn.ru` (`178.237.23.126`), `vd408.okcdn.ru` (`178.237.29.1`), `vd432.okcdn.ru` (`178.237.23.52`), `vd434.okcdn.ru` (`178.237.23.54`), `vd435.okcdn.ru` (`178.237.23.55`), `vd437.okcdn.ru` (`178.237.23.57`), `vd438.okcdn.ru` (`178.237.23.40`), `vd440.okcdn.ru` (`178.237.23.42`), `vd561.okcdn.ru` (`178.237.23.72`), `vd564.okcdn.ru` (`178.237.23.76`), `vd568.okcdn.ru` (`178.237.23.80`), `vd611.okcdn.ru` (`178.237.29.66`), `vd652.okcdn.ru` (`178.237.23.3`), `vd665.okcdn.ru` (`178.237.23.16`), `vd668.okcdn.ru` (`178.237.23.19`), `vd669.okcdn.ru` (`178.237.23.20`), `vd676.okcdn.ru` (`178.237.23.27`), `vd678.okcdn.ru` (`178.237.23.29`), `vd680.okcdn.ru` (`178.237.23.31`), `vkvd252.okcdn.ru` (`178.237.23.237`), `vkvd357.okcdn.ru` (`178.237.29.141`), `vkvd667.okcdn.ru` (`178.237.23.146`) |
+| `178.237.16.0/20` | `178.237.16.0/20` | `agent.mail.ru` (`178.237.20.160`), `vd197.okcdn.ru` (`178.237.29.130`), `vd252.okcdn.ru` (`178.237.23.109`), `vd253.okcdn.ru` (`178.237.23.110`), `vd360.okcdn.ru` (`178.237.23.125`), `vd361.okcdn.ru` (`178.237.23.126`), `vd408.okcdn.ru` (`178.237.29.1`), `vd432.okcdn.ru` (`178.237.23.52`), `vd434.okcdn.ru` (`178.237.23.54`), `vd435.okcdn.ru` (`178.237.23.55`), `vd437.okcdn.ru` (`178.237.23.57`), `vd438.okcdn.ru` (`178.237.23.40`), `vd440.okcdn.ru` (`178.237.23.42`), `vd561.okcdn.ru` (`178.237.23.72`), `vd564.okcdn.ru` (`178.237.23.76`), `vd568.okcdn.ru` (`178.237.23.80`), `vd592.okcdn.ru` (`178.237.29.11`), `vd611.okcdn.ru` (`178.237.29.66`), `vd652.okcdn.ru` (`178.237.23.3`), `vd665.okcdn.ru` (`178.237.23.16`), `vd668.okcdn.ru` (`178.237.23.19`), `vd669.okcdn.ru` (`178.237.23.20`), `vd676.okcdn.ru` (`178.237.23.27`), `vd678.okcdn.ru` (`178.237.23.29`), `vd680.okcdn.ru` (`178.237.23.31`), `vkvd252.okcdn.ru` (`178.237.23.237`), `vkvd357.okcdn.ru` (`178.237.29.141`), `vkvd667.okcdn.ru` (`178.237.23.146`) |
 | `185.5.136.0/22` | `185.5.136.0/22` | Входной ASN `AS47764` |
 | `185.16.148.0/22` | `185.16.148.0/22` | `iv.okcdn.ru` (`185.16.148.0`) |
 | `185.16.244.0/22` | `185.16.244.0/22` | Входной ASN `AS47764` |
@@ -6913,7 +7570,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.131.68.0/22` | `185.131.68.0/22` | Входной ASN `AS47764` |
 | `185.180.200.0/22` | `185.180.200.0/22` | `afisha.mail.ru` (`185.180.201.202`), `alt-af.attachmail.ru` (`185.180.201.219`), `api-gw.youla.ru` (`185.180.201.252`), `api.youla.io` (`185.180.201.252`), `api.youla.ru` (`185.180.201.252`), `iv.okcdn.ru` (`185.180.200.51`), `kino.mail.ru` (`185.180.201.202`), `limg.imgsmail.ru` (`185.180.201.1`), `mail.ru` (`185.180.201.1`), `ms.vkvideo.ru` (`185.180.201.129`), `recostream.go.mail.ru` (`185.180.201.62`), `rum.dzen.ru` (`185.180.200.29`), `vd299.okcdn.ru` (`185.180.203.53`), `vd330.okcdn.ru` (`185.180.203.77`), `vd331.okcdn.ru` (`185.180.203.78`), `vd334.okcdn.ru` (`185.180.203.81`), `vd364.okcdn.ru` (`185.180.203.90`), `vd470.okcdn.ru` (`185.180.203.119`), `vd476.okcdn.ru` (`185.180.203.125`), `vd615.okcdn.ru` (`185.180.203.14`), `vd623.okcdn.ru` (`185.180.203.22`), `vd628.okcdn.ru` (`185.180.203.25`), `vd635.okcdn.ru` (`185.180.203.32`), `vd641.okcdn.ru` (`185.180.203.38`), `vd642.okcdn.ru` (`185.180.203.39`), `vd643.okcdn.ru` (`185.180.203.40`), `vd645.okcdn.ru` (`185.180.203.42`), `vd646.okcdn.ru` (`185.180.203.43`), `vkvd625.okcdn.ru` (`185.180.203.139`), `youla.ru` (`185.180.201.252`) |
 | `185.187.63.0/24` | `185.187.63.0/24` | Входной ASN `AS47764` |
-| `185.226.52.0/22` | `185.226.52.0/22` | `vd505.okcdn.ru` (`185.226.55.15`), `vd507.okcdn.ru` (`185.226.55.17`), `vd512.okcdn.ru` (`185.226.55.22`), `vd514.okcdn.ru` (`185.226.55.24`), `vd516.okcdn.ru` (`185.226.55.26`), `vd517.okcdn.ru` (`185.226.55.27`), `vd519.okcdn.ru` (`185.226.55.29`), `vd521.okcdn.ru` (`185.226.55.31`), `vd524.okcdn.ru` (`185.226.55.34`), `vd534.okcdn.ru` (`185.226.55.44`), `vd537.okcdn.ru` (`185.226.55.47`), `vd545.okcdn.ru` (`185.226.55.55`), `vd549.okcdn.ru` (`185.226.55.59`), `vd554.okcdn.ru` (`185.226.55.64`), `vd582.okcdn.ru` (`185.226.55.103`), `vd586.okcdn.ru` (`185.226.55.107`), `vd590.okcdn.ru` (`185.226.55.96`), `vd613.okcdn.ru` (`185.226.55.122`), `vkvd504.okcdn.ru` (`185.226.55.142`), `vkvd505.okcdn.ru` (`185.226.55.143`), `vkvd526.okcdn.ru` (`185.226.55.164`) |
+| `185.226.52.0/22` | `185.226.52.0/22` | `vd505.okcdn.ru` (`185.226.55.15`), `vd507.okcdn.ru` (`185.226.55.17`), `vd512.okcdn.ru` (`185.226.55.22`), `vd514.okcdn.ru` (`185.226.55.24`), `vd516.okcdn.ru` (`185.226.55.26`), `vd517.okcdn.ru` (`185.226.55.27`), `vd519.okcdn.ru` (`185.226.55.29`), `vd521.okcdn.ru` (`185.226.55.31`), `vd524.okcdn.ru` (`185.226.55.34`), `vd526.okcdn.ru` (`185.226.55.36`), `vd534.okcdn.ru` (`185.226.55.44`), `vd537.okcdn.ru` (`185.226.55.47`), `vd545.okcdn.ru` (`185.226.55.55`), `vd549.okcdn.ru` (`185.226.55.59`), `vd554.okcdn.ru` (`185.226.55.64`), `vd582.okcdn.ru` (`185.226.55.103`), `vd586.okcdn.ru` (`185.226.55.107`), `vd587.okcdn.ru` (`185.226.55.108`), `vd590.okcdn.ru` (`185.226.55.96`), `vd613.okcdn.ru` (`185.226.55.122`), `vkvd504.okcdn.ru` (`185.226.55.142`), `vkvd505.okcdn.ru` (`185.226.55.143`), `vkvd510.okcdn.ru` (`185.226.55.148`), `vkvd526.okcdn.ru` (`185.226.55.164`) |
 | `185.241.192.0/22` | `185.241.192.0/22` | Входной ASN `AS47764` |
 | `188.93.56.0/21` | `188.93.56.0/21` | Входной ASN `AS47764` |
 | `193.203.40.0/22` | `193.203.40.0/22` | Входной ASN `AS47764` |
@@ -7193,6 +7850,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `194.67.76.0/24` | `194.67.64.0/20` | Ручной импорт |
 | `194.67.77.0/24` | `194.67.64.0/20` | Ручной импорт |
 
+## AS49392 — LLC Baxet
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `212.60.5.0/24` | `212.60.5.147/32`, `212.60.5.203/32` | Ручное разрешение `torrent` |
+
 ## AS49453 — Global Layer B.V.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -7240,11 +7903,11 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `31.131.250.0/24` | `31.131.248.0/21` | Нет наблюдений |
 | `31.131.251.0/24` | `31.131.248.0/21` | Нет наблюдений |
 | `31.131.254.0/23` | `31.131.248.0/21` | `ru.id.facct.ru` (`31.131.255.17`) |
-| `31.184.208.0/20` | `31.184.208.0/20` | `back.vtb.fp.f6.security` (`31.184.208.13`), `pixel.dsp.onetarget.ru` (`31.184.219.98`), `sp.linkssp.ru` (`31.184.215.7`), `ssp.bidster.net` (`31.184.217.134`) |
+| `31.184.208.0/20` | `31.184.208.0/20` | `back.vtb.fp.f6.security` (`31.184.208.13`), `pixel.dsp.onetarget.ru` (`31.184.219.98`), `sp.linkssp.ru` (`31.184.215.7`), `ssp.bidster.net` (`31.184.217.134`), `widget.adplay.ru` (`31.184.217.173`), `widget.adplay.ru` (`31.184.217.245`) |
 | `31.184.208.0/22` | `31.184.208.0/20` | `back.vtb.fp.f6.security` (`31.184.208.13`) |
 | `31.184.214.0/24` | `31.184.208.0/20` | Нет наблюдений |
 | `31.184.215.0/24` | `31.184.208.0/20` | `sp.linkssp.ru` (`31.184.215.7`) |
-| `31.184.217.0/24` | `31.184.208.0/20` | `ssp.bidster.net` (`31.184.217.134`) |
+| `31.184.217.0/24` | `31.184.208.0/20` | `ssp.bidster.net` (`31.184.217.134`), `widget.adplay.ru` (`31.184.217.173`), `widget.adplay.ru` (`31.184.217.245`) |
 | `31.184.218.0/24` | `31.184.208.0/20` | Нет наблюдений |
 | `31.184.219.0/24` | `31.184.208.0/20` | `pixel.dsp.onetarget.ru` (`31.184.219.98`) |
 | `31.184.220.0/22` | `31.184.208.0/20` | Нет наблюдений |
@@ -7329,7 +7992,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `85.119.148.0/24` | `85.119.144.0/21` | Ручной импорт |
 | `85.119.150.0/24` | `85.119.144.0/21` | Ручной импорт |
 | `85.119.151.0/24` | `85.119.144.0/21` | Ручной импорт |
-| `87.228.0.0/17` | `87.228.0.0/17` | `adservings.ru` (`87.228.114.244`), `back.vtb.fp.f6.security` (`87.228.69.88`), `clientsapi-lb51-i.pb06e2-resources.ru` (`87.228.22.51`), `cm.pxltag.com` (`87.228.57.56`), `cs.ifedata.ru` (`87.228.57.148`), `cs.ifedata.ru` (`87.228.57.179`), `data.24smi.net` (`87.228.57.56`), `exad.smi2.ru` (`87.228.86.141`), `exad.smi2.ru` (`87.228.86.142`), `img2.24smi.net` (`87.228.57.56`), `line-lb51-i.pb06e2-resources.ru` (`87.228.22.51`), `nrr.bidderstack.com` (`87.228.3.93`), `px2.admon.pro` (`87.228.63.232`), `px4.admon.pro` (`87.228.63.232`), `rtb.moe.video` (`87.228.3.188`), `rtb.moe.video` (`87.228.65.203`), `s.a-traffic.net` (`87.228.58.15`), `smi2.ru` (`87.228.86.149`), `smi2.ru` (`87.228.86.152`), `ssp-asr.adsp.io` (`87.228.124.44`), `ssp.24smi.net` (`87.228.57.56`), `stat.media` (`87.228.86.145`), `stat.media` (`87.228.86.146`), `static1.smi2.net` (`87.228.86.132`), `static1.smi2.net` (`87.228.86.133`), `static2.smi2.net` (`87.228.86.132`), `static2.smi2.net` (`87.228.86.133`), `static3.smi2.net` (`87.228.86.132`), `static3.smi2.net` (`87.228.86.133`), `static4.smi2.net` (`87.228.86.132`), `static4.smi2.net` (`87.228.86.133`), `static6.smi2.net` (`87.228.86.132`), `static6.smi2.net` (`87.228.86.133`), `static7.smi2.net` (`87.228.86.132`), `static7.smi2.net` (`87.228.86.133`), `static8.smi2.net` (`87.228.86.132`), `static8.smi2.net` (`87.228.86.133`), `statmedia.ru` (`87.228.86.145`), `statmedia.ru` (`87.228.86.146`), `target.smi2.net` (`87.228.86.143`), `target.smi2.net` (`87.228.86.144`) |
+| `87.228.0.0/17` | `87.228.0.0/17` | `adservings.ru` (`87.228.114.244`), `back.vtb.fp.f6.security` (`87.228.69.88`), `cdnjs.smi2.ru` (`87.228.86.145`), `cdnjs.smi2.ru` (`87.228.86.146`), `clientsapi-lb51-i.pb06e2-resources.ru` (`87.228.22.51`), `cm.pxltag.com` (`87.228.57.56`), `cs.ifedata.ru` (`87.228.57.148`), `cs.ifedata.ru` (`87.228.57.179`), `data.24smi.net` (`87.228.57.56`), `exad.smi2.ru` (`87.228.86.141`), `exad.smi2.ru` (`87.228.86.142`), `img2.24smi.net` (`87.228.57.56`), `line-lb51-i.pb06e2-resources.ru` (`87.228.22.51`), `nrr.bidderstack.com` (`87.228.3.93`), `px2.admon.pro` (`87.228.63.232`), `px4.admon.pro` (`87.228.63.232`), `rtb.moe.video` (`87.228.3.188`), `rtb.moe.video` (`87.228.65.203`), `s.a-traffic.net` (`87.228.58.15`), `smi2.ru` (`87.228.86.149`), `smi2.ru` (`87.228.86.152`), `ssp-asr.adsp.io` (`87.228.124.44`), `ssp.24smi.net` (`87.228.57.56`), `stat.media` (`87.228.86.145`), `stat.media` (`87.228.86.146`), `static.smi2.net` (`87.228.86.132`), `static.smi2.net` (`87.228.86.133`), `static1.smi2.net` (`87.228.86.132`), `static1.smi2.net` (`87.228.86.133`), `static2.smi2.net` (`87.228.86.132`), `static2.smi2.net` (`87.228.86.133`), `static3.smi2.net` (`87.228.86.132`), `static3.smi2.net` (`87.228.86.133`), `static4.smi2.net` (`87.228.86.132`), `static4.smi2.net` (`87.228.86.133`), `static5.smi2.net` (`87.228.86.132`), `static5.smi2.net` (`87.228.86.133`), `static6.smi2.net` (`87.228.86.132`), `static6.smi2.net` (`87.228.86.133`), `static7.smi2.net` (`87.228.86.132`), `static7.smi2.net` (`87.228.86.133`), `static8.smi2.net` (`87.228.86.132`), `static8.smi2.net` (`87.228.86.133`), `statmedia.ru` (`87.228.86.145`), `statmedia.ru` (`87.228.86.146`), `target.smi2.net` (`87.228.86.143`), `target.smi2.net` (`87.228.86.144`) |
 | `87.228.0.0/22` | `87.228.0.0/17` | `nrr.bidderstack.com` (`87.228.3.93`), `rtb.moe.video` (`87.228.3.188`) |
 | `87.228.4.0/22` | `87.228.0.0/17` | Нет наблюдений |
 | `87.228.8.0/23` | `87.228.0.0/17` | Нет наблюдений |
@@ -7356,7 +8019,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `87.228.72.0/22` | `87.228.0.0/17` | Нет наблюдений |
 | `87.228.76.0/22` | `87.228.0.0/17` | Нет наблюдений |
 | `87.228.80.0/22` | `87.228.0.0/17` | Нет наблюдений |
-| `87.228.84.0/22` | `87.228.0.0/17` | `exad.smi2.ru` (`87.228.86.141`), `exad.smi2.ru` (`87.228.86.142`), `smi2.ru` (`87.228.86.149`), `smi2.ru` (`87.228.86.152`), `stat.media` (`87.228.86.145`), `stat.media` (`87.228.86.146`), `static1.smi2.net` (`87.228.86.132`), `static1.smi2.net` (`87.228.86.133`), `static2.smi2.net` (`87.228.86.132`), `static2.smi2.net` (`87.228.86.133`), `static3.smi2.net` (`87.228.86.132`), `static3.smi2.net` (`87.228.86.133`), `static4.smi2.net` (`87.228.86.132`), `static4.smi2.net` (`87.228.86.133`), `static6.smi2.net` (`87.228.86.132`), `static6.smi2.net` (`87.228.86.133`), `static7.smi2.net` (`87.228.86.132`), `static7.smi2.net` (`87.228.86.133`), `static8.smi2.net` (`87.228.86.132`), `static8.smi2.net` (`87.228.86.133`), `statmedia.ru` (`87.228.86.145`), `statmedia.ru` (`87.228.86.146`), `target.smi2.net` (`87.228.86.143`), `target.smi2.net` (`87.228.86.144`) |
+| `87.228.84.0/22` | `87.228.0.0/17` | `cdnjs.smi2.ru` (`87.228.86.145`), `cdnjs.smi2.ru` (`87.228.86.146`), `exad.smi2.ru` (`87.228.86.141`), `exad.smi2.ru` (`87.228.86.142`), `smi2.ru` (`87.228.86.149`), `smi2.ru` (`87.228.86.152`), `stat.media` (`87.228.86.145`), `stat.media` (`87.228.86.146`), `static.smi2.net` (`87.228.86.132`), `static.smi2.net` (`87.228.86.133`), `static1.smi2.net` (`87.228.86.132`), `static1.smi2.net` (`87.228.86.133`), `static2.smi2.net` (`87.228.86.132`), `static2.smi2.net` (`87.228.86.133`), `static3.smi2.net` (`87.228.86.132`), `static3.smi2.net` (`87.228.86.133`), `static4.smi2.net` (`87.228.86.132`), `static4.smi2.net` (`87.228.86.133`), `static5.smi2.net` (`87.228.86.132`), `static5.smi2.net` (`87.228.86.133`), `static6.smi2.net` (`87.228.86.132`), `static6.smi2.net` (`87.228.86.133`), `static7.smi2.net` (`87.228.86.132`), `static7.smi2.net` (`87.228.86.133`), `static8.smi2.net` (`87.228.86.132`), `static8.smi2.net` (`87.228.86.133`), `statmedia.ru` (`87.228.86.145`), `statmedia.ru` (`87.228.86.146`), `target.smi2.net` (`87.228.86.143`), `target.smi2.net` (`87.228.86.144`) |
 | `87.228.88.0/22` | `87.228.0.0/17` | Нет наблюдений |
 | `87.228.92.0/22` | `87.228.0.0/17` | Нет наблюдений |
 | `87.228.96.0/22` | `87.228.0.0/17` | Нет наблюдений |
@@ -7369,18 +8032,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `87.228.120.0/22` | `87.228.0.0/17` | Нет наблюдений |
 | `87.228.123.0/24` | `87.228.0.0/17` | Нет наблюдений |
 | `87.228.124.0/22` | `87.228.0.0/17` | `ssp-asr.adsp.io` (`87.228.124.44`) |
-| `89.248.192.0/20` | `89.248.192.0/20` | `cdn.forbes.ru` (`89.248.192.199`), `sp.linkssp.ru` (`89.248.193.53`), `statistics.orbitatech.io` (`89.248.206.49`) |
-| `89.248.192.0/23` | `89.248.192.0/20` | `cdn.forbes.ru` (`89.248.192.199`), `sp.linkssp.ru` (`89.248.193.53`) |
-| `89.248.192.0/24` | `89.248.192.0/20` | `cdn.forbes.ru` (`89.248.192.199`) |
+| `89.248.192.0/20` | `89.248.192.0/20` | `4kr2a5.moe.video` (`89.248.192.9`), `cdn.forbes.ru` (`89.248.192.199`), `sp.linkssp.ru` (`89.248.193.53`), `statistics.orbitatech.io` (`89.248.206.49`) |
+| `89.248.192.0/23` | `89.248.192.0/20` | `4kr2a5.moe.video` (`89.248.192.9`), `cdn.forbes.ru` (`89.248.192.199`), `sp.linkssp.ru` (`89.248.193.53`) |
+| `89.248.192.0/24` | `89.248.192.0/20` | `4kr2a5.moe.video` (`89.248.192.9`), `cdn.forbes.ru` (`89.248.192.199`) |
 | `89.248.193.0/24` | `89.248.192.0/20` | `sp.linkssp.ru` (`89.248.193.53`) |
 | `89.248.194.0/23` | `89.248.192.0/20` | Нет наблюдений |
 | `89.248.198.0/23` | `89.248.192.0/20` | Нет наблюдений |
 | `89.248.204.0/23` | `89.248.192.0/20` | Нет наблюдений |
 | `89.248.206.0/23` | `89.248.192.0/20` | `statistics.orbitatech.io` (`89.248.206.49`) |
 | `92.42.14.0/23` | `92.42.15.0/24` | Нет наблюдений |
-| `92.53.64.0/19` | `92.53.64.0/18` | `am8.bigdata-it.ru` (`92.53.65.242`), `am9.bigdata-it.ru` (`92.53.65.242`), `crm.allbdata.ru` (`92.53.65.242`), `crm.allclient.ru` (`92.53.65.242`), `crm.bdataitplus.ru` (`92.53.65.242`), `crm.bigtehshop.ru` (`92.53.65.242`), `crm.board-traff.ru` (`92.53.65.242`), `crm.deepcall.ru` (`92.53.65.242`), `crm.direct-client.ru` (`92.53.65.242`), `crm.dsleadsplus.ru` (`92.53.65.242`), `crm.elama-partner.ru` (`92.53.65.242`), `crm.greatresult.ru` (`92.53.65.242`), `crm.info-it-data.ru` (`92.53.65.242`), `crm.lead-fixer.ru` (`92.53.65.242`), `crm.megabdatait.ru` (`92.53.65.242`), `crm.megabigteh.ru` (`92.53.65.242`), `crm.newbigtech.ru` (`92.53.65.242`), `crm.r3ka.ru` (`92.53.65.242`), `crm.rostmarketingcentr.ru` (`92.53.65.242`), `crm.sertmarket.shop` (`92.53.65.242`), `crm.sigmatraffic.ru` (`92.53.65.242`), `crm.target-lead.ru` (`92.53.65.242`), `crm.techbigdata.ru` (`92.53.65.242`), `crm.viva-lead.ru` (`92.53.65.242`), `gck.needcallbuy.ru` (`92.53.65.242`), `lead.justagent.ru` (`92.53.65.242`), `lk.netgrowthlab.ru` (`92.53.65.242`), `lk.wr-tech.ru` (`92.53.65.242`), `neuro.bigdata-it.ru` (`92.53.65.242`), `qoopler.ru` (`92.53.65.242`), `sales.bigdata-it.ru` (`92.53.65.242`), `tracking.retailrocket.ru` (`92.53.65.172`) |
+| `92.53.64.0/19` | `92.53.64.0/18` | `am8.bigdata-it.ru` (`92.53.65.242`), `am9.bigdata-it.ru` (`92.53.65.242`), `crm.allbdata.ru` (`92.53.65.242`), `crm.allclient.ru` (`92.53.65.242`), `crm.bdataitplus.ru` (`92.53.65.242`), `crm.bigtehshop.ru` (`92.53.65.242`), `crm.board-traff.ru` (`92.53.65.242`), `crm.deepcall.ru` (`92.53.65.242`), `crm.direct-client.ru` (`92.53.65.242`), `crm.dsleadsplus.ru` (`92.53.65.242`), `crm.elama-partner.ru` (`92.53.65.242`), `crm.greatresult.ru` (`92.53.65.242`), `crm.info-it-data.ru` (`92.53.65.242`), `crm.karpitalization.ru` (`92.53.65.242`), `crm.lead-fixer.ru` (`92.53.65.242`), `crm.megabdatait.ru` (`92.53.65.242`), `crm.megabigteh.ru` (`92.53.65.242`), `crm.newbigtech.ru` (`92.53.65.242`), `crm.r3ka.ru` (`92.53.65.242`), `crm.rostmarketingcentr.ru` (`92.53.65.242`), `crm.sertmarket.shop` (`92.53.65.242`), `crm.sigmatraffic.ru` (`92.53.65.242`), `crm.target-lead.ru` (`92.53.65.242`), `crm.techbigdata.ru` (`92.53.65.242`), `crm.viva-lead.ru` (`92.53.65.242`), `gck.needcallbuy.ru` (`92.53.65.242`), `lead.justagent.ru` (`92.53.65.242`), `lk.netgrowthlab.ru` (`92.53.65.242`), `lk.wr-tech.ru` (`92.53.65.242`), `neuro.bigdata-it.ru` (`92.53.65.242`), `qoopler.ru` (`92.53.65.242`), `sales.bigdata-it.ru` (`92.53.65.242`), `tracking.retailrocket.ru` (`92.53.65.172`) |
 | `92.53.64.0/24` | `92.53.64.0/18` | Нет наблюдений |
-| `92.53.65.0/24` | `92.53.64.0/18` | `am8.bigdata-it.ru` (`92.53.65.242`), `am9.bigdata-it.ru` (`92.53.65.242`), `crm.allbdata.ru` (`92.53.65.242`), `crm.allclient.ru` (`92.53.65.242`), `crm.bdataitplus.ru` (`92.53.65.242`), `crm.bigtehshop.ru` (`92.53.65.242`), `crm.board-traff.ru` (`92.53.65.242`), `crm.deepcall.ru` (`92.53.65.242`), `crm.direct-client.ru` (`92.53.65.242`), `crm.dsleadsplus.ru` (`92.53.65.242`), `crm.elama-partner.ru` (`92.53.65.242`), `crm.greatresult.ru` (`92.53.65.242`), `crm.info-it-data.ru` (`92.53.65.242`), `crm.lead-fixer.ru` (`92.53.65.242`), `crm.megabdatait.ru` (`92.53.65.242`), `crm.megabigteh.ru` (`92.53.65.242`), `crm.newbigtech.ru` (`92.53.65.242`), `crm.r3ka.ru` (`92.53.65.242`), `crm.rostmarketingcentr.ru` (`92.53.65.242`), `crm.sertmarket.shop` (`92.53.65.242`), `crm.sigmatraffic.ru` (`92.53.65.242`), `crm.target-lead.ru` (`92.53.65.242`), `crm.techbigdata.ru` (`92.53.65.242`), `crm.viva-lead.ru` (`92.53.65.242`), `gck.needcallbuy.ru` (`92.53.65.242`), `lead.justagent.ru` (`92.53.65.242`), `lk.netgrowthlab.ru` (`92.53.65.242`), `lk.wr-tech.ru` (`92.53.65.242`), `neuro.bigdata-it.ru` (`92.53.65.242`), `qoopler.ru` (`92.53.65.242`), `sales.bigdata-it.ru` (`92.53.65.242`), `tracking.retailrocket.ru` (`92.53.65.172`) |
+| `92.53.65.0/24` | `92.53.64.0/18` | `am8.bigdata-it.ru` (`92.53.65.242`), `am9.bigdata-it.ru` (`92.53.65.242`), `crm.allbdata.ru` (`92.53.65.242`), `crm.allclient.ru` (`92.53.65.242`), `crm.bdataitplus.ru` (`92.53.65.242`), `crm.bigtehshop.ru` (`92.53.65.242`), `crm.board-traff.ru` (`92.53.65.242`), `crm.deepcall.ru` (`92.53.65.242`), `crm.direct-client.ru` (`92.53.65.242`), `crm.dsleadsplus.ru` (`92.53.65.242`), `crm.elama-partner.ru` (`92.53.65.242`), `crm.greatresult.ru` (`92.53.65.242`), `crm.info-it-data.ru` (`92.53.65.242`), `crm.karpitalization.ru` (`92.53.65.242`), `crm.lead-fixer.ru` (`92.53.65.242`), `crm.megabdatait.ru` (`92.53.65.242`), `crm.megabigteh.ru` (`92.53.65.242`), `crm.newbigtech.ru` (`92.53.65.242`), `crm.r3ka.ru` (`92.53.65.242`), `crm.rostmarketingcentr.ru` (`92.53.65.242`), `crm.sertmarket.shop` (`92.53.65.242`), `crm.sigmatraffic.ru` (`92.53.65.242`), `crm.target-lead.ru` (`92.53.65.242`), `crm.techbigdata.ru` (`92.53.65.242`), `crm.viva-lead.ru` (`92.53.65.242`), `gck.needcallbuy.ru` (`92.53.65.242`), `lead.justagent.ru` (`92.53.65.242`), `lk.netgrowthlab.ru` (`92.53.65.242`), `lk.wr-tech.ru` (`92.53.65.242`), `neuro.bigdata-it.ru` (`92.53.65.242`), `qoopler.ru` (`92.53.65.242`), `sales.bigdata-it.ru` (`92.53.65.242`), `tracking.retailrocket.ru` (`92.53.65.172`) |
 | `92.53.66.0/24` | `92.53.64.0/18` | Нет наблюдений |
 | `92.53.71.0/24` | `92.53.64.0/18` | Нет наблюдений |
 | `92.53.72.0/24` | `92.53.64.0/18` | Нет наблюдений |
@@ -7426,14 +8089,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `94.26.249.0/24` | `94.26.224.0/19` | `luxcdn.com` (`94.26.249.11`), `s.luxcdn.com` (`94.26.249.11`) |
 | `94.26.250.0/23` | `94.26.224.0/19` | Нет наблюдений |
 | `94.26.255.0/24` | `94.26.224.0/19` | `api.selectel.ru` (`94.26.255.1`), `relay.selectel.ru` (`94.26.255.2`) |
-| `95.143.176.0/20` | `95.143.176.0/20` | `tracking.retailrocket.ru` (`95.143.190.232`), `tracking.retailrocket.ru` (`95.143.190.233`) |
+| `95.143.176.0/20` | `95.143.176.0/20` | `8nja26.moe.video` (`95.143.190.153`), `tracking.retailrocket.ru` (`95.143.190.232`), `tracking.retailrocket.ru` (`95.143.190.233`) |
 | `95.143.176.0/22` | `95.143.176.0/20` | Нет наблюдений |
 | `95.143.180.0/22` | `95.143.176.0/20` | Нет наблюдений |
 | `95.143.184.0/22` | `95.143.176.0/20` | Нет наблюдений |
 | `95.143.188.0/24` | `95.143.176.0/20` | Нет наблюдений |
 | `95.143.189.0/24` | `95.143.176.0/20` | Нет наблюдений |
-| `95.143.190.0/23` | `95.143.176.0/20` | `tracking.retailrocket.ru` (`95.143.190.232`), `tracking.retailrocket.ru` (`95.143.190.233`) |
-| `95.143.190.0/24` | `95.143.176.0/20` | `tracking.retailrocket.ru` (`95.143.190.232`), `tracking.retailrocket.ru` (`95.143.190.233`) |
+| `95.143.190.0/23` | `95.143.176.0/20` | `8nja26.moe.video` (`95.143.190.153`), `tracking.retailrocket.ru` (`95.143.190.232`), `tracking.retailrocket.ru` (`95.143.190.233`) |
+| `95.143.190.0/24` | `95.143.176.0/20` | `8nja26.moe.video` (`95.143.190.153`), `tracking.retailrocket.ru` (`95.143.190.232`), `tracking.retailrocket.ru` (`95.143.190.233`) |
 | `95.143.191.0/24` | `95.143.176.0/20` | Нет наблюдений |
 | `95.213.128.0/17` | `95.213.0.0/16` | `a.giraff.io` (`95.213.241.211`), `a.giraff.io` (`95.213.241.212`), `ads.giftclick.ru` (`95.213.230.6`), `api.carrotquest.app` (`95.213.158.106`), `api.carrotquest.app` (`95.213.158.107`), `api.carrotquest.io` (`95.213.158.106`), `api.carrotquest.io` (`95.213.158.107`), `api.sypexgeo.net` (`95.213.235.42`), `chatwoot.selectel.ru` (`95.213.185.12`) |
 | `95.213.129.0/24` | `95.213.0.0/16` | Нет наблюдений |
@@ -7692,6 +8355,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `79.137.140.0/24` | `79.137.128.0/18` | Ручной импорт |
 
+## AS50049 — RedSwitches
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `43.250.52.0/22` | `43.250.54.126/32` | Ручное разрешение `torrent` |
+| `43.250.54.0/24` | `43.250.54.126/32` | Ручное разрешение `torrent` |
+
 ## AS50098 — Melbikomas UAB
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -7807,23 +8477,23 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `5.188.72.0/22` | `5.188.0.0/16` | Ручной импорт |
 | `5.188.76.0/23` | `5.188.0.0/16` | Ручной импорт |
 | `5.188.78.0/23` | `5.188.0.0/16` | Ручной импорт |
-| `5.188.80.0/22` | `5.188.0.0/16` | `exad.smi2.ru` (`5.188.83.146`), `exad.smi2.ru` (`5.188.83.147`), `exad.smi2.ru` (`5.188.83.148`), `smi2.ru` (`5.188.83.130`), `smi2.ru` (`5.188.83.154`), `static1.smi2.net` (`5.188.83.131`), `static1.smi2.net` (`5.188.83.132`), `static1.smi2.net` (`5.188.83.133`), `static1.smi2.net` (`5.188.83.134`), `static1.smi2.net` (`5.188.83.135`), `static1.smi2.net` (`5.188.83.145`), `static2.smi2.net` (`5.188.83.131`), `static2.smi2.net` (`5.188.83.132`), `static2.smi2.net` (`5.188.83.133`), `static2.smi2.net` (`5.188.83.134`), `static2.smi2.net` (`5.188.83.135`), `static2.smi2.net` (`5.188.83.145`), `static3.smi2.net` (`5.188.83.131`), `static3.smi2.net` (`5.188.83.132`), `static3.smi2.net` (`5.188.83.133`), `static3.smi2.net` (`5.188.83.134`), `static3.smi2.net` (`5.188.83.135`), `static3.smi2.net` (`5.188.83.145`), `static4.smi2.net` (`5.188.83.131`), `static4.smi2.net` (`5.188.83.132`), `static4.smi2.net` (`5.188.83.133`), `static4.smi2.net` (`5.188.83.134`), `static4.smi2.net` (`5.188.83.135`), `static4.smi2.net` (`5.188.83.145`), `static6.smi2.net` (`5.188.83.131`), `static6.smi2.net` (`5.188.83.132`), `static6.smi2.net` (`5.188.83.133`), `static6.smi2.net` (`5.188.83.134`), `static6.smi2.net` (`5.188.83.135`), `static6.smi2.net` (`5.188.83.145`), `static7.smi2.net` (`5.188.83.131`), `static7.smi2.net` (`5.188.83.132`), `static7.smi2.net` (`5.188.83.133`), `static7.smi2.net` (`5.188.83.134`), `static7.smi2.net` (`5.188.83.135`), `static7.smi2.net` (`5.188.83.145`), `static8.smi2.net` (`5.188.83.131`), `static8.smi2.net` (`5.188.83.132`), `static8.smi2.net` (`5.188.83.133`), `static8.smi2.net` (`5.188.83.134`), `static8.smi2.net` (`5.188.83.135`), `static8.smi2.net` (`5.188.83.145`) |
+| `5.188.80.0/22` | `5.188.0.0/16` | `exad.smi2.ru` (`5.188.83.146`), `exad.smi2.ru` (`5.188.83.147`), `exad.smi2.ru` (`5.188.83.148`), `smi2.ru` (`5.188.83.130`), `smi2.ru` (`5.188.83.154`), `static.smi2.net` (`5.188.83.131`), `static.smi2.net` (`5.188.83.132`), `static.smi2.net` (`5.188.83.133`), `static.smi2.net` (`5.188.83.134`), `static.smi2.net` (`5.188.83.135`), `static.smi2.net` (`5.188.83.145`), `static1.smi2.net` (`5.188.83.131`), `static1.smi2.net` (`5.188.83.132`), `static1.smi2.net` (`5.188.83.133`), `static1.smi2.net` (`5.188.83.134`), `static1.smi2.net` (`5.188.83.135`), `static1.smi2.net` (`5.188.83.145`), `static2.smi2.net` (`5.188.83.131`), `static2.smi2.net` (`5.188.83.132`), `static2.smi2.net` (`5.188.83.133`), `static2.smi2.net` (`5.188.83.134`), `static2.smi2.net` (`5.188.83.135`), `static2.smi2.net` (`5.188.83.145`), `static3.smi2.net` (`5.188.83.131`), `static3.smi2.net` (`5.188.83.132`), `static3.smi2.net` (`5.188.83.133`), `static3.smi2.net` (`5.188.83.134`), `static3.smi2.net` (`5.188.83.135`), `static3.smi2.net` (`5.188.83.145`), `static4.smi2.net` (`5.188.83.131`), `static4.smi2.net` (`5.188.83.132`), `static4.smi2.net` (`5.188.83.133`), `static4.smi2.net` (`5.188.83.134`), `static4.smi2.net` (`5.188.83.135`), `static4.smi2.net` (`5.188.83.145`), `static5.smi2.net` (`5.188.83.131`), `static5.smi2.net` (`5.188.83.132`), `static5.smi2.net` (`5.188.83.133`), `static5.smi2.net` (`5.188.83.134`), `static5.smi2.net` (`5.188.83.135`), `static5.smi2.net` (`5.188.83.145`), `static6.smi2.net` (`5.188.83.131`), `static6.smi2.net` (`5.188.83.132`), `static6.smi2.net` (`5.188.83.133`), `static6.smi2.net` (`5.188.83.134`), `static6.smi2.net` (`5.188.83.135`), `static6.smi2.net` (`5.188.83.145`), `static7.smi2.net` (`5.188.83.131`), `static7.smi2.net` (`5.188.83.132`), `static7.smi2.net` (`5.188.83.133`), `static7.smi2.net` (`5.188.83.134`), `static7.smi2.net` (`5.188.83.135`), `static7.smi2.net` (`5.188.83.145`), `static8.smi2.net` (`5.188.83.131`), `static8.smi2.net` (`5.188.83.132`), `static8.smi2.net` (`5.188.83.133`), `static8.smi2.net` (`5.188.83.134`), `static8.smi2.net` (`5.188.83.135`), `static8.smi2.net` (`5.188.83.145`) |
 | `5.188.80.0/23` | `5.188.0.0/16` | Ручной импорт |
-| `5.188.82.0/23` | `5.188.0.0/16` | `exad.smi2.ru` (`5.188.83.146`), `exad.smi2.ru` (`5.188.83.147`), `exad.smi2.ru` (`5.188.83.148`), `smi2.ru` (`5.188.83.130`), `smi2.ru` (`5.188.83.154`), `static1.smi2.net` (`5.188.83.131`), `static1.smi2.net` (`5.188.83.132`), `static1.smi2.net` (`5.188.83.133`), `static1.smi2.net` (`5.188.83.134`), `static1.smi2.net` (`5.188.83.135`), `static1.smi2.net` (`5.188.83.145`), `static2.smi2.net` (`5.188.83.131`), `static2.smi2.net` (`5.188.83.132`), `static2.smi2.net` (`5.188.83.133`), `static2.smi2.net` (`5.188.83.134`), `static2.smi2.net` (`5.188.83.135`), `static2.smi2.net` (`5.188.83.145`), `static3.smi2.net` (`5.188.83.131`), `static3.smi2.net` (`5.188.83.132`), `static3.smi2.net` (`5.188.83.133`), `static3.smi2.net` (`5.188.83.134`), `static3.smi2.net` (`5.188.83.135`), `static3.smi2.net` (`5.188.83.145`), `static4.smi2.net` (`5.188.83.131`), `static4.smi2.net` (`5.188.83.132`), `static4.smi2.net` (`5.188.83.133`), `static4.smi2.net` (`5.188.83.134`), `static4.smi2.net` (`5.188.83.135`), `static4.smi2.net` (`5.188.83.145`), `static6.smi2.net` (`5.188.83.131`), `static6.smi2.net` (`5.188.83.132`), `static6.smi2.net` (`5.188.83.133`), `static6.smi2.net` (`5.188.83.134`), `static6.smi2.net` (`5.188.83.135`), `static6.smi2.net` (`5.188.83.145`), `static7.smi2.net` (`5.188.83.131`), `static7.smi2.net` (`5.188.83.132`), `static7.smi2.net` (`5.188.83.133`), `static7.smi2.net` (`5.188.83.134`), `static7.smi2.net` (`5.188.83.135`), `static7.smi2.net` (`5.188.83.145`), `static8.smi2.net` (`5.188.83.131`), `static8.smi2.net` (`5.188.83.132`), `static8.smi2.net` (`5.188.83.133`), `static8.smi2.net` (`5.188.83.134`), `static8.smi2.net` (`5.188.83.135`), `static8.smi2.net` (`5.188.83.145`) |
+| `5.188.82.0/23` | `5.188.0.0/16` | `exad.smi2.ru` (`5.188.83.146`), `exad.smi2.ru` (`5.188.83.147`), `exad.smi2.ru` (`5.188.83.148`), `smi2.ru` (`5.188.83.130`), `smi2.ru` (`5.188.83.154`), `static.smi2.net` (`5.188.83.131`), `static.smi2.net` (`5.188.83.132`), `static.smi2.net` (`5.188.83.133`), `static.smi2.net` (`5.188.83.134`), `static.smi2.net` (`5.188.83.135`), `static.smi2.net` (`5.188.83.145`), `static1.smi2.net` (`5.188.83.131`), `static1.smi2.net` (`5.188.83.132`), `static1.smi2.net` (`5.188.83.133`), `static1.smi2.net` (`5.188.83.134`), `static1.smi2.net` (`5.188.83.135`), `static1.smi2.net` (`5.188.83.145`), `static2.smi2.net` (`5.188.83.131`), `static2.smi2.net` (`5.188.83.132`), `static2.smi2.net` (`5.188.83.133`), `static2.smi2.net` (`5.188.83.134`), `static2.smi2.net` (`5.188.83.135`), `static2.smi2.net` (`5.188.83.145`), `static3.smi2.net` (`5.188.83.131`), `static3.smi2.net` (`5.188.83.132`), `static3.smi2.net` (`5.188.83.133`), `static3.smi2.net` (`5.188.83.134`), `static3.smi2.net` (`5.188.83.135`), `static3.smi2.net` (`5.188.83.145`), `static4.smi2.net` (`5.188.83.131`), `static4.smi2.net` (`5.188.83.132`), `static4.smi2.net` (`5.188.83.133`), `static4.smi2.net` (`5.188.83.134`), `static4.smi2.net` (`5.188.83.135`), `static4.smi2.net` (`5.188.83.145`), `static5.smi2.net` (`5.188.83.131`), `static5.smi2.net` (`5.188.83.132`), `static5.smi2.net` (`5.188.83.133`), `static5.smi2.net` (`5.188.83.134`), `static5.smi2.net` (`5.188.83.135`), `static5.smi2.net` (`5.188.83.145`), `static6.smi2.net` (`5.188.83.131`), `static6.smi2.net` (`5.188.83.132`), `static6.smi2.net` (`5.188.83.133`), `static6.smi2.net` (`5.188.83.134`), `static6.smi2.net` (`5.188.83.135`), `static6.smi2.net` (`5.188.83.145`), `static7.smi2.net` (`5.188.83.131`), `static7.smi2.net` (`5.188.83.132`), `static7.smi2.net` (`5.188.83.133`), `static7.smi2.net` (`5.188.83.134`), `static7.smi2.net` (`5.188.83.135`), `static7.smi2.net` (`5.188.83.145`), `static8.smi2.net` (`5.188.83.131`), `static8.smi2.net` (`5.188.83.132`), `static8.smi2.net` (`5.188.83.133`), `static8.smi2.net` (`5.188.83.134`), `static8.smi2.net` (`5.188.83.135`), `static8.smi2.net` (`5.188.83.145`) |
 | `5.188.112.0/24` | `5.188.0.0/16` | Нет наблюдений |
 | `5.188.114.0/24` | `5.188.0.0/16` | Нет наблюдений |
 | `5.188.115.0/24` | `5.188.0.0/16` | Нет наблюдений |
 | `5.188.116.0/23` | `5.188.0.0/16` | Нет наблюдений |
-| `5.188.128.0/22` | `5.188.0.0/16` | `cloud.roistat.com` (`5.188.130.183`), `openssp.net` (`5.188.130.186`), `sync.openssp.net` (`5.188.130.186`) |
+| `5.188.128.0/22` | `5.188.0.0/16` | `cloud.roistat.com` (`5.188.130.183`), `openssp.net` (`5.188.130.186`), `p69gs4.moe.video` (`5.188.131.193`), `sync.openssp.net` (`5.188.130.186`) |
 | `5.188.128.0/23` | `5.188.0.0/16` | Нет наблюдений |
-| `5.188.130.0/23` | `5.188.0.0/16` | `cloud.roistat.com` (`5.188.130.183`), `openssp.net` (`5.188.130.186`), `sync.openssp.net` (`5.188.130.186`) |
+| `5.188.130.0/23` | `5.188.0.0/16` | `cloud.roistat.com` (`5.188.130.183`), `openssp.net` (`5.188.130.186`), `p69gs4.moe.video` (`5.188.131.193`), `sync.openssp.net` (`5.188.130.186`) |
 | `5.188.136.0/22` | `5.188.0.0/16` | Ручной импорт |
 | `5.188.136.0/23` | `5.188.0.0/16` | Ручной импорт |
 | `5.188.138.0/23` | `5.188.0.0/16` | Ручной импорт |
 | `5.188.166.0/24` | `5.188.0.0/16` | Ручной импорт |
-| `5.188.184.0/22` | `5.188.0.0/16` | `static1.smi2.net` (`5.188.184.5`), `static2.smi2.net` (`5.188.184.5`), `static3.smi2.net` (`5.188.184.5`), `static4.smi2.net` (`5.188.184.5`), `static6.smi2.net` (`5.188.184.5`), `static7.smi2.net` (`5.188.184.5`), `static8.smi2.net` (`5.188.184.5`) |
+| `5.188.184.0/22` | `5.188.0.0/16` | `static.smi2.net` (`5.188.184.5`), `static1.smi2.net` (`5.188.184.5`), `static2.smi2.net` (`5.188.184.5`), `static3.smi2.net` (`5.188.184.5`), `static4.smi2.net` (`5.188.184.5`), `static5.smi2.net` (`5.188.184.5`), `static6.smi2.net` (`5.188.184.5`), `static7.smi2.net` (`5.188.184.5`), `static8.smi2.net` (`5.188.184.5`) |
 | `5.189.234.0/24` | `5.189.234.0/24` | `sync.adspend.space` (`5.189.234.227`), `sync.adspend.space` (`5.189.234.229`), `sync.adspend.space` (`5.189.234.230`), `sync.adspend.space` (`5.189.234.252`) |
-| `23.105.224.0/19` | `23.105.224.0/19` | `ads.betweendigital.com` (`23.105.241.3`), `ads.gpm-ssp.ru` (`23.105.241.3`), `js.hostingradio.ru` (`23.105.253.116`), `js.hostingradio.ru` (`23.105.253.124`), `js.hostingradio.ru` (`23.105.253.52`), `js.hostingradio.ru` (`23.105.253.60`), `meta.hostingradio.ru` (`23.105.253.116`), `meta.hostingradio.ru` (`23.105.253.124`), `meta.hostingradio.ru` (`23.105.253.60`) |
+| `23.105.224.0/19` | `23.105.224.0/19` | `ads.betweendigital.com` (`23.105.241.3`), `ads.gpm-ssp.ru` (`23.105.241.3`), `js.hostingradio.ru` (`23.105.253.116`), `js.hostingradio.ru` (`23.105.253.124`), `js.hostingradio.ru` (`23.105.253.52`), `js.hostingradio.ru` (`23.105.253.60`), `lbs-ru1.ads.betweendigital.com` (`23.105.241.3`), `meta.hostingradio.ru` (`23.105.253.116`), `meta.hostingradio.ru` (`23.105.253.124`), `meta.hostingradio.ru` (`23.105.253.60`) |
 | `23.105.226.0/24` | `23.105.224.0/19` | Нет наблюдений |
 | `23.105.227.0/24` | `23.105.224.0/19` | Нет наблюдений |
 | `23.105.230.0/24` | `23.105.224.0/19` | Нет наблюдений |
@@ -7834,7 +8504,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `23.105.237.0/24` | `23.105.224.0/19` | Нет наблюдений |
 | `23.105.238.0/24` | `23.105.224.0/19` | Нет наблюдений |
 | `23.105.239.0/24` | `23.105.224.0/19` | Нет наблюдений |
-| `23.105.241.0/24` | `23.105.224.0/19` | `ads.betweendigital.com` (`23.105.241.3`), `ads.gpm-ssp.ru` (`23.105.241.3`) |
+| `23.105.241.0/24` | `23.105.224.0/19` | `ads.betweendigital.com` (`23.105.241.3`), `ads.gpm-ssp.ru` (`23.105.241.3`), `lbs-ru1.ads.betweendigital.com` (`23.105.241.3`) |
 | `23.105.242.0/24` | `23.105.224.0/19` | Нет наблюдений |
 | `23.105.243.0/24` | `23.105.224.0/19` | Нет наблюдений |
 | `23.105.244.0/24` | `23.105.224.0/19` | Нет наблюдений |
@@ -7919,7 +8589,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `77.105.174.0/23` | `77.105.168.0/21` | Нет наблюдений |
 | `77.223.96.0/22` | `77.223.96.0/22` | `adservings.ru` (`77.223.97.52`) |
 | `77.223.102.0/23` | `77.223.102.0/23` | `m.kombinat.digital` (`77.223.103.139`), `m.kombinat.digital` (`77.223.103.197`) |
-| `77.223.108.0/22` | `77.223.108.0/22` | `smi2.ru` (`77.223.110.49`), `stat.media` (`77.223.110.46`), `stat.media` (`77.223.110.47`), `static1.smi2.net` (`77.223.110.40`), `static1.smi2.net` (`77.223.110.41`), `static1.smi2.net` (`77.223.110.57`), `static2.smi2.net` (`77.223.110.40`), `static2.smi2.net` (`77.223.110.41`), `static2.smi2.net` (`77.223.110.57`), `static3.smi2.net` (`77.223.110.40`), `static3.smi2.net` (`77.223.110.41`), `static3.smi2.net` (`77.223.110.57`), `static4.smi2.net` (`77.223.110.40`), `static4.smi2.net` (`77.223.110.41`), `static4.smi2.net` (`77.223.110.57`), `static6.smi2.net` (`77.223.110.40`), `static6.smi2.net` (`77.223.110.41`), `static6.smi2.net` (`77.223.110.57`), `static7.smi2.net` (`77.223.110.40`), `static7.smi2.net` (`77.223.110.41`), `static7.smi2.net` (`77.223.110.57`), `static8.smi2.net` (`77.223.110.40`), `static8.smi2.net` (`77.223.110.41`), `static8.smi2.net` (`77.223.110.57`), `statmedia.ru` (`77.223.110.46`), `statmedia.ru` (`77.223.110.47`), `target.smi2.net` (`77.223.110.44`), `target.smi2.net` (`77.223.110.45`) |
+| `77.223.108.0/22` | `77.223.108.0/22` | `cdnjs.smi2.ru` (`77.223.110.46`), `cdnjs.smi2.ru` (`77.223.110.47`), `smi2.ru` (`77.223.110.35`), `smi2.ru` (`77.223.110.49`), `stat.media` (`77.223.110.46`), `stat.media` (`77.223.110.47`), `static.smi2.net` (`77.223.110.40`), `static.smi2.net` (`77.223.110.41`), `static.smi2.net` (`77.223.110.57`), `static1.smi2.net` (`77.223.110.40`), `static1.smi2.net` (`77.223.110.41`), `static1.smi2.net` (`77.223.110.57`), `static2.smi2.net` (`77.223.110.40`), `static2.smi2.net` (`77.223.110.41`), `static2.smi2.net` (`77.223.110.57`), `static3.smi2.net` (`77.223.110.40`), `static3.smi2.net` (`77.223.110.41`), `static3.smi2.net` (`77.223.110.57`), `static4.smi2.net` (`77.223.110.40`), `static4.smi2.net` (`77.223.110.41`), `static4.smi2.net` (`77.223.110.57`), `static5.smi2.net` (`77.223.110.40`), `static5.smi2.net` (`77.223.110.41`), `static5.smi2.net` (`77.223.110.57`), `static6.smi2.net` (`77.223.110.40`), `static6.smi2.net` (`77.223.110.41`), `static6.smi2.net` (`77.223.110.57`), `static7.smi2.net` (`77.223.110.40`), `static7.smi2.net` (`77.223.110.41`), `static7.smi2.net` (`77.223.110.57`), `static8.smi2.net` (`77.223.110.40`), `static8.smi2.net` (`77.223.110.41`), `static8.smi2.net` (`77.223.110.57`), `statmedia.ru` (`77.223.110.46`), `statmedia.ru` (`77.223.110.47`), `target.smi2.net` (`77.223.110.44`), `target.smi2.net` (`77.223.110.45`) |
 | `77.223.118.0/23` | `77.223.118.0/23` | `cdn.forbes.ru` (`77.223.119.31`) |
 | `77.223.120.0/23` | `77.223.120.0/23` | `m.kombinat.digital` (`77.223.120.36`) |
 | `77.223.124.0/22` | `77.223.124.0/22` | `cdn.al-adtech.com` (`77.223.124.18`), `cdn.al-adtech.com` (`77.223.124.19`), `cdn.al-adtech.com` (`77.223.124.20`), `cdn.al-adtech.com` (`77.223.124.21`), `creatives.al-adtech.com` (`77.223.124.18`), `creatives.al-adtech.com` (`77.223.124.19`), `creatives.al-adtech.com` (`77.223.124.20`), `creatives.al-adtech.com` (`77.223.124.21`) |
@@ -7933,7 +8603,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `81.163.24.0/23` | `81.163.16.0/20` | Нет наблюдений |
 | `81.163.26.0/23` | `81.163.16.0/20` | `adservings.ru` (`81.163.27.195`) |
 | `81.163.28.0/22` | `81.163.16.0/20` | Нет наблюдений |
-| `82.148.12.0/22` | `82.148.12.0/22` | `smi2.ru` (`82.148.14.197`), `smi2.ru` (`82.148.14.205`), `stat.media` (`82.148.14.194`), `stat.media` (`82.148.14.195`), `statmedia.ru` (`82.148.14.194`), `statmedia.ru` (`82.148.14.195`) |
+| `82.148.12.0/22` | `82.148.12.0/22` | `cdnjs.smi2.ru` (`82.148.14.194`), `cdnjs.smi2.ru` (`82.148.14.195`), `smi2.ru` (`82.148.14.197`), `smi2.ru` (`82.148.14.205`), `stat.media` (`82.148.14.194`), `stat.media` (`82.148.14.195`), `statmedia.ru` (`82.148.14.194`), `statmedia.ru` (`82.148.14.195`) |
 | `82.148.16.0/22` | `82.148.16.0/20` | `adservings.ru` (`82.148.18.170`), `adservings.ru` (`82.148.18.75`), `adservings.ru` (`82.148.19.152`) |
 | `82.148.20.0/23` | `82.148.16.0/20` | Нет наблюдений |
 | `82.148.28.0/22` | `82.148.16.0/20` | Нет наблюдений |
@@ -7954,7 +8624,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `82.202.219.0/24` | `82.202.192.0/18` | Нет наблюдений |
 | `82.202.221.0/24` | `82.202.192.0/18` | Нет наблюдений |
 | `82.202.223.0/24` | `82.202.192.0/18` | Нет наблюдений |
-| `82.202.224.0/23` | `82.202.192.0/18` | `statmedia.ru` (`82.202.225.227`), `target.smi2.net` (`82.202.225.229`) |
+| `82.202.224.0/23` | `82.202.192.0/18` | `smi2.net` (`82.202.225.240`), `statmedia.ru` (`82.202.225.227`), `target.smi2.net` (`82.202.225.229`) |
 | `82.202.226.0/24` | `82.202.192.0/18` | Нет наблюдений |
 | `82.202.228.0/24` | `82.202.192.0/18` | Нет наблюдений |
 | `82.202.230.0/24` | `82.202.192.0/18` | Нет наблюдений |
@@ -7970,12 +8640,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `85.119.145.0/24` | `85.119.144.0/21` | Ручной импорт |
 | `85.119.146.0/24` | `85.119.144.0/21` | Ручной импорт |
 | `85.119.149.0/24` | `85.119.144.0/21` | `selectel.ru` (`85.119.149.3`) |
-| `87.242.104.0/21` | `87.242.104.0/21` | `code.moviead55.ru` (`87.242.110.165`), `code.moviead55.ru` (`87.242.110.166`), `code.moviead55.ru` (`87.242.110.167`), `ctx.weborama-tech.ru` (`87.242.109.184`), `wcm-ru.frontend.weborama.fr` (`87.242.104.87`), `wcm-ru.frontend.weborama.fr` (`87.242.104.99`), `wcm-ru.frontend.weborama.fr` (`87.242.111.61`), `wcm.weborama-tech.ru` (`87.242.104.87`), `wcm.weborama-tech.ru` (`87.242.104.99`), `wcm.weborama-tech.ru` (`87.242.111.230`), `wcm.weborama-tech.ru` (`87.242.111.61`) |
+| `87.242.104.0/21` | `87.242.104.0/21` | `code.moviead55.ru` (`87.242.110.165`), `code.moviead55.ru` (`87.242.110.166`), `code.moviead55.ru` (`87.242.110.167`), `ctx.weborama-tech.ru` (`87.242.109.184`), `wcm-ru.frontend.weborama.fr` (`87.242.104.87`), `wcm-ru.frontend.weborama.fr` (`87.242.104.99`), `wcm-ru.frontend.weborama.fr` (`87.242.111.230`), `wcm-ru.frontend.weborama.fr` (`87.242.111.61`), `wcm.weborama-tech.ru` (`87.242.104.87`), `wcm.weborama-tech.ru` (`87.242.104.99`), `wcm.weborama-tech.ru` (`87.242.111.230`), `wcm.weborama-tech.ru` (`87.242.111.61`) |
 | `87.242.104.0/23` | `87.242.104.0/21` | `wcm-ru.frontend.weborama.fr` (`87.242.104.87`), `wcm-ru.frontend.weborama.fr` (`87.242.104.99`), `wcm.weborama-tech.ru` (`87.242.104.87`), `wcm.weborama-tech.ru` (`87.242.104.99`) |
 | `87.242.106.0/23` | `87.242.104.0/21` | Нет наблюдений |
 | `87.242.108.0/23` | `87.242.104.0/21` | `ctx.weborama-tech.ru` (`87.242.109.184`) |
-| `87.242.110.0/23` | `87.242.104.0/21` | `code.moviead55.ru` (`87.242.110.165`), `code.moviead55.ru` (`87.242.110.166`), `code.moviead55.ru` (`87.242.110.167`), `wcm-ru.frontend.weborama.fr` (`87.242.111.61`), `wcm.weborama-tech.ru` (`87.242.111.230`), `wcm.weborama-tech.ru` (`87.242.111.61`) |
-| `88.212.192.0/18` | `88.212.192.0/18` | `ads.betweendigital.com` (`88.212.252.196`), `ads.betweendigital.com` (`88.212.252.197`), `ads.betweendigital.com` (`88.212.252.198`), `ads.betweendigital.com` (`88.212.252.200`), `ads.betweendigital.com` (`88.212.252.201`), `ads.betweendigital.com` (`88.212.252.202`), `ads.betweendigital.com` (`88.212.252.203`), `ads.betweendigital.com` (`88.212.252.204`), `ads.betweendigital.com` (`88.212.252.205`), `ads.betweendigital.com` (`88.212.252.206`), `ads.betweendigital.com` (`88.212.252.207`), `ads.betweendigital.com` (`88.212.252.22`), `ads.betweendigital.com` (`88.212.252.23`), `ads.betweendigital.com` (`88.212.252.24`), `ads.betweendigital.com` (`88.212.252.2`), `ads.gpm-ssp.ru` (`88.212.252.196`), `ads.gpm-ssp.ru` (`88.212.252.197`), `ads.gpm-ssp.ru` (`88.212.252.198`), `ads.gpm-ssp.ru` (`88.212.252.200`), `ads.gpm-ssp.ru` (`88.212.252.201`), `ads.gpm-ssp.ru` (`88.212.252.202`), `ads.gpm-ssp.ru` (`88.212.252.203`), `ads.gpm-ssp.ru` (`88.212.252.204`), `ads.gpm-ssp.ru` (`88.212.252.205`), `ads.gpm-ssp.ru` (`88.212.252.206`), `ads.gpm-ssp.ru` (`88.212.252.207`), `ads.gpm-ssp.ru` (`88.212.252.22`), `ads.gpm-ssp.ru` (`88.212.252.23`), `ads.gpm-ssp.ru` (`88.212.252.24`), `ads.gpm-ssp.ru` (`88.212.252.2`), `content.adriver.ru` (`88.212.240.204`), `js.hostingradio.ru` (`88.212.217.20`), `js.hostingradio.ru` (`88.212.217.28`), `meta.hostingradio.ru` (`88.212.217.20`) |
+| `87.242.110.0/23` | `87.242.104.0/21` | `code.moviead55.ru` (`87.242.110.165`), `code.moviead55.ru` (`87.242.110.166`), `code.moviead55.ru` (`87.242.110.167`), `wcm-ru.frontend.weborama.fr` (`87.242.111.230`), `wcm-ru.frontend.weborama.fr` (`87.242.111.61`), `wcm.weborama-tech.ru` (`87.242.111.230`), `wcm.weborama-tech.ru` (`87.242.111.61`) |
+| `88.212.192.0/18` | `88.212.192.0/18` | `ads.betweendigital.com` (`88.212.252.196`), `ads.betweendigital.com` (`88.212.252.197`), `ads.betweendigital.com` (`88.212.252.198`), `ads.betweendigital.com` (`88.212.252.200`), `ads.betweendigital.com` (`88.212.252.201`), `ads.betweendigital.com` (`88.212.252.202`), `ads.betweendigital.com` (`88.212.252.203`), `ads.betweendigital.com` (`88.212.252.204`), `ads.betweendigital.com` (`88.212.252.205`), `ads.betweendigital.com` (`88.212.252.206`), `ads.betweendigital.com` (`88.212.252.207`), `ads.betweendigital.com` (`88.212.252.22`), `ads.betweendigital.com` (`88.212.252.23`), `ads.betweendigital.com` (`88.212.252.24`), `ads.betweendigital.com` (`88.212.252.2`), `ads.gpm-ssp.ru` (`88.212.252.196`), `ads.gpm-ssp.ru` (`88.212.252.197`), `ads.gpm-ssp.ru` (`88.212.252.198`), `ads.gpm-ssp.ru` (`88.212.252.200`), `ads.gpm-ssp.ru` (`88.212.252.201`), `ads.gpm-ssp.ru` (`88.212.252.202`), `ads.gpm-ssp.ru` (`88.212.252.203`), `ads.gpm-ssp.ru` (`88.212.252.204`), `ads.gpm-ssp.ru` (`88.212.252.205`), `ads.gpm-ssp.ru` (`88.212.252.206`), `ads.gpm-ssp.ru` (`88.212.252.207`), `ads.gpm-ssp.ru` (`88.212.252.22`), `ads.gpm-ssp.ru` (`88.212.252.23`), `ads.gpm-ssp.ru` (`88.212.252.24`), `ads.gpm-ssp.ru` (`88.212.252.2`), `content.adriver.ru` (`88.212.240.204`), `js.hostingradio.ru` (`88.212.217.20`), `js.hostingradio.ru` (`88.212.217.28`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.196`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.197`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.198`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.200`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.201`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.202`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.203`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.204`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.205`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.206`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.207`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.22`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.23`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.24`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.2`), `meta.hostingradio.ru` (`88.212.217.20`) |
 | `88.212.216.0/24` | `88.212.192.0/18` | Нет наблюдений |
 | `88.212.217.0/24` | `88.212.192.0/18` | `js.hostingradio.ru` (`88.212.217.20`), `js.hostingradio.ru` (`88.212.217.28`), `meta.hostingradio.ru` (`88.212.217.20`) |
 | `88.212.218.0/24` | `88.212.192.0/18` | Нет наблюдений |
@@ -8001,7 +8671,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `88.212.249.0/24` | `88.212.192.0/18` | Нет наблюдений |
 | `88.212.250.0/24` | `88.212.192.0/18` | Нет наблюдений |
 | `88.212.251.0/24` | `88.212.192.0/18` | Нет наблюдений |
-| `88.212.252.0/24` | `88.212.192.0/18` | `ads.betweendigital.com` (`88.212.252.196`), `ads.betweendigital.com` (`88.212.252.197`), `ads.betweendigital.com` (`88.212.252.198`), `ads.betweendigital.com` (`88.212.252.200`), `ads.betweendigital.com` (`88.212.252.201`), `ads.betweendigital.com` (`88.212.252.202`), `ads.betweendigital.com` (`88.212.252.203`), `ads.betweendigital.com` (`88.212.252.204`), `ads.betweendigital.com` (`88.212.252.205`), `ads.betweendigital.com` (`88.212.252.206`), `ads.betweendigital.com` (`88.212.252.207`), `ads.betweendigital.com` (`88.212.252.22`), `ads.betweendigital.com` (`88.212.252.23`), `ads.betweendigital.com` (`88.212.252.24`), `ads.betweendigital.com` (`88.212.252.2`), `ads.gpm-ssp.ru` (`88.212.252.196`), `ads.gpm-ssp.ru` (`88.212.252.197`), `ads.gpm-ssp.ru` (`88.212.252.198`), `ads.gpm-ssp.ru` (`88.212.252.200`), `ads.gpm-ssp.ru` (`88.212.252.201`), `ads.gpm-ssp.ru` (`88.212.252.202`), `ads.gpm-ssp.ru` (`88.212.252.203`), `ads.gpm-ssp.ru` (`88.212.252.204`), `ads.gpm-ssp.ru` (`88.212.252.205`), `ads.gpm-ssp.ru` (`88.212.252.206`), `ads.gpm-ssp.ru` (`88.212.252.207`), `ads.gpm-ssp.ru` (`88.212.252.22`), `ads.gpm-ssp.ru` (`88.212.252.23`), `ads.gpm-ssp.ru` (`88.212.252.24`), `ads.gpm-ssp.ru` (`88.212.252.2`) |
+| `88.212.252.0/24` | `88.212.192.0/18` | `ads.betweendigital.com` (`88.212.252.196`), `ads.betweendigital.com` (`88.212.252.197`), `ads.betweendigital.com` (`88.212.252.198`), `ads.betweendigital.com` (`88.212.252.200`), `ads.betweendigital.com` (`88.212.252.201`), `ads.betweendigital.com` (`88.212.252.202`), `ads.betweendigital.com` (`88.212.252.203`), `ads.betweendigital.com` (`88.212.252.204`), `ads.betweendigital.com` (`88.212.252.205`), `ads.betweendigital.com` (`88.212.252.206`), `ads.betweendigital.com` (`88.212.252.207`), `ads.betweendigital.com` (`88.212.252.22`), `ads.betweendigital.com` (`88.212.252.23`), `ads.betweendigital.com` (`88.212.252.24`), `ads.betweendigital.com` (`88.212.252.2`), `ads.gpm-ssp.ru` (`88.212.252.196`), `ads.gpm-ssp.ru` (`88.212.252.197`), `ads.gpm-ssp.ru` (`88.212.252.198`), `ads.gpm-ssp.ru` (`88.212.252.200`), `ads.gpm-ssp.ru` (`88.212.252.201`), `ads.gpm-ssp.ru` (`88.212.252.202`), `ads.gpm-ssp.ru` (`88.212.252.203`), `ads.gpm-ssp.ru` (`88.212.252.204`), `ads.gpm-ssp.ru` (`88.212.252.205`), `ads.gpm-ssp.ru` (`88.212.252.206`), `ads.gpm-ssp.ru` (`88.212.252.207`), `ads.gpm-ssp.ru` (`88.212.252.22`), `ads.gpm-ssp.ru` (`88.212.252.23`), `ads.gpm-ssp.ru` (`88.212.252.24`), `ads.gpm-ssp.ru` (`88.212.252.2`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.196`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.197`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.198`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.200`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.201`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.202`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.203`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.204`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.205`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.206`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.207`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.22`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.23`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.24`), `lbs-ru1.ads.betweendigital.com` (`88.212.252.2`) |
 | `88.212.253.0/24` | `88.212.192.0/18` | Нет наблюдений |
 | `88.212.255.0/24` | `88.212.192.0/18` | Нет наблюдений |
 | `89.248.196.0/23` | `89.248.192.0/20` | Нет наблюдений |
@@ -8093,7 +8763,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `136.234.64.0/20` | `136.234.64.0/19` | Нет наблюдений |
 | `136.234.80.0/21` | `136.234.64.0/19` | `px4.admon.pro` (`136.234.83.173`) |
 | `136.234.88.0/21` | `136.234.64.0/19` | Нет наблюдений |
-| `146.185.192.0/22` | `146.185.192.0/19` | `stat.media` (`146.185.195.94`), `statmedia.ru` (`146.185.195.94`) |
+| `146.185.192.0/22` | `146.185.192.0/19` | `cdnjs.smi2.ru` (`146.185.195.94`), `stat.media` (`146.185.195.94`), `statmedia.ru` (`146.185.195.94`) |
 | `155.212.156.0/22` | `155.212.156.0/22` | `adservings.ru` (`155.212.157.165`) |
 | `155.212.214.0/23` | `155.212.192.0/18` | `cloud.roistat.com` (`155.212.215.198`), `hzdekc.moe.video` (`155.212.215.110`) |
 | `161.104.32.0/19` | `161.104.32.0/19` | `ariadne.aviasales.com` (`161.104.59.254`), `ark.aviasales.com` (`161.104.59.254`), `auth.aviasales.com` (`161.104.59.254`), `aviasales.ru` (`161.104.54.201`), `aviasales.ru` (`161.104.59.254`), `chat-assistant.aviasales.com` (`161.104.59.254`), `configs.aviasales.com` (`161.104.59.254`), `explore-api.aviasales.com` (`161.104.54.201`), `explore-api.aviasales.com` (`161.104.59.254`), `flagr.aviasales.com` (`161.104.54.201`), `flagr.aviasales.com` (`161.104.59.254`), `guestia.aviasales.com` (`161.104.59.254`), `sentry.twiket.com` (`161.104.56.171`), `sp.aviasales.com` (`161.104.59.254`), `sp.aviasales.ru` (`161.104.54.201`), `sp.aviasales.ru` (`161.104.59.254`), `suggest.aviasales.com` (`161.104.54.201`), `suggest.aviasales.com` (`161.104.59.254`), `tickets-api.aviasales.com` (`161.104.54.201`), `tickets-api.aviasales.com` (`161.104.59.254`), `tickets-api.aviasales.ru` (`161.104.54.201`), `tickets-api.aviasales.ru` (`161.104.59.254`), `trap.aviasales.com` (`161.104.59.254`), `www.aviasales.ru` (`161.104.54.201`), `www.aviasales.ru` (`161.104.59.254`) |
@@ -8130,6 +8800,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.175.46.0/23` | `185.175.44.0/22` | `sync.odsp.net` (`185.175.47.166`), `sync.opendsp.ru` (`185.175.47.157`) |
 | `185.209.112.0/22` | `185.209.112.0/22` | `cloud.roistat.com` (`185.209.115.242`) |
 | `188.68.203.0/24` | `188.68.200.0/21` | Нет наблюдений |
+| `193.39.168.0/22` | `193.39.168.0/22` | `po1ohz.moe.video` (`193.39.168.141`) |
 | `212.41.0.0/23` | `212.41.0.0/19` | Нет наблюдений |
 | `212.41.2.0/23` | `212.41.0.0/19` | Нет наблюдений |
 | `212.41.4.0/23` | `212.41.0.0/19` | Нет наблюдений |
@@ -8166,6 +8837,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `193.232.48.0/24` | `193.232.0.0/17` | Ручной импорт |
 
+## AS50473 — Altagen JSC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.191.56.0/22` | `185.191.56.88/32`, `185.191.56.176/32` | Ручное разрешение `torrent` |
+
 ## AS50509 — Transroute.Net
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -8180,6 +8857,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `193.232.105.0/24` | `193.232.0.0/17` | Ручной импорт |
+
+## AS50613 — Advania Ísland ehf (ThorDC)
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `82.221.96.0/19` | `82.221.103.244/32` | Ручное разрешение `torrent` |
 
 ## AS50619 — RAZU.MEDIA LLC
 
@@ -8199,6 +8882,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `5.188.12.0/22` | `5.188.0.0/16` | Ручной импорт |
+| `93.158.208.0/20` | `93.158.213.92/32` | Ручное разрешение `torrent` |
 
 ## AS50677 — SUPEROX LLC
 
@@ -8266,6 +8950,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `178.176.253.0/24` | `178.176.0.0/14` | Нет наблюдений |
 | `178.178.78.0/24` | `178.176.0.0/14` | Нет наблюдений |
 
+## AS51083 — Association Grenode
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `91.216.110.0/24` | `91.216.110.52/32` | Ручное разрешение `torrent` |
+
 ## AS51115 — HLL LLC
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -8275,19 +8965,17 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `132.243.176.0/22` | `132.243.176.0/22` | `clientsapi-cr01-i.pb06e2-resources.com` (`132.243.177.83`), `freessl.tbank.ru` (`132.243.177.54`), `line-cr01-i.pb06e2-resources.com` (`132.243.177.83`), `www.tbank.ru` (`132.243.177.54`) |
 | `132.243.180.0/24` | `132.243.180.0/24` | Входной ASN `AS51115` |
 | `177.122.6.0/24` | `177.122.6.0/24` | Входной ASN `AS51115` |
-| `177.122.26.0/24` | `177.122.26.0/24` | Входной ASN `AS51115` |
-| `177.122.76.0/24` | `177.122.76.0/24` | Входной ASN `AS51115` |
 | `177.122.96.0/24` | `177.122.96.0/24` | Входной ASN `AS51115` |
-| `177.122.192.0/24` | `177.122.192.0/23` | Входной ASN `AS51115` |
-| `177.122.193.0/24` | `177.122.192.0/23` | Входной ASN `AS51115` |
+| `177.122.194.0/24` | `177.122.192.0/22` | Входной ASN `AS51115` |
+| `177.122.225.0/24` | `177.122.225.0/24` | Входной ASN `AS51115` |
 | `178.248.232.0/21` | `178.248.232.0/21` | `1cloud.ru` (`178.248.236.173`), `a.rutube.ru` (`178.248.234.78`), `ac.rutube.ru` (`178.248.234.78`), `af.otthyper.com` (`178.248.238.70`), `api-an.tutu.ru` (`178.248.234.61`), `api.t-j.ru` (`178.248.232.177`), `assets-site.beget.com` (`178.248.234.119`), `auth.1cloud.ru` (`178.248.236.173`), `auth2.bitrix24.net` (`178.248.238.119`), `bdui.tutu.ru` (`178.248.234.61`), `bitrix24.ru` (`178.248.238.120`), `calendar.tutu.ru` (`178.248.234.61`), `car-rent-api.tutu.ru` (`178.248.234.61`), `chat-widget-iframe.tutu.ru` (`178.248.234.61`), `client.taximaxim.ru` (`178.248.233.112`), `dixy.ru` (`178.248.233.46`), `drweb.ru` (`178.248.232.183`), `goya.rutube.ru` (`178.248.234.78`), `gw.timeweb.com` (`178.248.239.157`), `login.mts.ru` (`178.248.238.28`), `main-page.tutu.ru` (`178.248.234.61`), `mts.ru` (`178.248.238.27`), `mws.ru` (`178.248.237.192`), `mymts.ru` (`178.248.238.27`), `ott-mobile.onetwotrip.com` (`178.248.238.70`), `probe.mddc.t-j.ru` (`178.248.232.177`), `rbc.ru` (`178.248.235.46`), `rutube.ru` (`178.248.233.148`), `rutube.sport` (`178.248.237.55`), `segmentation.tutu.ru` (`178.248.234.61`), `selections.tutu.ru` (`178.248.234.61`), `spb.mts.ru` (`178.248.238.27`), `static.mts.ru` (`178.248.238.27`), `suggester-avia.tutu.ru` (`178.248.234.61`), `t-j.ru` (`178.248.232.177`), `taximaxim.ru` (`178.248.237.53`), `timeweb.cloud` (`178.248.239.157`), `tu-tu.ru` (`178.248.234.61`), `tutu.ru` (`178.248.234.61`), `ux.tutu.ru` (`178.248.234.61`), `vkusvill.ru` (`178.248.232.221`), `www.bitrix24.ru` (`178.248.238.120`), `www.drweb.ru` (`178.248.232.183`), `www.onetwotrip.com` (`178.248.238.70`), `www.rbc.ru` (`178.248.235.102`), `www.tutu.ru` (`178.248.234.61`) |
 | `178.248.232.0/23` | `178.248.232.0/21` | `api.t-j.ru` (`178.248.232.177`), `client.taximaxim.ru` (`178.248.233.112`), `dixy.ru` (`178.248.233.46`), `drweb.ru` (`178.248.232.183`), `probe.mddc.t-j.ru` (`178.248.232.177`), `rutube.ru` (`178.248.233.148`), `t-j.ru` (`178.248.232.177`), `vkusvill.ru` (`178.248.232.221`), `www.drweb.ru` (`178.248.232.183`) |
 | `178.248.234.0/23` | `178.248.232.0/21` | `a.rutube.ru` (`178.248.234.78`), `ac.rutube.ru` (`178.248.234.78`), `api-an.tutu.ru` (`178.248.234.61`), `assets-site.beget.com` (`178.248.234.119`), `bdui.tutu.ru` (`178.248.234.61`), `calendar.tutu.ru` (`178.248.234.61`), `car-rent-api.tutu.ru` (`178.248.234.61`), `chat-widget-iframe.tutu.ru` (`178.248.234.61`), `goya.rutube.ru` (`178.248.234.78`), `main-page.tutu.ru` (`178.248.234.61`), `rbc.ru` (`178.248.235.46`), `segmentation.tutu.ru` (`178.248.234.61`), `selections.tutu.ru` (`178.248.234.61`), `suggester-avia.tutu.ru` (`178.248.234.61`), `tu-tu.ru` (`178.248.234.61`), `tutu.ru` (`178.248.234.61`), `ux.tutu.ru` (`178.248.234.61`), `www.rbc.ru` (`178.248.235.102`), `www.tutu.ru` (`178.248.234.61`) |
 | `178.248.236.0/23` | `178.248.232.0/21` | `1cloud.ru` (`178.248.236.173`), `auth.1cloud.ru` (`178.248.236.173`), `mws.ru` (`178.248.237.192`), `rutube.sport` (`178.248.237.55`), `taximaxim.ru` (`178.248.237.53`) |
 | `178.248.237.0/24` | `178.248.232.0/21` | `mws.ru` (`178.248.237.192`), `rutube.sport` (`178.248.237.55`), `taximaxim.ru` (`178.248.237.53`) |
 | `178.248.238.0/23` | `178.248.232.0/21` | `af.otthyper.com` (`178.248.238.70`), `auth2.bitrix24.net` (`178.248.238.119`), `bitrix24.ru` (`178.248.238.120`), `gw.timeweb.com` (`178.248.239.157`), `login.mts.ru` (`178.248.238.28`), `mts.ru` (`178.248.238.27`), `mymts.ru` (`178.248.238.27`), `ott-mobile.onetwotrip.com` (`178.248.238.70`), `spb.mts.ru` (`178.248.238.27`), `static.mts.ru` (`178.248.238.27`), `timeweb.cloud` (`178.248.239.157`), `www.bitrix24.ru` (`178.248.238.120`), `www.onetwotrip.com` (`178.248.238.70`) |
-| `185.65.148.0/22` | `185.65.148.0/22` | `1004587171796542209210.cm.a.mts.ru` (`185.65.149.228`), `1112933341795318685914.cm.a.mts.ru` (`185.65.149.228`), `1174952721796525897434.cm.a.mts.ru` (`185.65.149.228`), `1325848681794439906951.cm.a.mts.ru` (`185.65.149.228`), `1395536151796844531805.cm.a.mts.ru` (`185.65.149.228`), `1416232981794340017831.cm.a.mts.ru` (`185.65.149.228`), `1634606881794868820781.cm.a.mts.ru` (`185.65.149.228`), `1686587501794300151369.cm.a.mts.ru` (`185.65.149.228`), `1725399401795851935866.cm.a.mts.ru` (`185.65.149.228`), `1745121981796141156001.cm.a.mts.ru` (`185.65.149.228`), `1832033451796815064609.cm.a.mts.ru` (`185.65.149.228`), `1899616711796913315014.cm.a.mts.ru` (`185.65.149.228`), `2114022381796815099280.cm.a.mts.ru` (`185.65.149.228`), `2260358961794266483993.cm.a.mts.ru` (`185.65.149.228`), `2261891351795851983858.cm.a.mts.ru` (`185.65.149.228`), `2359741341794393788476.cm.a.mts.ru` (`185.65.149.228`), `2375034671795268234725.cm.a.mts.ru` (`185.65.149.228`), `2399342921794300238215.cm.a.mts.ru` (`185.65.149.228`), `2408852701796542185863.cm.a.mts.ru` (`185.65.149.228`), `2411889351796525869672.cm.a.mts.ru` (`185.65.149.228`), `2415138441794342153836.cm.a.mts.ru` (`185.65.149.228`), `2421602481794551983008.cm.a.mts.ru` (`185.65.149.228`), `2449164981795268266294.cm.a.mts.ru` (`185.65.149.228`), `2472168571794417604394.cm.a.mts.ru` (`185.65.149.228`), `2507129031794377425246.cm.a.mts.ru` (`185.65.149.228`), `2569500681794402591460.cm.a.mts.ru` (`185.65.149.228`), `2728925121796869024537.cm.a.mts.ru` (`185.65.149.228`), `2934199061794266471230.cm.a.mts.ru` (`185.65.149.228`), `2974159131794477850254.cm.a.mts.ru` (`185.65.149.228`), `2992728161796542165556.cm.a.mts.ru` (`185.65.149.228`), `2994809501794439922000.cm.a.mts.ru` (`185.65.149.228`), `3030106911795428878172.cm.a.mts.ru` (`185.65.149.228`), `3036551891794377430378.cm.a.mts.ru` (`185.65.149.228`), `3182419811793495384628.cm.a.mts.ru` (`185.65.149.228`), `3224718761796040202183.cm.a.mts.ru` (`185.65.149.228`), `3298092861795117569484.cm.a.mts.ru` (`185.65.149.228`), `3424740751796349988747.cm.a.mts.ru` (`185.65.149.228`), `3565207081794340010766.cm.a.mts.ru` (`185.65.149.228`), `3576088611795318714248.cm.a.mts.ru` (`185.65.149.228`), `3774413651794467288712.cm.a.mts.ru` (`185.65.149.228`), `3794322691796542199812.cm.a.mts.ru` (`185.65.149.228`), `3802135471794868809583.cm.a.mts.ru` (`185.65.149.228`), `3805300401796525904190.cm.a.mts.ru` (`185.65.149.228`), `3930159131794340027045.cm.a.mts.ru` (`185.65.149.228`), `3954387581796727481030.cm.a.mts.ru` (`185.65.149.228`), `4007390581794417585806.cm.a.mts.ru` (`185.65.149.228`), `4059203031794551988172.cm.a.mts.ru` (`185.65.149.228`), `4129606181794437662354.cm.a.mts.ru` (`185.65.149.228`), `4135084311794335388817.cm.a.mts.ru` (`185.65.149.228`), `4211347531794420125527.cm.a.mts.ru` (`185.65.149.228`), `4212395361795268260616.cm.a.mts.ru` (`185.65.149.228`), `4244596631796040219842.cm.a.mts.ru` (`185.65.149.228`), `4394285141794261891524.cm.a.mts.ru` (`185.65.149.228`), `4494485441795851974568.cm.a.mts.ru` (`185.65.149.228`), `4506426991796868999513.cm.a.mts.ru` (`185.65.149.228`), `4579874311795851955763.cm.a.mts.ru` (`185.65.149.228`), `4580098591796525858917.cm.a.mts.ru` (`185.65.149.228`), `4636494031794306066312.cm.a.mts.ru` (`185.65.149.228`), `4779513731795428857304.cm.a.mts.ru` (`185.65.149.228`), `4796581641796868983020.cm.a.mts.ru` (`185.65.149.228`), `4830143981794300251190.cm.a.mts.ru` (`185.65.149.228`), `4876386651794402572427.cm.a.mts.ru` (`185.65.149.228`), `4943954301796349960518.cm.a.mts.ru` (`185.65.149.228`), `4975811741794393809345.cm.a.mts.ru` (`185.65.149.228`), `5007509551794417610245.cm.a.mts.ru` (`185.65.149.228`), `5089274751794342141239.cm.a.mts.ru` (`185.65.149.228`), `5263165521794467294407.cm.a.mts.ru` (`185.65.149.228`), `5275941411794477869556.cm.a.mts.ru` (`185.65.149.228`), `5281484761796630684096.cm.a.mts.ru` (`185.65.149.228`), `5409217191794335397399.cm.a.mts.ru` (`185.65.149.228`), `5492962541795428889321.cm.a.mts.ru` (`185.65.149.228`), `5582802101794417585826.cm.a.mts.ru` (`185.65.149.228`), `5600074341796040187818.cm.a.mts.ru` (`185.65.149.228`), `5627165641796868975293.cm.a.mts.ru` (`185.65.149.228`), `5638362281795117561408.cm.a.mts.ru` (`185.65.149.228`), `5650439931794446002298.cm.a.mts.ru` (`185.65.149.228`), `5652679491796727443255.cm.a.mts.ru` (`185.65.149.228`), `5681452771795117589406.cm.a.mts.ru` (`185.65.149.228`), `5720191231796815052304.cm.a.mts.ru` (`185.65.149.228`), `5758024601796913263865.cm.a.mts.ru` (`185.65.149.228`), `5774689821795937006544.cm.a.mts.ru` (`185.65.149.228`), `5817185321794261790587.cm.a.mts.ru` (`185.65.149.228`), `5819685921794266382441.cm.a.mts.ru` (`185.65.149.228`), `5882964711793495484340.cm.a.mts.ru` (`185.65.149.228`), `5916233741794420117442.cm.a.mts.ru` (`185.65.149.228`), `6106095491796780547608.cm.a.mts.ru` (`185.65.149.228`), `6116254131796247238626.cm.a.mts.ru` (`185.65.149.228`), `6129678961795428905524.cm.a.mts.ru` (`185.65.149.228`), `6316323181796815080718.cm.a.mts.ru` (`185.65.149.228`), `6340847681794390093975.cm.a.mts.ru` (`185.65.149.228`), `6360949711794477846954.cm.a.mts.ru` (`185.65.149.228`), `6461040561796913277203.cm.a.mts.ru` (`185.65.149.228`), `6468818891796913337706.cm.a.mts.ru` (`185.65.149.228`), `6655435111794306084179.cm.a.mts.ru` (`185.65.149.228`), `6690927101795117599376.cm.a.mts.ru` (`185.65.149.228`), `6790708701793721784494.cm.a.mts.ru` (`185.65.149.228`), `6982539211794400180415.cm.a.mts.ru` (`185.65.149.228`), `7061394141794437684678.cm.a.mts.ru` (`185.65.149.228`), `7154246661794868832229.cm.a.mts.ru` (`185.65.149.228`), `7171557751794467275581.cm.a.mts.ru` (`185.65.149.228`), `7236255771796727458317.cm.a.mts.ru` (`185.65.149.228`), `7244036941796780508242.cm.a.mts.ru` (`185.65.149.228`), `7259796161795115012945.cm.a.mts.ru` (`185.65.149.228`), `7302874391794306076193.cm.a.mts.ru` (`185.65.149.228`), `7331355591796630664658.cm.a.mts.ru` (`185.65.149.228`), `7354481561795268225073.cm.a.mts.ru` (`185.65.149.228`), `7402923461796869043232.cm.a.mts.ru` (`185.65.149.228`), `7457505691796844516647.cm.a.mts.ru` (`185.65.149.228`), `7461648931796247212730.cm.a.mts.ru` (`185.65.149.228`), `7481166371794551964831.cm.a.mts.ru` (`185.65.149.228`), `7511740551795937033248.cm.a.mts.ru` (`185.65.149.228`), `7531503101796630637735.cm.a.mts.ru` (`185.65.149.228`), `7621231031794402596495.cm.a.mts.ru` (`185.65.149.228`), `7706680171795115028004.cm.a.mts.ru` (`185.65.149.228`), `7933857881794477866963.cm.a.mts.ru` (`185.65.149.228`), `7937829981794420137567.cm.a.mts.ru` (`185.65.149.228`), `7951764621795851997367.cm.a.mts.ru` (`185.65.149.228`), `8008582281796247227319.cm.a.mts.ru` (`185.65.149.228`), `8009731741794377404982.cm.a.mts.ru` (`185.65.149.228`), `8013744211796913321234.cm.a.mts.ru` (`185.65.149.228`), `8119075811796869019620.cm.a.mts.ru` (`185.65.149.228`), `8165313691795114995081.cm.a.mts.ru` (`185.65.149.228`), `8173850941794417593033.cm.a.mts.ru` (`185.65.149.228`), `8230726771794400191606.cm.a.mts.ru` (`185.65.149.228`), `8523211921796844554765.cm.a.mts.ru` (`185.65.149.228`), `8554799941796844504452.cm.a.mts.ru` (`185.65.149.228`), `8564347261796868967521.cm.a.mts.ru` (`185.65.149.228`), `8598688961794390072643.cm.a.mts.ru` (`185.65.149.228`), `8731599421795318702216.cm.a.mts.ru` (`185.65.149.228`), `8757176791796780532260.cm.a.mts.ru` (`185.65.149.228`), `8780636781795114984123.cm.a.mts.ru` (`185.65.149.228`), `8992254961794390097914.cm.a.mts.ru` (`185.65.149.228`), `9007942411796350007303.cm.a.mts.ru` (`185.65.149.228`), `9071633211794437681600.cm.a.mts.ru` (`185.65.149.228`), `9160016431796525908854.cm.a.mts.ru` (`185.65.149.228`), `9184320031794335405752.cm.a.mts.ru` (`185.65.149.228`), `9344781931796913260418.cm.a.mts.ru` (`185.65.149.228`), `9360834981794299986160.cm.a.mts.ru` (`185.65.149.228`), `9441314221796630649748.cm.a.mts.ru` (`185.65.149.228`), `9498848311794551970465.cm.a.mts.ru` (`185.65.149.228`), `9501822521794261904662.cm.a.mts.ru` (`185.65.149.228`), `9612877561796727430350.cm.a.mts.ru` (`185.65.149.228`), `9628051621796869071088.cm.a.mts.ru` (`185.65.149.228`), `9774861671796868950145.cm.a.mts.ru` (`185.65.149.228`), `9778144861794868842505.cm.a.mts.ru` (`185.65.149.228`), `9819268601795937025811.cm.a.mts.ru` (`185.65.149.228`), `9847219361794446014709.cm.a.mts.ru` (`185.65.149.228`), `9884912371794342162126.cm.a.mts.ru` (`185.65.149.228`), `9956032541796040245937.cm.a.mts.ru` (`185.65.149.228`), `9986700301796247253633.cm.a.mts.ru` (`185.65.149.228`), `af.otthyper.com` (`185.65.148.238`), `api.a.mts.ru` (`185.65.149.228`), `bdui.tutu.ru` (`185.65.149.53`), `cm.a.mts.ru` (`185.65.149.228`), `dns-shop.ru` (`185.65.148.196`), `dreamjob.ru` (`185.65.148.210`), `id.tutu.ru` (`185.65.149.53`), `m-api.a.mts.ru` (`185.65.149.228`), `serving.a.mts.ru` (`185.65.149.228`), `static.a.mts.ru` (`185.65.149.228`), `tag.a.mts.ru` (`185.65.149.228`), `test.rutube.ru` (`185.65.148.59`), `timeweb.com` (`185.65.148.89`), `vkusnoitochka.ru` (`185.65.148.127`), `vkusnoitochka.ru` (`185.65.149.127`), `www.onetwotrip.com` (`185.65.148.238`) |
-| `185.65.148.0/23` | `185.65.148.0/22` | `1004587171796542209210.cm.a.mts.ru` (`185.65.149.228`), `1112933341795318685914.cm.a.mts.ru` (`185.65.149.228`), `1174952721796525897434.cm.a.mts.ru` (`185.65.149.228`), `1325848681794439906951.cm.a.mts.ru` (`185.65.149.228`), `1395536151796844531805.cm.a.mts.ru` (`185.65.149.228`), `1416232981794340017831.cm.a.mts.ru` (`185.65.149.228`), `1634606881794868820781.cm.a.mts.ru` (`185.65.149.228`), `1686587501794300151369.cm.a.mts.ru` (`185.65.149.228`), `1725399401795851935866.cm.a.mts.ru` (`185.65.149.228`), `1745121981796141156001.cm.a.mts.ru` (`185.65.149.228`), `1832033451796815064609.cm.a.mts.ru` (`185.65.149.228`), `1899616711796913315014.cm.a.mts.ru` (`185.65.149.228`), `2114022381796815099280.cm.a.mts.ru` (`185.65.149.228`), `2260358961794266483993.cm.a.mts.ru` (`185.65.149.228`), `2261891351795851983858.cm.a.mts.ru` (`185.65.149.228`), `2359741341794393788476.cm.a.mts.ru` (`185.65.149.228`), `2375034671795268234725.cm.a.mts.ru` (`185.65.149.228`), `2399342921794300238215.cm.a.mts.ru` (`185.65.149.228`), `2408852701796542185863.cm.a.mts.ru` (`185.65.149.228`), `2411889351796525869672.cm.a.mts.ru` (`185.65.149.228`), `2415138441794342153836.cm.a.mts.ru` (`185.65.149.228`), `2421602481794551983008.cm.a.mts.ru` (`185.65.149.228`), `2449164981795268266294.cm.a.mts.ru` (`185.65.149.228`), `2472168571794417604394.cm.a.mts.ru` (`185.65.149.228`), `2507129031794377425246.cm.a.mts.ru` (`185.65.149.228`), `2569500681794402591460.cm.a.mts.ru` (`185.65.149.228`), `2728925121796869024537.cm.a.mts.ru` (`185.65.149.228`), `2934199061794266471230.cm.a.mts.ru` (`185.65.149.228`), `2974159131794477850254.cm.a.mts.ru` (`185.65.149.228`), `2992728161796542165556.cm.a.mts.ru` (`185.65.149.228`), `2994809501794439922000.cm.a.mts.ru` (`185.65.149.228`), `3030106911795428878172.cm.a.mts.ru` (`185.65.149.228`), `3036551891794377430378.cm.a.mts.ru` (`185.65.149.228`), `3182419811793495384628.cm.a.mts.ru` (`185.65.149.228`), `3224718761796040202183.cm.a.mts.ru` (`185.65.149.228`), `3298092861795117569484.cm.a.mts.ru` (`185.65.149.228`), `3424740751796349988747.cm.a.mts.ru` (`185.65.149.228`), `3565207081794340010766.cm.a.mts.ru` (`185.65.149.228`), `3576088611795318714248.cm.a.mts.ru` (`185.65.149.228`), `3774413651794467288712.cm.a.mts.ru` (`185.65.149.228`), `3794322691796542199812.cm.a.mts.ru` (`185.65.149.228`), `3802135471794868809583.cm.a.mts.ru` (`185.65.149.228`), `3805300401796525904190.cm.a.mts.ru` (`185.65.149.228`), `3930159131794340027045.cm.a.mts.ru` (`185.65.149.228`), `3954387581796727481030.cm.a.mts.ru` (`185.65.149.228`), `4007390581794417585806.cm.a.mts.ru` (`185.65.149.228`), `4059203031794551988172.cm.a.mts.ru` (`185.65.149.228`), `4129606181794437662354.cm.a.mts.ru` (`185.65.149.228`), `4135084311794335388817.cm.a.mts.ru` (`185.65.149.228`), `4211347531794420125527.cm.a.mts.ru` (`185.65.149.228`), `4212395361795268260616.cm.a.mts.ru` (`185.65.149.228`), `4244596631796040219842.cm.a.mts.ru` (`185.65.149.228`), `4394285141794261891524.cm.a.mts.ru` (`185.65.149.228`), `4494485441795851974568.cm.a.mts.ru` (`185.65.149.228`), `4506426991796868999513.cm.a.mts.ru` (`185.65.149.228`), `4579874311795851955763.cm.a.mts.ru` (`185.65.149.228`), `4580098591796525858917.cm.a.mts.ru` (`185.65.149.228`), `4636494031794306066312.cm.a.mts.ru` (`185.65.149.228`), `4779513731795428857304.cm.a.mts.ru` (`185.65.149.228`), `4796581641796868983020.cm.a.mts.ru` (`185.65.149.228`), `4830143981794300251190.cm.a.mts.ru` (`185.65.149.228`), `4876386651794402572427.cm.a.mts.ru` (`185.65.149.228`), `4943954301796349960518.cm.a.mts.ru` (`185.65.149.228`), `4975811741794393809345.cm.a.mts.ru` (`185.65.149.228`), `5007509551794417610245.cm.a.mts.ru` (`185.65.149.228`), `5089274751794342141239.cm.a.mts.ru` (`185.65.149.228`), `5263165521794467294407.cm.a.mts.ru` (`185.65.149.228`), `5275941411794477869556.cm.a.mts.ru` (`185.65.149.228`), `5281484761796630684096.cm.a.mts.ru` (`185.65.149.228`), `5409217191794335397399.cm.a.mts.ru` (`185.65.149.228`), `5492962541795428889321.cm.a.mts.ru` (`185.65.149.228`), `5582802101794417585826.cm.a.mts.ru` (`185.65.149.228`), `5600074341796040187818.cm.a.mts.ru` (`185.65.149.228`), `5627165641796868975293.cm.a.mts.ru` (`185.65.149.228`), `5638362281795117561408.cm.a.mts.ru` (`185.65.149.228`), `5650439931794446002298.cm.a.mts.ru` (`185.65.149.228`), `5652679491796727443255.cm.a.mts.ru` (`185.65.149.228`), `5681452771795117589406.cm.a.mts.ru` (`185.65.149.228`), `5720191231796815052304.cm.a.mts.ru` (`185.65.149.228`), `5758024601796913263865.cm.a.mts.ru` (`185.65.149.228`), `5774689821795937006544.cm.a.mts.ru` (`185.65.149.228`), `5817185321794261790587.cm.a.mts.ru` (`185.65.149.228`), `5819685921794266382441.cm.a.mts.ru` (`185.65.149.228`), `5882964711793495484340.cm.a.mts.ru` (`185.65.149.228`), `5916233741794420117442.cm.a.mts.ru` (`185.65.149.228`), `6106095491796780547608.cm.a.mts.ru` (`185.65.149.228`), `6116254131796247238626.cm.a.mts.ru` (`185.65.149.228`), `6129678961795428905524.cm.a.mts.ru` (`185.65.149.228`), `6316323181796815080718.cm.a.mts.ru` (`185.65.149.228`), `6340847681794390093975.cm.a.mts.ru` (`185.65.149.228`), `6360949711794477846954.cm.a.mts.ru` (`185.65.149.228`), `6461040561796913277203.cm.a.mts.ru` (`185.65.149.228`), `6468818891796913337706.cm.a.mts.ru` (`185.65.149.228`), `6655435111794306084179.cm.a.mts.ru` (`185.65.149.228`), `6690927101795117599376.cm.a.mts.ru` (`185.65.149.228`), `6790708701793721784494.cm.a.mts.ru` (`185.65.149.228`), `6982539211794400180415.cm.a.mts.ru` (`185.65.149.228`), `7061394141794437684678.cm.a.mts.ru` (`185.65.149.228`), `7154246661794868832229.cm.a.mts.ru` (`185.65.149.228`), `7171557751794467275581.cm.a.mts.ru` (`185.65.149.228`), `7236255771796727458317.cm.a.mts.ru` (`185.65.149.228`), `7244036941796780508242.cm.a.mts.ru` (`185.65.149.228`), `7259796161795115012945.cm.a.mts.ru` (`185.65.149.228`), `7302874391794306076193.cm.a.mts.ru` (`185.65.149.228`), `7331355591796630664658.cm.a.mts.ru` (`185.65.149.228`), `7354481561795268225073.cm.a.mts.ru` (`185.65.149.228`), `7402923461796869043232.cm.a.mts.ru` (`185.65.149.228`), `7457505691796844516647.cm.a.mts.ru` (`185.65.149.228`), `7461648931796247212730.cm.a.mts.ru` (`185.65.149.228`), `7481166371794551964831.cm.a.mts.ru` (`185.65.149.228`), `7511740551795937033248.cm.a.mts.ru` (`185.65.149.228`), `7531503101796630637735.cm.a.mts.ru` (`185.65.149.228`), `7621231031794402596495.cm.a.mts.ru` (`185.65.149.228`), `7706680171795115028004.cm.a.mts.ru` (`185.65.149.228`), `7933857881794477866963.cm.a.mts.ru` (`185.65.149.228`), `7937829981794420137567.cm.a.mts.ru` (`185.65.149.228`), `7951764621795851997367.cm.a.mts.ru` (`185.65.149.228`), `8008582281796247227319.cm.a.mts.ru` (`185.65.149.228`), `8009731741794377404982.cm.a.mts.ru` (`185.65.149.228`), `8013744211796913321234.cm.a.mts.ru` (`185.65.149.228`), `8119075811796869019620.cm.a.mts.ru` (`185.65.149.228`), `8165313691795114995081.cm.a.mts.ru` (`185.65.149.228`), `8173850941794417593033.cm.a.mts.ru` (`185.65.149.228`), `8230726771794400191606.cm.a.mts.ru` (`185.65.149.228`), `8523211921796844554765.cm.a.mts.ru` (`185.65.149.228`), `8554799941796844504452.cm.a.mts.ru` (`185.65.149.228`), `8564347261796868967521.cm.a.mts.ru` (`185.65.149.228`), `8598688961794390072643.cm.a.mts.ru` (`185.65.149.228`), `8731599421795318702216.cm.a.mts.ru` (`185.65.149.228`), `8757176791796780532260.cm.a.mts.ru` (`185.65.149.228`), `8780636781795114984123.cm.a.mts.ru` (`185.65.149.228`), `8992254961794390097914.cm.a.mts.ru` (`185.65.149.228`), `9007942411796350007303.cm.a.mts.ru` (`185.65.149.228`), `9071633211794437681600.cm.a.mts.ru` (`185.65.149.228`), `9160016431796525908854.cm.a.mts.ru` (`185.65.149.228`), `9184320031794335405752.cm.a.mts.ru` (`185.65.149.228`), `9344781931796913260418.cm.a.mts.ru` (`185.65.149.228`), `9360834981794299986160.cm.a.mts.ru` (`185.65.149.228`), `9441314221796630649748.cm.a.mts.ru` (`185.65.149.228`), `9498848311794551970465.cm.a.mts.ru` (`185.65.149.228`), `9501822521794261904662.cm.a.mts.ru` (`185.65.149.228`), `9612877561796727430350.cm.a.mts.ru` (`185.65.149.228`), `9628051621796869071088.cm.a.mts.ru` (`185.65.149.228`), `9774861671796868950145.cm.a.mts.ru` (`185.65.149.228`), `9778144861794868842505.cm.a.mts.ru` (`185.65.149.228`), `9819268601795937025811.cm.a.mts.ru` (`185.65.149.228`), `9847219361794446014709.cm.a.mts.ru` (`185.65.149.228`), `9884912371794342162126.cm.a.mts.ru` (`185.65.149.228`), `9956032541796040245937.cm.a.mts.ru` (`185.65.149.228`), `9986700301796247253633.cm.a.mts.ru` (`185.65.149.228`), `af.otthyper.com` (`185.65.148.238`), `api.a.mts.ru` (`185.65.149.228`), `bdui.tutu.ru` (`185.65.149.53`), `cm.a.mts.ru` (`185.65.149.228`), `dns-shop.ru` (`185.65.148.196`), `dreamjob.ru` (`185.65.148.210`), `id.tutu.ru` (`185.65.149.53`), `m-api.a.mts.ru` (`185.65.149.228`), `serving.a.mts.ru` (`185.65.149.228`), `static.a.mts.ru` (`185.65.149.228`), `tag.a.mts.ru` (`185.65.149.228`), `test.rutube.ru` (`185.65.148.59`), `timeweb.com` (`185.65.148.89`), `vkusnoitochka.ru` (`185.65.148.127`), `vkusnoitochka.ru` (`185.65.149.127`), `www.onetwotrip.com` (`185.65.148.238`) |
+| `185.65.148.0/22` | `185.65.148.0/22` | `1004587171796542209210.cm.a.mts.ru` (`185.65.149.228`), `1037897731797002114849.cm.a.mts.ru` (`185.65.149.228`), `1112933341795318685914.cm.a.mts.ru` (`185.65.149.228`), `1117523681796948209945.cm.a.mts.ru` (`185.65.149.228`), `1174952721796525897434.cm.a.mts.ru` (`185.65.149.228`), `1325848681794439906951.cm.a.mts.ru` (`185.65.149.228`), `1395536151796844531805.cm.a.mts.ru` (`185.65.149.228`), `1416232981794340017831.cm.a.mts.ru` (`185.65.149.228`), `1634606881794868820781.cm.a.mts.ru` (`185.65.149.228`), `1686587501794300151369.cm.a.mts.ru` (`185.65.149.228`), `1725399401795851935866.cm.a.mts.ru` (`185.65.149.228`), `1745121981796141156001.cm.a.mts.ru` (`185.65.149.228`), `1832033451796815064609.cm.a.mts.ru` (`185.65.149.228`), `1899616711796913315014.cm.a.mts.ru` (`185.65.149.228`), `2114022381796815099280.cm.a.mts.ru` (`185.65.149.228`), `2260358961794266483993.cm.a.mts.ru` (`185.65.149.228`), `2261891351795851983858.cm.a.mts.ru` (`185.65.149.228`), `2359741341794393788476.cm.a.mts.ru` (`185.65.149.228`), `2375034671795268234725.cm.a.mts.ru` (`185.65.149.228`), `2399342921794300238215.cm.a.mts.ru` (`185.65.149.228`), `2408852701796542185863.cm.a.mts.ru` (`185.65.149.228`), `2411889351796525869672.cm.a.mts.ru` (`185.65.149.228`), `2415138441794342153836.cm.a.mts.ru` (`185.65.149.228`), `2421602481794551983008.cm.a.mts.ru` (`185.65.149.228`), `2449164981795268266294.cm.a.mts.ru` (`185.65.149.228`), `2472168571794417604394.cm.a.mts.ru` (`185.65.149.228`), `2507129031794377425246.cm.a.mts.ru` (`185.65.149.228`), `2569500681794402591460.cm.a.mts.ru` (`185.65.149.228`), `2728925121796869024537.cm.a.mts.ru` (`185.65.149.228`), `2913089581796948189047.cm.a.mts.ru` (`185.65.149.228`), `2934199061794266471230.cm.a.mts.ru` (`185.65.149.228`), `2974159131794477850254.cm.a.mts.ru` (`185.65.149.228`), `2992728161796542165556.cm.a.mts.ru` (`185.65.149.228`), `2994809501794439922000.cm.a.mts.ru` (`185.65.149.228`), `3030106911795428878172.cm.a.mts.ru` (`185.65.149.228`), `3036551891794377430378.cm.a.mts.ru` (`185.65.149.228`), `3182419811793495384628.cm.a.mts.ru` (`185.65.149.228`), `3224718761796040202183.cm.a.mts.ru` (`185.65.149.228`), `3298092861795117569484.cm.a.mts.ru` (`185.65.149.228`), `3424740751796349988747.cm.a.mts.ru` (`185.65.149.228`), `3565207081794340010766.cm.a.mts.ru` (`185.65.149.228`), `3576088611795318714248.cm.a.mts.ru` (`185.65.149.228`), `3709786911796948447166.cm.a.mts.ru` (`185.65.149.228`), `3774413651794467288712.cm.a.mts.ru` (`185.65.149.228`), `3794322691796542199812.cm.a.mts.ru` (`185.65.149.228`), `3802135471794868809583.cm.a.mts.ru` (`185.65.149.228`), `3805300401796525904190.cm.a.mts.ru` (`185.65.149.228`), `3930159131794340027045.cm.a.mts.ru` (`185.65.149.228`), `3954387581796727481030.cm.a.mts.ru` (`185.65.149.228`), `4007390581794417585806.cm.a.mts.ru` (`185.65.149.228`), `4059203031794551988172.cm.a.mts.ru` (`185.65.149.228`), `4129606181794437662354.cm.a.mts.ru` (`185.65.149.228`), `4135084311794335388817.cm.a.mts.ru` (`185.65.149.228`), `4211347531794420125527.cm.a.mts.ru` (`185.65.149.228`), `4212395361795268260616.cm.a.mts.ru` (`185.65.149.228`), `4244596631796040219842.cm.a.mts.ru` (`185.65.149.228`), `4394285141794261891524.cm.a.mts.ru` (`185.65.149.228`), `4494485441795851974568.cm.a.mts.ru` (`185.65.149.228`), `4506426991796868999513.cm.a.mts.ru` (`185.65.149.228`), `4579874311795851955763.cm.a.mts.ru` (`185.65.149.228`), `4580098591796525858917.cm.a.mts.ru` (`185.65.149.228`), `4636494031794306066312.cm.a.mts.ru` (`185.65.149.228`), `4778914361796948451904.cm.a.mts.ru` (`185.65.149.228`), `4779513731795428857304.cm.a.mts.ru` (`185.65.149.228`), `4796581641796868983020.cm.a.mts.ru` (`185.65.149.228`), `4830143981794300251190.cm.a.mts.ru` (`185.65.149.228`), `4876386651794402572427.cm.a.mts.ru` (`185.65.149.228`), `4943954301796349960518.cm.a.mts.ru` (`185.65.149.228`), `4975811741794393809345.cm.a.mts.ru` (`185.65.149.228`), `5007509551794417610245.cm.a.mts.ru` (`185.65.149.228`), `5089274751794342141239.cm.a.mts.ru` (`185.65.149.228`), `5176130401797002058654.cm.a.mts.ru` (`185.65.149.228`), `5263165521794467294407.cm.a.mts.ru` (`185.65.149.228`), `5275941411794477869556.cm.a.mts.ru` (`185.65.149.228`), `5281484761796630684096.cm.a.mts.ru` (`185.65.149.228`), `5409217191794335397399.cm.a.mts.ru` (`185.65.149.228`), `5492962541795428889321.cm.a.mts.ru` (`185.65.149.228`), `5582802101794417585826.cm.a.mts.ru` (`185.65.149.228`), `5600074341796040187818.cm.a.mts.ru` (`185.65.149.228`), `5627165641796868975293.cm.a.mts.ru` (`185.65.149.228`), `5638362281795117561408.cm.a.mts.ru` (`185.65.149.228`), `5650439931794446002298.cm.a.mts.ru` (`185.65.149.228`), `5652679491796727443255.cm.a.mts.ru` (`185.65.149.228`), `5681452771795117589406.cm.a.mts.ru` (`185.65.149.228`), `5720191231796815052304.cm.a.mts.ru` (`185.65.149.228`), `5758024601796913263865.cm.a.mts.ru` (`185.65.149.228`), `5774689821795937006544.cm.a.mts.ru` (`185.65.149.228`), `5817185321794261790587.cm.a.mts.ru` (`185.65.149.228`), `5819685921794266382441.cm.a.mts.ru` (`185.65.149.228`), `5882964711793495484340.cm.a.mts.ru` (`185.65.149.228`), `5916233741794420117442.cm.a.mts.ru` (`185.65.149.228`), `6106095491796780547608.cm.a.mts.ru` (`185.65.149.228`), `6116254131796247238626.cm.a.mts.ru` (`185.65.149.228`), `6129678961795428905524.cm.a.mts.ru` (`185.65.149.228`), `6316323181796815080718.cm.a.mts.ru` (`185.65.149.228`), `6340847681794390093975.cm.a.mts.ru` (`185.65.149.228`), `6360949711794477846954.cm.a.mts.ru` (`185.65.149.228`), `6461040561796913277203.cm.a.mts.ru` (`185.65.149.228`), `6468818891796913337706.cm.a.mts.ru` (`185.65.149.228`), `6655435111794306084179.cm.a.mts.ru` (`185.65.149.228`), `6690927101795117599376.cm.a.mts.ru` (`185.65.149.228`), `6790708701793721784494.cm.a.mts.ru` (`185.65.149.228`), `6982539211794400180415.cm.a.mts.ru` (`185.65.149.228`), `7061394141794437684678.cm.a.mts.ru` (`185.65.149.228`), `7154246661794868832229.cm.a.mts.ru` (`185.65.149.228`), `7171557751794467275581.cm.a.mts.ru` (`185.65.149.228`), `7236255771796727458317.cm.a.mts.ru` (`185.65.149.228`), `7244036941796780508242.cm.a.mts.ru` (`185.65.149.228`), `7259796161795115012945.cm.a.mts.ru` (`185.65.149.228`), `7302874391794306076193.cm.a.mts.ru` (`185.65.149.228`), `7331355591796630664658.cm.a.mts.ru` (`185.65.149.228`), `7354481561795268225073.cm.a.mts.ru` (`185.65.149.228`), `7402923461796869043232.cm.a.mts.ru` (`185.65.149.228`), `7457505691796844516647.cm.a.mts.ru` (`185.65.149.228`), `7461648931796247212730.cm.a.mts.ru` (`185.65.149.228`), `7481166371794551964831.cm.a.mts.ru` (`185.65.149.228`), `7511740551795937033248.cm.a.mts.ru` (`185.65.149.228`), `7531503101796630637735.cm.a.mts.ru` (`185.65.149.228`), `7621231031794402596495.cm.a.mts.ru` (`185.65.149.228`), `7706680171795115028004.cm.a.mts.ru` (`185.65.149.228`), `7933857881794477866963.cm.a.mts.ru` (`185.65.149.228`), `7937829981794420137567.cm.a.mts.ru` (`185.65.149.228`), `7951764621795851997367.cm.a.mts.ru` (`185.65.149.228`), `8008582281796247227319.cm.a.mts.ru` (`185.65.149.228`), `8009731741794377404982.cm.a.mts.ru` (`185.65.149.228`), `8013744211796913321234.cm.a.mts.ru` (`185.65.149.228`), `8119075811796869019620.cm.a.mts.ru` (`185.65.149.228`), `8165313691795114995081.cm.a.mts.ru` (`185.65.149.228`), `8165519101796948419826.cm.a.mts.ru` (`185.65.149.228`), `8173850941794417593033.cm.a.mts.ru` (`185.65.149.228`), `8230726771794400191606.cm.a.mts.ru` (`185.65.149.228`), `8330596381797002059675.cm.a.mts.ru` (`185.65.149.228`), `8523211921796844554765.cm.a.mts.ru` (`185.65.149.228`), `8554799941796844504452.cm.a.mts.ru` (`185.65.149.228`), `8564347261796868967521.cm.a.mts.ru` (`185.65.149.228`), `8598688961794390072643.cm.a.mts.ru` (`185.65.149.228`), `8731599421795318702216.cm.a.mts.ru` (`185.65.149.228`), `8757176791796780532260.cm.a.mts.ru` (`185.65.149.228`), `8780636781795114984123.cm.a.mts.ru` (`185.65.149.228`), `8962812511796948398961.cm.a.mts.ru` (`185.65.149.228`), `8992254961794390097914.cm.a.mts.ru` (`185.65.149.228`), `9007942411796350007303.cm.a.mts.ru` (`185.65.149.228`), `9071633211794437681600.cm.a.mts.ru` (`185.65.149.228`), `9160016431796525908854.cm.a.mts.ru` (`185.65.149.228`), `9184320031794335405752.cm.a.mts.ru` (`185.65.149.228`), `9344781931796913260418.cm.a.mts.ru` (`185.65.149.228`), `9360834981794299986160.cm.a.mts.ru` (`185.65.149.228`), `9441314221796630649748.cm.a.mts.ru` (`185.65.149.228`), `9498848311794551970465.cm.a.mts.ru` (`185.65.149.228`), `9501822521794261904662.cm.a.mts.ru` (`185.65.149.228`), `9612877561796727430350.cm.a.mts.ru` (`185.65.149.228`), `9628051621796869071088.cm.a.mts.ru` (`185.65.149.228`), `9731085111796948190685.cm.a.mts.ru` (`185.65.149.228`), `9774861671796868950145.cm.a.mts.ru` (`185.65.149.228`), `9778144861794868842505.cm.a.mts.ru` (`185.65.149.228`), `9819268601795937025811.cm.a.mts.ru` (`185.65.149.228`), `9847219361794446014709.cm.a.mts.ru` (`185.65.149.228`), `9879525861796948176792.cm.a.mts.ru` (`185.65.149.228`), `9884912371794342162126.cm.a.mts.ru` (`185.65.149.228`), `9956032541796040245937.cm.a.mts.ru` (`185.65.149.228`), `9986700301796247253633.cm.a.mts.ru` (`185.65.149.228`), `af.otthyper.com` (`185.65.148.238`), `api.a.mts.ru` (`185.65.149.228`), `bdui.tutu.ru` (`185.65.149.53`), `cm.a.mts.ru` (`185.65.149.228`), `dns-shop.ru` (`185.65.148.196`), `dreamjob.ru` (`185.65.148.210`), `id.tutu.ru` (`185.65.149.53`), `m-api.a.mts.ru` (`185.65.149.228`), `serving.a.mts.ru` (`185.65.149.228`), `static.a.mts.ru` (`185.65.149.228`), `tag.a.mts.ru` (`185.65.149.228`), `test.rutube.ru` (`185.65.148.59`), `timeweb.com` (`185.65.148.89`), `vkusnoitochka.ru` (`185.65.148.127`), `vkusnoitochka.ru` (`185.65.149.127`), `www.onetwotrip.com` (`185.65.148.238`) |
+| `185.65.148.0/23` | `185.65.148.0/22` | `1004587171796542209210.cm.a.mts.ru` (`185.65.149.228`), `1037897731797002114849.cm.a.mts.ru` (`185.65.149.228`), `1112933341795318685914.cm.a.mts.ru` (`185.65.149.228`), `1117523681796948209945.cm.a.mts.ru` (`185.65.149.228`), `1174952721796525897434.cm.a.mts.ru` (`185.65.149.228`), `1325848681794439906951.cm.a.mts.ru` (`185.65.149.228`), `1395536151796844531805.cm.a.mts.ru` (`185.65.149.228`), `1416232981794340017831.cm.a.mts.ru` (`185.65.149.228`), `1634606881794868820781.cm.a.mts.ru` (`185.65.149.228`), `1686587501794300151369.cm.a.mts.ru` (`185.65.149.228`), `1725399401795851935866.cm.a.mts.ru` (`185.65.149.228`), `1745121981796141156001.cm.a.mts.ru` (`185.65.149.228`), `1832033451796815064609.cm.a.mts.ru` (`185.65.149.228`), `1899616711796913315014.cm.a.mts.ru` (`185.65.149.228`), `2114022381796815099280.cm.a.mts.ru` (`185.65.149.228`), `2260358961794266483993.cm.a.mts.ru` (`185.65.149.228`), `2261891351795851983858.cm.a.mts.ru` (`185.65.149.228`), `2359741341794393788476.cm.a.mts.ru` (`185.65.149.228`), `2375034671795268234725.cm.a.mts.ru` (`185.65.149.228`), `2399342921794300238215.cm.a.mts.ru` (`185.65.149.228`), `2408852701796542185863.cm.a.mts.ru` (`185.65.149.228`), `2411889351796525869672.cm.a.mts.ru` (`185.65.149.228`), `2415138441794342153836.cm.a.mts.ru` (`185.65.149.228`), `2421602481794551983008.cm.a.mts.ru` (`185.65.149.228`), `2449164981795268266294.cm.a.mts.ru` (`185.65.149.228`), `2472168571794417604394.cm.a.mts.ru` (`185.65.149.228`), `2507129031794377425246.cm.a.mts.ru` (`185.65.149.228`), `2569500681794402591460.cm.a.mts.ru` (`185.65.149.228`), `2728925121796869024537.cm.a.mts.ru` (`185.65.149.228`), `2913089581796948189047.cm.a.mts.ru` (`185.65.149.228`), `2934199061794266471230.cm.a.mts.ru` (`185.65.149.228`), `2974159131794477850254.cm.a.mts.ru` (`185.65.149.228`), `2992728161796542165556.cm.a.mts.ru` (`185.65.149.228`), `2994809501794439922000.cm.a.mts.ru` (`185.65.149.228`), `3030106911795428878172.cm.a.mts.ru` (`185.65.149.228`), `3036551891794377430378.cm.a.mts.ru` (`185.65.149.228`), `3182419811793495384628.cm.a.mts.ru` (`185.65.149.228`), `3224718761796040202183.cm.a.mts.ru` (`185.65.149.228`), `3298092861795117569484.cm.a.mts.ru` (`185.65.149.228`), `3424740751796349988747.cm.a.mts.ru` (`185.65.149.228`), `3565207081794340010766.cm.a.mts.ru` (`185.65.149.228`), `3576088611795318714248.cm.a.mts.ru` (`185.65.149.228`), `3709786911796948447166.cm.a.mts.ru` (`185.65.149.228`), `3774413651794467288712.cm.a.mts.ru` (`185.65.149.228`), `3794322691796542199812.cm.a.mts.ru` (`185.65.149.228`), `3802135471794868809583.cm.a.mts.ru` (`185.65.149.228`), `3805300401796525904190.cm.a.mts.ru` (`185.65.149.228`), `3930159131794340027045.cm.a.mts.ru` (`185.65.149.228`), `3954387581796727481030.cm.a.mts.ru` (`185.65.149.228`), `4007390581794417585806.cm.a.mts.ru` (`185.65.149.228`), `4059203031794551988172.cm.a.mts.ru` (`185.65.149.228`), `4129606181794437662354.cm.a.mts.ru` (`185.65.149.228`), `4135084311794335388817.cm.a.mts.ru` (`185.65.149.228`), `4211347531794420125527.cm.a.mts.ru` (`185.65.149.228`), `4212395361795268260616.cm.a.mts.ru` (`185.65.149.228`), `4244596631796040219842.cm.a.mts.ru` (`185.65.149.228`), `4394285141794261891524.cm.a.mts.ru` (`185.65.149.228`), `4494485441795851974568.cm.a.mts.ru` (`185.65.149.228`), `4506426991796868999513.cm.a.mts.ru` (`185.65.149.228`), `4579874311795851955763.cm.a.mts.ru` (`185.65.149.228`), `4580098591796525858917.cm.a.mts.ru` (`185.65.149.228`), `4636494031794306066312.cm.a.mts.ru` (`185.65.149.228`), `4778914361796948451904.cm.a.mts.ru` (`185.65.149.228`), `4779513731795428857304.cm.a.mts.ru` (`185.65.149.228`), `4796581641796868983020.cm.a.mts.ru` (`185.65.149.228`), `4830143981794300251190.cm.a.mts.ru` (`185.65.149.228`), `4876386651794402572427.cm.a.mts.ru` (`185.65.149.228`), `4943954301796349960518.cm.a.mts.ru` (`185.65.149.228`), `4975811741794393809345.cm.a.mts.ru` (`185.65.149.228`), `5007509551794417610245.cm.a.mts.ru` (`185.65.149.228`), `5089274751794342141239.cm.a.mts.ru` (`185.65.149.228`), `5176130401797002058654.cm.a.mts.ru` (`185.65.149.228`), `5263165521794467294407.cm.a.mts.ru` (`185.65.149.228`), `5275941411794477869556.cm.a.mts.ru` (`185.65.149.228`), `5281484761796630684096.cm.a.mts.ru` (`185.65.149.228`), `5409217191794335397399.cm.a.mts.ru` (`185.65.149.228`), `5492962541795428889321.cm.a.mts.ru` (`185.65.149.228`), `5582802101794417585826.cm.a.mts.ru` (`185.65.149.228`), `5600074341796040187818.cm.a.mts.ru` (`185.65.149.228`), `5627165641796868975293.cm.a.mts.ru` (`185.65.149.228`), `5638362281795117561408.cm.a.mts.ru` (`185.65.149.228`), `5650439931794446002298.cm.a.mts.ru` (`185.65.149.228`), `5652679491796727443255.cm.a.mts.ru` (`185.65.149.228`), `5681452771795117589406.cm.a.mts.ru` (`185.65.149.228`), `5720191231796815052304.cm.a.mts.ru` (`185.65.149.228`), `5758024601796913263865.cm.a.mts.ru` (`185.65.149.228`), `5774689821795937006544.cm.a.mts.ru` (`185.65.149.228`), `5817185321794261790587.cm.a.mts.ru` (`185.65.149.228`), `5819685921794266382441.cm.a.mts.ru` (`185.65.149.228`), `5882964711793495484340.cm.a.mts.ru` (`185.65.149.228`), `5916233741794420117442.cm.a.mts.ru` (`185.65.149.228`), `6106095491796780547608.cm.a.mts.ru` (`185.65.149.228`), `6116254131796247238626.cm.a.mts.ru` (`185.65.149.228`), `6129678961795428905524.cm.a.mts.ru` (`185.65.149.228`), `6316323181796815080718.cm.a.mts.ru` (`185.65.149.228`), `6340847681794390093975.cm.a.mts.ru` (`185.65.149.228`), `6360949711794477846954.cm.a.mts.ru` (`185.65.149.228`), `6461040561796913277203.cm.a.mts.ru` (`185.65.149.228`), `6468818891796913337706.cm.a.mts.ru` (`185.65.149.228`), `6655435111794306084179.cm.a.mts.ru` (`185.65.149.228`), `6690927101795117599376.cm.a.mts.ru` (`185.65.149.228`), `6790708701793721784494.cm.a.mts.ru` (`185.65.149.228`), `6982539211794400180415.cm.a.mts.ru` (`185.65.149.228`), `7061394141794437684678.cm.a.mts.ru` (`185.65.149.228`), `7154246661794868832229.cm.a.mts.ru` (`185.65.149.228`), `7171557751794467275581.cm.a.mts.ru` (`185.65.149.228`), `7236255771796727458317.cm.a.mts.ru` (`185.65.149.228`), `7244036941796780508242.cm.a.mts.ru` (`185.65.149.228`), `7259796161795115012945.cm.a.mts.ru` (`185.65.149.228`), `7302874391794306076193.cm.a.mts.ru` (`185.65.149.228`), `7331355591796630664658.cm.a.mts.ru` (`185.65.149.228`), `7354481561795268225073.cm.a.mts.ru` (`185.65.149.228`), `7402923461796869043232.cm.a.mts.ru` (`185.65.149.228`), `7457505691796844516647.cm.a.mts.ru` (`185.65.149.228`), `7461648931796247212730.cm.a.mts.ru` (`185.65.149.228`), `7481166371794551964831.cm.a.mts.ru` (`185.65.149.228`), `7511740551795937033248.cm.a.mts.ru` (`185.65.149.228`), `7531503101796630637735.cm.a.mts.ru` (`185.65.149.228`), `7621231031794402596495.cm.a.mts.ru` (`185.65.149.228`), `7706680171795115028004.cm.a.mts.ru` (`185.65.149.228`), `7933857881794477866963.cm.a.mts.ru` (`185.65.149.228`), `7937829981794420137567.cm.a.mts.ru` (`185.65.149.228`), `7951764621795851997367.cm.a.mts.ru` (`185.65.149.228`), `8008582281796247227319.cm.a.mts.ru` (`185.65.149.228`), `8009731741794377404982.cm.a.mts.ru` (`185.65.149.228`), `8013744211796913321234.cm.a.mts.ru` (`185.65.149.228`), `8119075811796869019620.cm.a.mts.ru` (`185.65.149.228`), `8165313691795114995081.cm.a.mts.ru` (`185.65.149.228`), `8165519101796948419826.cm.a.mts.ru` (`185.65.149.228`), `8173850941794417593033.cm.a.mts.ru` (`185.65.149.228`), `8230726771794400191606.cm.a.mts.ru` (`185.65.149.228`), `8330596381797002059675.cm.a.mts.ru` (`185.65.149.228`), `8523211921796844554765.cm.a.mts.ru` (`185.65.149.228`), `8554799941796844504452.cm.a.mts.ru` (`185.65.149.228`), `8564347261796868967521.cm.a.mts.ru` (`185.65.149.228`), `8598688961794390072643.cm.a.mts.ru` (`185.65.149.228`), `8731599421795318702216.cm.a.mts.ru` (`185.65.149.228`), `8757176791796780532260.cm.a.mts.ru` (`185.65.149.228`), `8780636781795114984123.cm.a.mts.ru` (`185.65.149.228`), `8962812511796948398961.cm.a.mts.ru` (`185.65.149.228`), `8992254961794390097914.cm.a.mts.ru` (`185.65.149.228`), `9007942411796350007303.cm.a.mts.ru` (`185.65.149.228`), `9071633211794437681600.cm.a.mts.ru` (`185.65.149.228`), `9160016431796525908854.cm.a.mts.ru` (`185.65.149.228`), `9184320031794335405752.cm.a.mts.ru` (`185.65.149.228`), `9344781931796913260418.cm.a.mts.ru` (`185.65.149.228`), `9360834981794299986160.cm.a.mts.ru` (`185.65.149.228`), `9441314221796630649748.cm.a.mts.ru` (`185.65.149.228`), `9498848311794551970465.cm.a.mts.ru` (`185.65.149.228`), `9501822521794261904662.cm.a.mts.ru` (`185.65.149.228`), `9612877561796727430350.cm.a.mts.ru` (`185.65.149.228`), `9628051621796869071088.cm.a.mts.ru` (`185.65.149.228`), `9731085111796948190685.cm.a.mts.ru` (`185.65.149.228`), `9774861671796868950145.cm.a.mts.ru` (`185.65.149.228`), `9778144861794868842505.cm.a.mts.ru` (`185.65.149.228`), `9819268601795937025811.cm.a.mts.ru` (`185.65.149.228`), `9847219361794446014709.cm.a.mts.ru` (`185.65.149.228`), `9879525861796948176792.cm.a.mts.ru` (`185.65.149.228`), `9884912371794342162126.cm.a.mts.ru` (`185.65.149.228`), `9956032541796040245937.cm.a.mts.ru` (`185.65.149.228`), `9986700301796247253633.cm.a.mts.ru` (`185.65.149.228`), `af.otthyper.com` (`185.65.148.238`), `api.a.mts.ru` (`185.65.149.228`), `bdui.tutu.ru` (`185.65.149.53`), `cm.a.mts.ru` (`185.65.149.228`), `dns-shop.ru` (`185.65.148.196`), `dreamjob.ru` (`185.65.148.210`), `id.tutu.ru` (`185.65.149.53`), `m-api.a.mts.ru` (`185.65.149.228`), `serving.a.mts.ru` (`185.65.149.228`), `static.a.mts.ru` (`185.65.149.228`), `tag.a.mts.ru` (`185.65.149.228`), `test.rutube.ru` (`185.65.148.59`), `timeweb.com` (`185.65.148.89`), `vkusnoitochka.ru` (`185.65.148.127`), `vkusnoitochka.ru` (`185.65.149.127`), `www.onetwotrip.com` (`185.65.148.238`) |
 | `185.65.150.0/23` | `185.65.148.0/22` | Входной ASN `AS51115` |
 | `185.94.108.0/22` | `185.94.108.0/22` | `api-x.tutu.ru` (`185.94.109.167`) |
 | `185.94.108.0/23` | `185.94.108.0/22` | `api-x.tutu.ru` (`185.94.109.167`) |
@@ -8295,6 +8983,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.94.110.0/24` | `185.94.108.0/22` | Входной ASN `AS51115` |
 | `185.94.111.0/24` | `185.94.108.0/22` | Входной ASN `AS51115` |
 | `2a03:70c0::/32` | `2a03:70c0::/32` | Входной ASN `AS51115` |
+
+## AS51167 — Contabo GmbH
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.237.252.0/23` | `185.237.252.92/32` | Ручное разрешение `torrent` |
 
 ## AS51200 — LLC Digital Dialogue-Nets
 
@@ -8314,9 +9008,10 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `93.191.8.0/21` | `93.191.8.0/21` | `collector.facecast.net` (`93.191.11.247`), `downloads.upd.kaspersky.com` (`93.191.13.100`), `downloads.upd.kaspersky.com` (`93.191.13.211`), `e10-fd.facecast.net` (`93.191.11.242`), `pic.rtbcdn.ru` (`93.191.11.194`), `pic.rtbcdn.ru` (`93.191.11.66`), `pic.rtbcdn.ru` (`93.191.11.74`), `s00.upd.kaspersky.com` (`93.191.13.100`), `s01.upd.kaspersky.com` (`93.191.13.100`), `s02.upd.kaspersky.com` (`93.191.13.100`), `s06.upd.kaspersky.com` (`93.191.13.211`), `s07.upd.kaspersky.com` (`93.191.13.211`), `s09.upd.kaspersky.com` (`93.191.13.211`), `s16.upd.kaspersky.com` (`93.191.13.211`), `s17.upd.kaspersky.com` (`93.191.13.100`), `static.rtbcdn.ru` (`93.191.11.194`), `static.rtbcdn.ru` (`93.191.11.66`), `static.rtbcdn.ru` (`93.191.11.74`) |
+| `89.188.167.0/24` | `89.188.167.0/24` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`89.188.167.145`) |
+| `93.191.8.0/21` | `93.191.8.0/21` | `collector.facecast.net` (`93.191.11.247`), `downloads.upd.kaspersky.com` (`93.191.13.100`), `downloads.upd.kaspersky.com` (`93.191.13.211`), `e10-fd.facecast.net` (`93.191.11.242`), `pic.rtbcdn.ru` (`93.191.11.194`), `pic.rtbcdn.ru` (`93.191.11.66`), `pic.rtbcdn.ru` (`93.191.11.74`), `s00.upd.kaspersky.com` (`93.191.13.100`), `s01.upd.kaspersky.com` (`93.191.13.100`), `s02.upd.kaspersky.com` (`93.191.13.100`), `s06.upd.kaspersky.com` (`93.191.13.211`), `s07.upd.kaspersky.com` (`93.191.13.211`), `s09.upd.kaspersky.com` (`93.191.13.211`), `s10.upd.kaspersky.com` (`93.191.13.211`), `s14.upd.kaspersky.com` (`93.191.13.211`), `s15.upd.kaspersky.com` (`93.191.13.211`), `s16.upd.kaspersky.com` (`93.191.13.211`), `s17.upd.kaspersky.com` (`93.191.13.100`), `static.rtbcdn.ru` (`93.191.11.194`), `static.rtbcdn.ru` (`93.191.11.66`), `static.rtbcdn.ru` (`93.191.11.74`) |
 | `93.191.11.0/24` | `93.191.8.0/21` | `collector.facecast.net` (`93.191.11.247`), `e10-fd.facecast.net` (`93.191.11.242`), `pic.rtbcdn.ru` (`93.191.11.194`), `pic.rtbcdn.ru` (`93.191.11.66`), `pic.rtbcdn.ru` (`93.191.11.74`), `static.rtbcdn.ru` (`93.191.11.194`), `static.rtbcdn.ru` (`93.191.11.66`), `static.rtbcdn.ru` (`93.191.11.74`) |
-| `93.191.12.0/23` | `93.191.8.0/21` | `downloads.upd.kaspersky.com` (`93.191.13.100`), `downloads.upd.kaspersky.com` (`93.191.13.211`), `s00.upd.kaspersky.com` (`93.191.13.100`), `s01.upd.kaspersky.com` (`93.191.13.100`), `s02.upd.kaspersky.com` (`93.191.13.100`), `s06.upd.kaspersky.com` (`93.191.13.211`), `s07.upd.kaspersky.com` (`93.191.13.211`), `s09.upd.kaspersky.com` (`93.191.13.211`), `s16.upd.kaspersky.com` (`93.191.13.211`), `s17.upd.kaspersky.com` (`93.191.13.100`) |
+| `93.191.12.0/23` | `93.191.8.0/21` | `downloads.upd.kaspersky.com` (`93.191.13.100`), `downloads.upd.kaspersky.com` (`93.191.13.211`), `s00.upd.kaspersky.com` (`93.191.13.100`), `s01.upd.kaspersky.com` (`93.191.13.100`), `s02.upd.kaspersky.com` (`93.191.13.100`), `s06.upd.kaspersky.com` (`93.191.13.211`), `s07.upd.kaspersky.com` (`93.191.13.211`), `s09.upd.kaspersky.com` (`93.191.13.211`), `s10.upd.kaspersky.com` (`93.191.13.211`), `s14.upd.kaspersky.com` (`93.191.13.211`), `s15.upd.kaspersky.com` (`93.191.13.211`), `s16.upd.kaspersky.com` (`93.191.13.211`), `s17.upd.kaspersky.com` (`93.191.13.100`) |
 
 ## AS51444 — IT Lite LLC
 
@@ -8330,6 +9025,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `185.6.47.0/24` | `185.6.47.0/24` | Ручной импорт |
+
+## AS51547 — JOINT-STOCK COMPANY "TELEPORT TELECOM"
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `80.76.100.0/24` | `80.76.100.59/32` | Ручное разрешение `torrent` |
 
 ## AS51570 — JSC "ER-Telecom Holding" Saint-Petersburg branch
 
@@ -8405,13 +9106,36 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `128.75.248.0/24` | `128.75.224.0/19` | Нет наблюдений |
 | `128.75.249.0/24` | `128.75.224.0/19` | Нет наблюдений |
 
+## AS52362 — Servicios Innovadores de Comunicación y Entretenimiento, S.A.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `190.104.116.0/24` | `190.104.116.131/32` | Ручное разрешение `torrent` |
+
+## AS52511 — IRONSERVERS E.I.R.L
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `138.186.8.0/22` | `138.186.10.167/32` | Ручное разрешение `torrent` |
+| `138.186.10.0/24` | `138.186.10.167/32` | Ручное разрешение `torrent` |
+
+## AS53667 — FranTech Solutions
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `107.189.0.0/21` | `107.189.2.131/32` | Ручное разрешение `torrent` |
+| `209.141.32.0/19` | `209.141.59.16/32`, `209.141.59.25/32` | Ручное разрешение `torrent` |
+
 ## AS54994 — Meteverse Limited
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `14.0.57.0/24` | `14.0.57.0/24` | `main-cdn.sbermegamarket.ru` (`14.0.57.106`) |
 | `61.110.221.0/24` | `61.110.221.0/24` | `main-cdn.sbermegamarket.ru` (`61.110.221.177`) |
+| `118.107.171.0/24` | `118.107.171.0/24` | `main-cdn.sbermegamarket.ru` (`118.107.171.36`) |
 | `138.113.31.0/24` | `138.113.31.0/24` | `main-cdn.sbermegamarket.ru` (`138.113.31.14`) |
 | `138.113.49.0/24` | `138.113.49.0/24` | `main-cdn.sbermegamarket.ru` (`138.113.49.6`) |
+| `138.113.102.0/24` | `138.113.102.0/24` | `main-cdn.sbermegamarket.ru` (`138.113.102.26`) |
 | `138.113.211.0/24` | `138.113.211.0/24` | `main-cdn.sbermegamarket.ru` (`138.113.211.158`) |
 | `140.150.47.0/24` | `140.150.47.0/24` | `main-cdn.sbermegamarket.ru` (`140.150.47.51`) |
 | `174.35.2.0/24` | `174.35.2.0/24` | `main-cdn.sbermegamarket.ru` (`174.35.2.33`) |
@@ -8437,6 +9161,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `182.161.73.0/24` | `182.161.73.0/24` | `dis.criteo.com` (`182.161.73.175`) |
 | `182.161.74.0/24` | `182.161.74.0/24` | `dis.criteo.com` (`182.161.74.48`) |
 
+## AS56046 — China Mobile Jiangsu Province Network
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `36.150.0.0/15` | `36.151.74.42/32` | Ручное разрешение `torrent` |
+| `36.151.72.0/21` | `36.151.74.42/32` | Ручное разрешение `torrent` |
+| `36.151.74.0/24` | `36.151.74.42/32` | Ручное разрешение `torrent` |
+
 ## AS56336 — JSC NII "Vektor"
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -8461,6 +9193,15 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `195.209.112.0/22` | `195.209.64.0/18` | Ручной импорт |
+
+## AS56478 — Hyperoptic Ltd
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `209.35.64.0/19` | `209.35.87.63/32` | Ручное разрешение `torrent` |
+| `209.35.80.0/20` | `209.35.87.63/32` | Ручное разрешение `torrent` |
+| `209.35.80.0/21` | `209.35.87.63/32` | Ручное разрешение `torrent` |
+| `209.35.84.0/22` | `209.35.87.63/32` | Ручное разрешение `torrent` |
 
 ## AS56534 — Comfortel Ltd.
 
@@ -8518,6 +9259,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `79.137.191.0/24` | `79.137.128.0/18` | Ручной импорт |
 | `89.208.78.0/24` | `89.208.78.0/24` | Ручной импорт |
 | `95.163.158.0/24` | `95.163.0.0/16` | Ручной импорт |
+
+## AS56655 — Gigahost AS
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `151.242.104.0/24` | `151.242.104.187/32` | Ручное разрешение `torrent` |
+| `195.16.73.0/24` | `195.16.73.95/32` | Ручное разрешение `torrent` |
 
 ## AS56679 — Voin Telecom LLC
 
@@ -8580,6 +9328,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `5.188.232.0/24` | `5.188.0.0/16` | Ручной импорт |
+| `194.247.183.0/24` | `194.247.183.66/32` | Ручное разрешение `torrent` |
 
 ## AS57073 — LLC Wildberries
 
@@ -8654,32 +9403,33 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `46.42.186.0/24` | `46.42.186.0/23` | `cstatic-ru-cv.weborama-tech.ru` (`46.42.186.157`), `st.top100.ru` (`46.42.186.157`) |
-| `46.42.187.0/24` | `46.42.186.0/23` | `30.img.avito.st` (`46.42.187.196`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`46.42.187.252`), `cdn-2.facecast.net` (`46.42.187.66`), `cdn.retailrocket.ru` (`46.42.187.173`), `cdn.selectel.ru` (`46.42.187.252`), `cdn.uxfeedback.ru` (`46.42.187.252`), `img.vkusvill.ru` (`46.42.187.252`), `static.avito.ru` (`46.42.187.196`), `static.okko.tv` (`46.42.187.185`) |
+| `46.42.185.0/24` | `46.42.185.0/24` | `cdn.cloud.ru` (`46.42.185.221`), `cdn.dsp-rambler.ru` (`46.42.185.221`) |
+| `46.42.186.0/24` | `46.42.186.0/23` | `cstatic-ru-cv.weborama-tech.ru` (`46.42.186.157`), `st.top100.ru` (`46.42.186.157`), `static.videonow.ru` (`46.42.186.157`) |
+| `46.42.187.0/24` | `46.42.186.0/23` | `20.img.avito.st` (`46.42.187.196`), `30.img.avito.st` (`46.42.187.196`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`46.42.187.252`), `cdn-2.facecast.net` (`46.42.187.66`), `cdn.retailrocket.ru` (`46.42.187.173`), `cdn.selectel.ru` (`46.42.187.252`), `cdn.uxfeedback.ru` (`46.42.187.252`), `img.vkusvill.ru` (`46.42.187.252`), `static.avito.ru` (`46.42.187.196`), `static.okko.tv` (`46.42.187.185`) |
 | `46.42.188.0/24` | `46.42.188.0/22` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`46.42.188.61`), `cdn-2.facecast.net` (`46.42.188.3`), `cdn.selectel.ru` (`46.42.188.61`), `cdn.uxfeedback.ru` (`46.42.188.61`), `img.vkusvill.ru` (`46.42.188.61`) |
 | `46.42.191.0/24` | `46.42.188.0/22` | `20.img.avito.st` (`46.42.191.68`), `50.img.avito.st` (`46.42.191.68`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`46.42.191.157`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`46.42.191.179`), `ads-storage.avito.ru` (`46.42.191.68`), `cdn-2.facecast.net` (`46.42.191.98`), `cdn.retailrocket.ru` (`46.42.191.141`), `cdn.selectel.ru` (`46.42.191.157`), `cdn.uxfeedback.ru` (`46.42.191.157`), `img.vkusvill.ru` (`46.42.191.157`), `static.avito.ru` (`46.42.191.68`), `static.okko.tv` (`46.42.191.153`), `www.avito.st` (`46.42.191.68`) |
-| `78.159.248.0/24` | `78.159.248.0/23` | `ads-storage.avito.ru` (`78.159.248.227`), `www.avito.st` (`78.159.248.227`) |
-| `78.159.249.0/24` | `78.159.248.0/23` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`78.159.249.189`), `cdn-c.skcrtxr.com` (`78.159.249.192`), `cdn-s01.rambler.ru` (`78.159.249.192`), `cdn-v.skcrtxr.com` (`78.159.249.192`), `cdn-video.cloud.ru` (`78.159.249.192`), `cdn.cloud.ru` (`78.159.249.192`), `cdn.selectel.ru` (`78.159.249.189`), `cdn.skcrtxr.com` (`78.159.249.192`), `cdn.uxfeedback.ru` (`78.159.249.189`), `cstatic-ru-cv.weborama-tech.ru` (`78.159.249.192`), `img.vkusvill.ru` (`78.159.249.189`), `st.top100.ru` (`78.159.249.192`), `static.okko.tv` (`78.159.249.247`), `static.videonow.ru` (`78.159.249.192`) |
+| `78.159.248.0/24` | `78.159.248.0/23` | `30.img.avito.st` (`78.159.248.227`), `ads-storage.avito.ru` (`78.159.248.227`), `www.avito.st` (`78.159.248.227`) |
+| `78.159.249.0/24` | `78.159.248.0/23` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`78.159.249.189`), `cdn-c.skcrtxr.com` (`78.159.249.192`), `cdn-s01.rambler.ru` (`78.159.249.192`), `cdn-v.skcrtxr.com` (`78.159.249.192`), `cdn-video.cloud.ru` (`78.159.249.192`), `cdn.cloud.ru` (`78.159.249.192`), `cdn.dsp-rambler.ru` (`78.159.249.192`), `cdn.selectel.ru` (`78.159.249.189`), `cdn.skcrtxr.com` (`78.159.249.192`), `cdn.uxfeedback.ru` (`78.159.249.189`), `cstatic-ru-cv.weborama-tech.ru` (`78.159.249.192`), `img.vkusvill.ru` (`78.159.249.189`), `st.top100.ru` (`78.159.249.192`), `static.okko.tv` (`78.159.249.247`), `static.videonow.ru` (`78.159.249.192`) |
 | `78.159.251.0/24` | `78.159.251.0/24` | `30.img.avito.st` (`78.159.251.196`), `ads-storage.avito.ru` (`78.159.251.196`) |
 | `78.159.252.0/24` | `78.159.252.0/24` | `ads-storage.avito.ru` (`78.159.252.68`), `static.avito.ru` (`78.159.252.68`) |
 | `81.222.126.0/24` | `81.222.0.0/17` | `cdn.selectel.ru` (`81.222.126.93`), `img.vkusvill.ru` (`81.222.126.93`) |
-| `81.222.127.0/24` | `81.222.0.0/17` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`81.222.127.189`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`81.222.127.148`), `ads-storage.avito.ru` (`81.222.127.187`), `cdn.selectel.ru` (`81.222.127.189`), `cdn.t-bank-app.ru` (`81.222.127.186`), `cdn.t-static.ru` (`81.222.127.186`), `cdn.tbank-online.com` (`81.222.127.186`), `cdn.uxfeedback.ru` (`81.222.127.189`), `certs.t-bank-app.ru` (`81.222.127.186`), `img.vkusvill.ru` (`81.222.127.189`), `mobile-bank-cdn-fb.tinkoff.ru` (`81.222.127.186`), `sso-forms-prod.t-static.ru` (`81.222.127.186`), `www.cdn-tinkoff.ru` (`81.222.127.186`) |
+| `81.222.127.0/24` | `81.222.0.0/17` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`81.222.127.189`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`81.222.127.148`), `ads-storage.avito.ru` (`81.222.127.187`), `cdn.selectel.ru` (`81.222.127.189`), `cdn.t-bank-app.ru` (`81.222.127.186`), `cdn.t-static.ru` (`81.222.127.186`), `cdn.tbank-online.com` (`81.222.127.186`), `cdn.uxfeedback.ru` (`81.222.127.189`), `certs.t-bank-app.ru` (`81.222.127.186`), `img.vkusvill.ru` (`81.222.127.189`), `imgproxy-cdn.tbank-online.com` (`81.222.127.186`), `mobile-bank-cdn-fb.tinkoff.ru` (`81.222.127.186`), `sso-forms-prod.t-static.ru` (`81.222.127.186`), `www.cdn-tinkoff.ru` (`81.222.127.186`) |
 | `91.231.234.0/24` | `91.231.234.0/23` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.231.234.115`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.231.234.51`) |
-| `91.231.235.0/24` | `91.231.234.0/23` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`91.231.235.125`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.231.235.244`), `cdn-2.facecast.net` (`91.231.235.3`), `cdn.retailrocket.ru` (`91.231.235.205`), `cdn.selectel.ru` (`91.231.235.125`), `cdn.t-bank-app.ru` (`91.231.235.123`), `cdn.t-static.ru` (`91.231.235.123`), `cdn.tbank-online.com` (`91.231.235.123`), `cdn.uxfeedback.ru` (`91.231.235.125`), `certs.t-bank-app.ru` (`91.231.235.123`), `img.vkusvill.ru` (`91.231.235.125`), `mobile-bank-cdn-fb.tinkoff.ru` (`91.231.235.123`), `sso-forms-prod.t-static.ru` (`91.231.235.123`), `static.okko.tv` (`91.231.235.215`), `www.cdn-tinkoff.ru` (`91.231.235.123`) |
-| `91.231.236.0/24` | `91.231.236.0/24` | `cdn-c.skcrtxr.com` (`91.231.236.240`), `cdn-s01.rambler.ru` (`91.231.236.240`), `cdn-v.skcrtxr.com` (`91.231.236.240`), `cdn-video.cloud.ru` (`91.231.236.240`), `cdn.cloud.ru` (`91.231.236.240`), `cdn.skcrtxr.com` (`91.231.236.240`), `cstatic-ru-cv.weborama-tech.ru` (`91.231.236.240`), `main-cdn.sbermegamarket.ru` (`91.231.236.240`), `st.top100.ru` (`91.231.236.240`), `static.videonow.ru` (`91.231.236.240`) |
+| `91.231.235.0/24` | `91.231.234.0/23` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`91.231.235.125`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.231.235.244`), `cdn-2.facecast.net` (`91.231.235.3`), `cdn.retailrocket.ru` (`91.231.235.205`), `cdn.selectel.ru` (`91.231.235.125`), `cdn.t-bank-app.ru` (`91.231.235.123`), `cdn.t-static.ru` (`91.231.235.123`), `cdn.tbank-online.com` (`91.231.235.123`), `cdn.uxfeedback.ru` (`91.231.235.125`), `certs.t-bank-app.ru` (`91.231.235.123`), `img.vkusvill.ru` (`91.231.235.125`), `imgproxy-cdn.tbank-online.com` (`91.231.235.123`), `mobile-bank-cdn-fb.tinkoff.ru` (`91.231.235.123`), `sso-forms-prod.t-static.ru` (`91.231.235.123`), `static.okko.tv` (`91.231.235.215`), `www.cdn-tinkoff.ru` (`91.231.235.123`) |
+| `91.231.236.0/24` | `91.231.236.0/24` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.231.236.231`), `cdn-c.skcrtxr.com` (`91.231.236.240`), `cdn-s01.rambler.ru` (`91.231.236.240`), `cdn-v.skcrtxr.com` (`91.231.236.240`), `cdn-video.cloud.ru` (`91.231.236.240`), `cdn.cloud.ru` (`91.231.236.240`), `cdn.skcrtxr.com` (`91.231.236.240`), `cstatic-ru-cv.weborama-tech.ru` (`91.231.236.240`), `main-cdn.sbermegamarket.ru` (`91.231.236.240`), `st.top100.ru` (`91.231.236.240`), `static.videonow.ru` (`91.231.236.240`) |
 | `91.231.239.0/24` | `91.231.239.0/24` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.231.239.147`), `cdn.retailrocket.ru` (`91.231.239.173`), `static.okko.tv` (`91.231.239.183`) |
 | `91.238.108.0/24` | `91.238.108.0/23` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`91.238.108.93`), `cdn.selectel.ru` (`91.238.108.93`), `cdn.uxfeedback.ru` (`91.238.108.93`), `img.vkusvill.ru` (`91.238.108.93`) |
 | `91.238.109.0/24` | `91.238.108.0/23` | `cdn-2.facecast.net` (`91.238.109.98`) |
 | `91.240.168.0/24` | `91.240.168.0/22` | `static.okko.tv` (`91.240.168.151`) |
-| `91.240.169.0/24` | `91.240.168.0/22` | `cdn-c.skcrtxr.com` (`91.240.169.232`), `cdn-s01.rambler.ru` (`91.240.169.232`), `cdn-v.skcrtxr.com` (`91.240.169.232`), `cdn-video.cloud.ru` (`91.240.169.232`), `cdn.cloud.ru` (`91.240.169.232`), `cdn.skcrtxr.com` (`91.240.169.232`), `cstatic-ru-cv.weborama-tech.ru` (`91.240.169.232`), `st.top100.ru` (`91.240.169.232`), `static.videonow.ru` (`91.240.169.232`) |
-| `91.240.170.0/24` | `91.240.168.0/22` | `20.img.avito.st` (`91.240.170.132`), `40.img.avito.st` (`91.240.170.132`), `50.img.avito.st` (`91.240.170.132`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`91.240.170.189`), `ads-storage.avito.ru` (`91.240.170.132`), `cdn.selectel.ru` (`91.240.170.189`), `cdn.t-bank-app.ru` (`91.240.170.187`), `cdn.t-static.ru` (`91.240.170.187`), `cdn.tbank-online.com` (`91.240.170.187`), `cdn.uxfeedback.ru` (`91.240.170.189`), `certs.t-bank-app.ru` (`91.240.170.187`), `img.vkusvill.ru` (`91.240.170.189`), `mobile-bank-cdn-fb.tinkoff.ru` (`91.240.170.187`), `static.avito.ru` (`91.240.170.132`), `www.avito.st` (`91.240.170.132`), `www.cdn-tinkoff.ru` (`91.240.170.187`) |
-| `91.240.171.0/24` | `91.240.168.0/22` | `cdn-c.skcrtxr.com` (`91.240.171.29`), `cdn-s01.rambler.ru` (`91.240.171.29`), `cdn-v.skcrtxr.com` (`91.240.171.29`), `cdn-video.cloud.ru` (`91.240.171.29`), `cdn.cloud.ru` (`91.240.171.29`), `cdn.skcrtxr.com` (`91.240.171.29`), `cstatic-ru-cv.weborama-tech.ru` (`91.240.171.29`), `st.top100.ru` (`91.240.171.29`), `static.videonow.ru` (`91.240.171.29`) |
+| `91.240.169.0/24` | `91.240.168.0/22` | `cdn-c.skcrtxr.com` (`91.240.169.232`), `cdn-s01.rambler.ru` (`91.240.169.232`), `cdn-v.skcrtxr.com` (`91.240.169.232`), `cdn-video.cloud.ru` (`91.240.169.232`), `cdn.cloud.ru` (`91.240.169.232`), `cdn.dsp-rambler.ru` (`91.240.169.232`), `cdn.skcrtxr.com` (`91.240.169.232`), `cstatic-ru-cv.weborama-tech.ru` (`91.240.169.232`), `st.top100.ru` (`91.240.169.232`), `static.videonow.ru` (`91.240.169.232`) |
+| `91.240.170.0/24` | `91.240.168.0/22` | `20.img.avito.st` (`91.240.170.132`), `40.img.avito.st` (`91.240.170.132`), `50.img.avito.st` (`91.240.170.132`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`91.240.170.189`), `ads-storage.avito.ru` (`91.240.170.132`), `cdn.selectel.ru` (`91.240.170.189`), `cdn.t-bank-app.ru` (`91.240.170.187`), `cdn.t-static.ru` (`91.240.170.187`), `cdn.tbank-online.com` (`91.240.170.187`), `cdn.uxfeedback.ru` (`91.240.170.189`), `certs.t-bank-app.ru` (`91.240.170.187`), `img.vkusvill.ru` (`91.240.170.189`), `imgproxy-cdn.tbank-online.com` (`91.240.170.187`), `mobile-bank-cdn-fb.tinkoff.ru` (`91.240.170.187`), `sso-forms-prod.t-static.ru` (`91.240.170.187`), `static.avito.ru` (`91.240.170.132`), `www.avito.st` (`91.240.170.132`), `www.cdn-tinkoff.ru` (`91.240.170.187`) |
+| `91.240.171.0/24` | `91.240.168.0/22` | `cdn-c.skcrtxr.com` (`91.240.171.29`), `cdn-s01.rambler.ru` (`91.240.171.29`), `cdn-v.skcrtxr.com` (`91.240.171.29`), `cdn-video.cloud.ru` (`91.240.171.29`), `cdn.cloud.ru` (`91.240.171.29`), `cdn.dsp-rambler.ru` (`91.240.171.29`), `cdn.skcrtxr.com` (`91.240.171.29`), `cstatic-ru-cv.weborama-tech.ru` (`91.240.171.29`), `st.top100.ru` (`91.240.171.29`), `static.videonow.ru` (`91.240.171.29`) |
 | `128.75.231.0/24` | `128.75.224.0/19` | Нет наблюдений |
 | `151.236.64.0/24` | `151.236.64.0/18` | Ручной импорт |
 | `151.236.65.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.65.232`), `cdn-s01.rambler.ru` (`151.236.65.232`), `cdn-v.skcrtxr.com` (`151.236.65.232`), `cdn-video.cloud.ru` (`151.236.65.232`), `cdn.cloud.ru` (`151.236.65.232`), `cdn.skcrtxr.com` (`151.236.65.232`), `clientsapi-cv-i.pb06e2-resources.ru` (`151.236.65.29`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.65.232`), `line-cv-i.pb06e2-resources.ru` (`151.236.65.29`), `st.top100.ru` (`151.236.65.232`), `static.videonow.ru` (`151.236.65.232`) |
 | `151.236.67.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.67.226`), `clientsapi-cv-i.pb06e2-resources.ru` (`151.236.67.92`), `line-cv-i.pb06e2-resources.ru` (`151.236.67.92`) |
 | `151.236.70.0/24` | `151.236.64.0/18` | Ручной импорт |
-| `151.236.72.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.72.194`), `cdn-c.skcrtxr.com` (`151.236.72.248`), `cdn-s01.rambler.ru` (`151.236.72.248`), `cdn-v.skcrtxr.com` (`151.236.72.248`), `cdn-video.cloud.ru` (`151.236.72.248`), `cdn.cloud.ru` (`151.236.72.248`), `cdn.skcrtxr.com` (`151.236.72.248`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.72.248`), `main-cdn.sbermegamarket.ru` (`151.236.72.248`), `st.top100.ru` (`151.236.72.248`), `static.videonow.ru` (`151.236.72.248`) |
+| `151.236.72.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.72.194`), `cdn-c.skcrtxr.com` (`151.236.72.248`), `cdn-s01.rambler.ru` (`151.236.72.248`), `cdn-v.skcrtxr.com` (`151.236.72.248`), `cdn-video.cloud.ru` (`151.236.72.248`), `cdn.cloud.ru` (`151.236.72.248`), `cdn.dsp-rambler.ru` (`151.236.72.248`), `cdn.skcrtxr.com` (`151.236.72.248`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.72.248`), `main-cdn.sbermegamarket.ru` (`151.236.72.248`), `st.top100.ru` (`151.236.72.248`), `static.videonow.ru` (`151.236.72.248`) |
 | `151.236.73.0/24` | `151.236.64.0/18` | `clientsapi-cv-i.pb06e2-resources.ru` (`151.236.73.189`), `line-cv-i.pb06e2-resources.ru` (`151.236.73.189`), `static.okko.tv` (`151.236.73.185`) |
 | `151.236.74.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.74.194`), `cdn-2.facecast.net` (`151.236.74.98`), `cdn.retailrocket.ru` (`151.236.74.76`), `static.okko.tv` (`151.236.74.88`) |
 | `151.236.75.0/24` | `151.236.64.0/18` | Ручной импорт |
@@ -8687,22 +9437,22 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `151.236.77.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.77.66`) |
 | `151.236.78.0/24` | `151.236.64.0/18` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.78.211`) |
 | `151.236.80.0/24` | `151.236.64.0/18` | `cdnvideo.com` (`151.236.80.17`), `www.cdnvideo.com` (`151.236.80.17`) |
-| `151.236.81.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.81.32`), `cdn-s01.rambler.ru` (`151.236.81.32`), `cdn-v.skcrtxr.com` (`151.236.81.32`), `cdn-video.cloud.ru` (`151.236.81.32`), `cdn.cloud.ru` (`151.236.81.32`), `cdn.retailrocket.ru` (`151.236.81.205`), `cdn.skcrtxr.com` (`151.236.81.32`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.81.32`), `main-cdn.sbermegamarket.ru` (`151.236.81.32`), `st.top100.ru` (`151.236.81.32`), `static.okko.tv` (`151.236.81.186`), `static.okko.tv` (`151.236.81.217`), `static.videonow.ru` (`151.236.81.32`) |
-| `151.236.83.0/24` | `151.236.64.0/18` | `30.img.avito.st` (`151.236.83.5`), `50.img.avito.st` (`151.236.83.5`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.83.93`), `ads-storage.avito.ru` (`151.236.83.5`), `cdn.selectel.ru` (`151.236.83.93`), `cdn.t-bank-app.ru` (`151.236.83.86`), `cdn.t-static.ru` (`151.236.83.86`), `cdn.tbank-online.com` (`151.236.83.86`), `cdn.uxfeedback.ru` (`151.236.83.93`), `certs.t-bank-app.ru` (`151.236.83.86`), `img.vkusvill.ru` (`151.236.83.93`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.83.86`), `sso-forms-prod.t-static.ru` (`151.236.83.86`), `static.avito.ru` (`151.236.83.5`), `www.avito.st` (`151.236.83.5`), `www.cdn-tinkoff.ru` (`151.236.83.86`) |
-| `151.236.84.0/24` | `151.236.64.0/18` | `20.img.avito.st` (`151.236.84.131`), `30.img.avito.st` (`151.236.84.131`), `50.img.avito.st` (`151.236.84.131`), `ads-storage.avito.ru` (`151.236.84.131`), `cdn-2.facecast.net` (`151.236.84.98`), `cdn-video.cloud.ru` (`151.236.84.93`), `cdn.cloud.ru` (`151.236.84.93`), `st.top100.ru` (`151.236.84.93`), `static.avito.ru` (`151.236.84.131`), `static.videonow.ru` (`151.236.84.93`), `www.avito.st` (`151.236.84.131`) |
+| `151.236.81.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.81.32`), `cdn-s01.rambler.ru` (`151.236.81.32`), `cdn-v.skcrtxr.com` (`151.236.81.32`), `cdn-video.cloud.ru` (`151.236.81.32`), `cdn.cloud.ru` (`151.236.81.32`), `cdn.dsp-rambler.ru` (`151.236.81.32`), `cdn.retailrocket.ru` (`151.236.81.205`), `cdn.skcrtxr.com` (`151.236.81.32`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.81.32`), `main-cdn.sbermegamarket.ru` (`151.236.81.32`), `st.top100.ru` (`151.236.81.32`), `static.okko.tv` (`151.236.81.186`), `static.okko.tv` (`151.236.81.217`), `static.videonow.ru` (`151.236.81.32`) |
+| `151.236.83.0/24` | `151.236.64.0/18` | `30.img.avito.st` (`151.236.83.5`), `50.img.avito.st` (`151.236.83.5`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.83.93`), `ads-storage.avito.ru` (`151.236.83.5`), `cdn.selectel.ru` (`151.236.83.93`), `cdn.t-bank-app.ru` (`151.236.83.86`), `cdn.t-static.ru` (`151.236.83.86`), `cdn.tbank-online.com` (`151.236.83.86`), `cdn.uxfeedback.ru` (`151.236.83.93`), `certs.t-bank-app.ru` (`151.236.83.86`), `img.vkusvill.ru` (`151.236.83.93`), `imgproxy-cdn.tbank-online.com` (`151.236.83.86`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.83.86`), `sso-forms-prod.t-static.ru` (`151.236.83.86`), `static.avito.ru` (`151.236.83.5`), `www.avito.st` (`151.236.83.5`), `www.cdn-tinkoff.ru` (`151.236.83.86`) |
+| `151.236.84.0/24` | `151.236.64.0/18` | `20.img.avito.st` (`151.236.84.131`), `30.img.avito.st` (`151.236.84.131`), `40.img.avito.st` (`151.236.84.131`), `50.img.avito.st` (`151.236.84.131`), `ads-storage.avito.ru` (`151.236.84.131`), `cdn-2.facecast.net` (`151.236.84.98`), `cdn-video.cloud.ru` (`151.236.84.93`), `cdn.cloud.ru` (`151.236.84.93`), `st.top100.ru` (`151.236.84.93`), `static.avito.ru` (`151.236.84.131`), `static.videonow.ru` (`151.236.84.93`), `www.avito.st` (`151.236.84.131`) |
 | `151.236.85.0/24` | `151.236.64.0/18` | Ручной импорт |
 | `151.236.86.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.86.252`), `cdn.selectel.ru` (`151.236.86.252`), `cdn.uxfeedback.ru` (`151.236.86.252`), `img.vkusvill.ru` (`151.236.86.252`) |
 | `151.236.87.0/24` | `151.236.64.0/18` | Ручной импорт |
 | `151.236.89.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.89.162`), `cdn-2.facecast.net` (`151.236.89.98`), `cdn-c.skcrtxr.com` (`151.236.89.224`), `cdn-s01.rambler.ru` (`151.236.89.224`), `cdn-v.skcrtxr.com` (`151.236.89.224`), `cdn-video.cloud.ru` (`151.236.89.224`), `cdn.cloud.ru` (`151.236.89.224`), `cdn.skcrtxr.com` (`151.236.89.224`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.89.224`), `main-cdn.sbermegamarket.ru` (`151.236.89.224`), `st.top100.ru` (`151.236.89.224`), `static.videonow.ru` (`151.236.89.224`) |
 | `151.236.90.0/24` | `151.236.64.0/18` | `cdn.retailrocket.ru` (`151.236.90.84`) |
-| `151.236.91.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.91.253`), `cdn.retailrocket.ru` (`151.236.91.44`), `cdn.selectel.ru` (`151.236.91.253`), `cdn.t-bank-app.ru` (`151.236.91.249`), `cdn.t-static.ru` (`151.236.91.249`), `cdn.tbank-online.com` (`151.236.91.249`), `cdn.uxfeedback.ru` (`151.236.91.253`), `certs.t-bank-app.ru` (`151.236.91.249`), `img.vkusvill.ru` (`151.236.91.253`), `sso-forms-prod.t-static.ru` (`151.236.91.249`), `www.cdn-tinkoff.ru` (`151.236.91.249`) |
-| `151.236.94.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.94.157`), `cdn-c.skcrtxr.com` (`151.236.94.125`), `cdn-s01.rambler.ru` (`151.236.94.125`), `cdn-v.skcrtxr.com` (`151.236.94.125`), `cdn-video.cloud.ru` (`151.236.94.125`), `cdn.cloud.ru` (`151.236.94.125`), `cdn.skcrtxr.com` (`151.236.94.125`), `cdn.uxfeedback.ru` (`151.236.94.157`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.94.125`), `main-cdn.sbermegamarket.ru` (`151.236.94.125`), `st.top100.ru` (`151.236.94.125`), `static.okko.tv` (`151.236.94.52`), `static.videonow.ru` (`151.236.94.125`) |
-| `151.236.95.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.95.248`), `cdn-video.cloud.ru` (`151.236.95.248`), `cdn.cloud.ru` (`151.236.95.248`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.95.248`), `st.top100.ru` (`151.236.95.248`) |
+| `151.236.91.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.91.253`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.91.148`), `cdn.retailrocket.ru` (`151.236.91.44`), `cdn.selectel.ru` (`151.236.91.253`), `cdn.t-bank-app.ru` (`151.236.91.249`), `cdn.t-static.ru` (`151.236.91.249`), `cdn.tbank-online.com` (`151.236.91.249`), `cdn.uxfeedback.ru` (`151.236.91.253`), `certs.t-bank-app.ru` (`151.236.91.249`), `img.vkusvill.ru` (`151.236.91.253`), `imgproxy-cdn.tbank-online.com` (`151.236.91.249`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.91.249`), `sso-forms-prod.t-static.ru` (`151.236.91.249`), `www.cdn-tinkoff.ru` (`151.236.91.249`) |
+| `151.236.94.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.94.157`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.94.52`), `cdn-c.skcrtxr.com` (`151.236.94.125`), `cdn-s01.rambler.ru` (`151.236.94.125`), `cdn-v.skcrtxr.com` (`151.236.94.125`), `cdn-video.cloud.ru` (`151.236.94.125`), `cdn.cloud.ru` (`151.236.94.125`), `cdn.dsp-rambler.ru` (`151.236.94.125`), `cdn.skcrtxr.com` (`151.236.94.125`), `cdn.uxfeedback.ru` (`151.236.94.157`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.94.125`), `main-cdn.sbermegamarket.ru` (`151.236.94.125`), `st.top100.ru` (`151.236.94.125`), `static.okko.tv` (`151.236.94.52`), `static.videonow.ru` (`151.236.94.125`) |
+| `151.236.95.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.95.248`), `cdn-video.cloud.ru` (`151.236.95.248`), `cdn.cloud.ru` (`151.236.95.248`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.95.248`), `st.top100.ru` (`151.236.95.248`), `static.videonow.ru` (`151.236.95.248`) |
 | `151.236.96.0/24` | `151.236.64.0/18` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.96.115`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.96.59`), `cdn.retailrocket.ru` (`151.236.96.172`), `static.okko.tv` (`151.236.96.185`) |
 | `151.236.99.0/24` | `151.236.64.0/18` | `clientsapi-cv-i.pb06e2-resources.ru` (`151.236.99.125`), `line-cv-i.pb06e2-resources.ru` (`151.236.99.125`) |
 | `151.236.100.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.100.34`) |
-| `151.236.102.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.102.200`), `cdn-s01.rambler.ru` (`151.236.102.200`), `cdn-v.skcrtxr.com` (`151.236.102.200`), `cdn-video.cloud.ru` (`151.236.102.200`), `cdn.cloud.ru` (`151.236.102.200`), `cdn.skcrtxr.com` (`151.236.102.200`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.102.200`), `main-cdn.sbermegamarket.ru` (`151.236.102.200`), `st.top100.ru` (`151.236.102.200`), `static.videonow.ru` (`151.236.102.200`) |
-| `151.236.106.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.106.189`), `cdn-v.skcrtxr.com` (`151.236.106.157`), `cdn-video.cloud.ru` (`151.236.106.157`), `cdn.cloud.ru` (`151.236.106.157`), `cdn.selectel.ru` (`151.236.106.189`), `cdn.t-static.ru` (`151.236.106.185`), `cdn.uxfeedback.ru` (`151.236.106.189`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.106.157`), `sso-forms-prod.t-static.ru` (`151.236.106.185`), `st.top100.ru` (`151.236.106.157`), `static.videonow.ru` (`151.236.106.157`) |
+| `151.236.102.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.102.200`), `cdn-s01.rambler.ru` (`151.236.102.200`), `cdn-v.skcrtxr.com` (`151.236.102.200`), `cdn-video.cloud.ru` (`151.236.102.200`), `cdn.cloud.ru` (`151.236.102.200`), `cdn.dsp-rambler.ru` (`151.236.102.200`), `cdn.skcrtxr.com` (`151.236.102.200`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.102.200`), `main-cdn.sbermegamarket.ru` (`151.236.102.200`), `st.top100.ru` (`151.236.102.200`), `static.videonow.ru` (`151.236.102.200`) |
+| `151.236.106.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.106.189`), `cdn-c.skcrtxr.com` (`151.236.106.157`), `cdn-v.skcrtxr.com` (`151.236.106.157`), `cdn-video.cloud.ru` (`151.236.106.157`), `cdn.cloud.ru` (`151.236.106.157`), `cdn.dsp-rambler.ru` (`151.236.106.157`), `cdn.selectel.ru` (`151.236.106.189`), `cdn.skcrtxr.com` (`151.236.106.157`), `cdn.t-bank-app.ru` (`151.236.106.185`), `cdn.t-static.ru` (`151.236.106.185`), `cdn.uxfeedback.ru` (`151.236.106.189`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.106.157`), `main-cdn.sbermegamarket.ru` (`151.236.106.157`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.106.185`), `sso-forms-prod.t-static.ru` (`151.236.106.185`), `st.top100.ru` (`151.236.106.157`), `static.videonow.ru` (`151.236.106.157`), `www.cdn-tinkoff.ru` (`151.236.106.185`) |
 | `151.236.107.0/24` | `151.236.64.0/18` | Ручной импорт |
 | `151.236.109.0/24` | `151.236.64.0/18` | Ручной импорт |
 | `151.236.111.0/24` | `151.236.64.0/18` | Ручной импорт |
@@ -8711,8 +9461,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `151.236.123.0/24` | `151.236.64.0/18` | `30.img.avito.st` (`151.236.123.132`), `40.img.avito.st` (`151.236.123.132`), `50.img.avito.st` (`151.236.123.132`), `ads-storage.avito.ru` (`151.236.123.132`), `static.avito.ru` (`151.236.123.132`), `www.avito.st` (`151.236.123.132`) |
 | `151.236.127.0/24` | `151.236.64.0/18` | `cdn-2.facecast.net` (`151.236.127.66`), `cdn-2.facecast.net` (`151.236.127.98`), `cdn.retailrocket.ru` (`151.236.127.147`), `cdn.retailrocket.ru` (`151.236.127.211`) |
 | `185.31.112.0/24` | `185.31.112.0/22` | Ручной импорт |
-| `185.31.113.0/24` | `185.31.112.0/22` | `20.img.avito.st` (`185.31.113.54`), `30.img.avito.st` (`185.31.113.54`), `50.img.avito.st` (`185.31.113.54`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`185.31.113.61`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`185.31.113.90`), `ads-storage.avito.ru` (`185.31.113.54`), `cdn-video.cloud.ru` (`185.31.113.248`), `cdn.cloud.ru` (`185.31.113.248`), `cdn.selectel.ru` (`185.31.113.61`), `cdn.uxfeedback.ru` (`185.31.113.61`), `img.vkusvill.ru` (`185.31.113.61`), `st.top100.ru` (`185.31.113.248`), `static.avito.ru` (`185.31.113.54`), `static.videonow.ru` (`185.31.113.248`), `www.avito.st` (`185.31.113.54`) |
-| `185.31.114.0/24` | `185.31.112.0/22` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`185.31.114.61`), `cdn.selectel.ru` (`185.31.114.61`), `cdn.t-bank-app.ru` (`185.31.114.57`), `cdn.t-static.ru` (`185.31.114.57`), `cdn.tbank-online.com` (`185.31.114.57`), `cdn.uxfeedback.ru` (`185.31.114.61`), `certs.t-bank-app.ru` (`185.31.114.57`), `img.vkusvill.ru` (`185.31.114.61`), `mobile-bank-cdn-fb.tinkoff.ru` (`185.31.114.57`), `sso-forms-prod.t-static.ru` (`185.31.114.57`), `www.cdn-tinkoff.ru` (`185.31.114.57`) |
+| `185.31.113.0/24` | `185.31.112.0/22` | `20.img.avito.st` (`185.31.113.54`), `30.img.avito.st` (`185.31.113.54`), `40.img.avito.st` (`185.31.113.54`), `50.img.avito.st` (`185.31.113.54`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`185.31.113.61`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`185.31.113.90`), `ads-storage.avito.ru` (`185.31.113.54`), `cdn-video.cloud.ru` (`185.31.113.248`), `cdn.cloud.ru` (`185.31.113.248`), `cdn.selectel.ru` (`185.31.113.61`), `cdn.uxfeedback.ru` (`185.31.113.61`), `img.vkusvill.ru` (`185.31.113.61`), `st.top100.ru` (`185.31.113.248`), `static.avito.ru` (`185.31.113.54`), `static.videonow.ru` (`185.31.113.248`), `www.avito.st` (`185.31.113.54`) |
+| `185.31.114.0/24` | `185.31.112.0/22` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`185.31.114.61`), `cdn.selectel.ru` (`185.31.114.61`), `cdn.t-bank-app.ru` (`185.31.114.57`), `cdn.t-static.ru` (`185.31.114.57`), `cdn.tbank-online.com` (`185.31.114.57`), `cdn.uxfeedback.ru` (`185.31.114.61`), `certs.t-bank-app.ru` (`185.31.114.57`), `img.vkusvill.ru` (`185.31.114.61`), `imgproxy-cdn.tbank-online.com` (`185.31.114.57`), `mobile-bank-cdn-fb.tinkoff.ru` (`185.31.114.57`), `sso-forms-prod.t-static.ru` (`185.31.114.57`), `www.cdn-tinkoff.ru` (`185.31.114.57`) |
 | `185.31.115.0/24` | `185.31.112.0/22` | Ручной импорт |
 
 ## AS57452 — Summit Systems Ltd.
@@ -8790,6 +9540,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `37.230.147.0/24` | `37.230.128.0/17` | Ручной импорт |
 
+## AS57712 — NPF SOFTVIDEO Ltd.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `176.106.240.0/20` | `176.106.241.127/32` | Ручное разрешение `torrent` |
+
 ## AS57724 — DDOS-GUARD LTD
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -8848,7 +9604,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `185.214.76.0/22` | `185.214.76.0/22` | `cdn-c.skcrtxr.com` (`185.214.76.148`), `cdn-s01.rambler.ru` (`185.214.76.148`), `cdn-v.skcrtxr.com` (`185.214.76.148`), `cdn-video.cloud.ru` (`185.214.76.148`), `cdn.cloud.ru` (`185.214.76.148`), `cdn.skcrtxr.com` (`185.214.76.148`), `cstatic-ru-cv.weborama-tech.ru` (`185.214.76.148`), `st.top100.ru` (`185.214.76.148`) |
+| `185.214.76.0/22` | `185.214.76.0/22` | `cdn-c.skcrtxr.com` (`185.214.76.148`), `cdn-s01.rambler.ru` (`185.214.76.148`), `cdn-v.skcrtxr.com` (`185.214.76.148`), `cdn-video.cloud.ru` (`185.214.76.148`), `cdn.cloud.ru` (`185.214.76.148`), `cdn.dsp-rambler.ru` (`185.214.76.148`), `cdn.skcrtxr.com` (`185.214.76.148`), `cstatic-ru-cv.weborama-tech.ru` (`185.214.76.148`), `st.top100.ru` (`185.214.76.148`) |
 
 ## AS58255 — Institute for Nuclear Research of the Russian Academy of Sciences
 
@@ -8898,6 +9654,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
+| `23.111.12.0/22` | `23.111.14.114/32` | Ручное разрешение `torrent` |
+| `23.111.14.0/23` | `23.111.14.114/32` | Ручное разрешение `torrent` |
 | `173.234.14.0/23` | `173.234.14.0/23` | `extreme-ip-lookup.com` (`173.234.15.118`) |
 
 ## AS59437 — Northern Data AG
@@ -8982,14 +9740,16 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `37.19.203.0/24` | `37.19.203.0/24` | `cdn.consentmanager.net` (`37.19.203.48`), `cdn.consentmanager.net` (`37.19.203.49`), `fonts.bunny.net` (`37.19.203.178`) |
 | `37.19.214.0/23` | `37.19.214.0/23` | `fonts.bunny.net` (`37.19.215.33`) |
-| `37.19.218.0/24` | `37.19.218.0/24` | `cdn.consentmanager.net` (`37.19.218.109`) |
+| `37.19.218.0/24` | `37.19.218.0/24` | `cdn.consentmanager.net` (`37.19.218.108`), `cdn.consentmanager.net` (`37.19.218.109`) |
 | `79.127.133.0/24` | `79.127.133.0/24` | `cdn.consentmanager.net` (`79.127.133.13`) |
 | `79.127.138.0/24` | `79.127.138.0/24` | `cdn.consentmanager.net` (`79.127.138.14`), `cdn.consentmanager.net` (`79.127.138.15`), `cdn.consentmanager.net` (`79.127.138.17`), `cdn.consentmanager.net` (`79.127.138.18`), `cdn.consentmanager.net` (`79.127.138.20`), `cdn.consentmanager.net` (`79.127.138.21`), `cdn.consentmanager.net` (`79.127.138.28`), `cdn.consentmanager.net` (`79.127.138.29`), `cdn.consentmanager.net` (`79.127.138.30`) |
+| `79.127.178.0/24` | `79.127.178.0/24` | `cdn.consentmanager.net` (`79.127.178.161`), `cdn.consentmanager.net` (`79.127.178.162`), `cdn.consentmanager.net` (`79.127.178.167`), `cdn.consentmanager.net` (`79.127.178.168`), `cdn.consentmanager.net` (`79.127.178.53`), `cdn.consentmanager.net` (`79.127.178.54`), `cdn.consentmanager.net` (`79.127.178.56`), `cdn.consentmanager.net` (`79.127.178.57`) |
 | `79.127.211.0/24` | `79.127.211.0/24` | `cdn.consentmanager.net` (`79.127.211.89`), `cdn.consentmanager.net` (`79.127.211.90`) |
 | `79.127.216.0/24` | `79.127.216.0/24` | `cdn.consentmanager.net` (`79.127.216.203`), `cdn.consentmanager.net` (`79.127.216.204`) |
 | `79.127.242.0/23` | `79.127.242.0/23` | `fonts.bunny.net` (`79.127.243.187`) |
 | `84.17.37.0/24` | `84.17.37.0/24` | `fonts.bunny.net` (`84.17.37.214`) |
-| `84.17.46.0/23` | `84.17.46.0/23` | `fonts.bunny.net` (`84.17.46.49`), `fonts.bunny.net` (`84.17.46.53`) |
+| `84.17.38.0/23` | `84.17.38.0/23` | `fonts.bunny.net` (`84.17.38.250`) |
+| `84.17.46.0/23` | `84.17.46.0/23` | `fonts.bunny.net` (`84.17.46.49`), `fonts.bunny.net` (`84.17.46.53`), `fonts.bunny.net` (`84.17.46.54`) |
 | `84.17.50.0/23` | `84.17.50.0/23` | `cdn.consentmanager.net` (`84.17.50.23`), `cdn.consentmanager.net` (`84.17.50.24`), `cdn.consentmanager.net` (`84.17.50.8`), `cdn.consentmanager.net` (`84.17.50.9`) |
 | `84.17.58.0/23` | `84.17.58.0/23` | `fonts.bunny.net` (`84.17.59.115`), `fonts.bunny.net` (`84.17.59.120`) |
 | `87.249.137.0/24` | `87.249.137.0/24` | `cdn.consentmanager.net` (`87.249.137.2`), `cdn.consentmanager.net` (`87.249.137.3`) |
@@ -8998,14 +9758,19 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `89.222.125.0/24` | `89.222.125.0/24` | `cdn.consentmanager.net` (`89.222.125.2`), `cdn.consentmanager.net` (`89.222.125.5`), `cdn.consentmanager.net` (`89.222.125.6`) |
 | `95.173.199.0/24` | `95.173.199.0/24` | `cdn.consentmanager.net` (`95.173.199.21`), `cdn.consentmanager.net` (`95.173.199.22`), `cdn.consentmanager.net` (`95.173.199.24`), `cdn.consentmanager.net` (`95.173.199.25`) |
 | `95.173.205.0/24` | `95.173.205.0/24` | `cdn.consentmanager.net` (`95.173.205.14`), `cdn.consentmanager.net` (`95.173.205.15`) |
-| `109.61.83.0/24` | `109.61.83.0/24` | `fonts.bunny.net` (`109.61.83.251`) |
+| `109.61.83.0/24` | `109.61.83.0/24` | `fonts.bunny.net` (`109.61.83.251`), `fonts.bunny.net` (`109.61.83.98`) |
 | `109.61.88.0/24` | `109.61.88.0/24` | `cdn.consentmanager.net` (`109.61.88.153`), `cdn.consentmanager.net` (`109.61.88.154`) |
+| `109.61.94.0/24` | `109.61.94.0/24` | `cdn.consentmanager.net` (`109.61.94.87`) |
+| `121.127.45.0/24` | `121.127.45.0/24` | `cdn.consentmanager.net` (`121.127.45.81`) |
 | `121.127.46.0/24` | `121.127.46.0/24` | `fonts.bunny.net` (`121.127.46.11`) |
+| `138.199.8.0/23` | `138.199.8.0/23` | `fonts.bunny.net` (`138.199.9.104`) |
 | `138.199.17.0/24` | `138.199.17.0/24` | `cdn.consentmanager.net` (`138.199.17.171`), `cdn.consentmanager.net` (`138.199.17.172`) |
 | `138.199.36.0/23` | `138.199.36.0/23` | `fonts.bunny.net` (`138.199.36.7`) |
+| `138.199.40.0/23` | `138.199.40.0/23` | `fonts.bunny.net` (`138.199.40.58`) |
 | `138.199.46.0/24` | `138.199.46.0/24` | `fonts.bunny.net` (`138.199.46.65`), `fonts.bunny.net` (`138.199.46.68`) |
 | `143.244.45.0/24` | `143.244.45.0/24` | `fonts.bunny.net` (`143.244.45.177`) |
 | `143.244.48.0/22` | `143.244.48.0/22` | `fonts.bunny.net` (`143.244.49.179`) |
+| `143.244.56.0/23` | `143.244.56.0/23` | `fonts.bunny.net` (`143.244.56.49`), `fonts.bunny.net` (`143.244.56.50`) |
 | `152.233.2.0/24` | `152.233.2.0/24` | `cdn.consentmanager.net` (`152.233.2.12`), `cdn.consentmanager.net` (`152.233.2.15`) |
 | `152.233.22.0/23` | `152.233.22.0/23` | `fonts.bunny.net` (`152.233.22.100`), `fonts.bunny.net` (`152.233.22.98`) |
 | `152.233.43.0/24` | `152.233.43.0/24` | `cdn.consentmanager.net` (`152.233.43.135`), `cdn.consentmanager.net` (`152.233.43.136`) |
@@ -9015,13 +9780,14 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `169.150.215.0/24` | `169.150.215.0/24` | `fonts.bunny.net` (`169.150.215.115`) |
 | `169.150.219.0/24` | `169.150.219.0/24` | `fonts.bunny.net` (`169.150.219.114`) |
 | `169.150.242.0/24` | `169.150.242.0/24` | `cdn.consentmanager.net` (`169.150.242.139`) |
-| `169.150.247.0/24` | `169.150.247.0/24` | `fonts.bunny.net` (`169.150.247.33`) |
+| `169.150.247.0/24` | `169.150.247.0/24` | `fonts.bunny.net` (`169.150.247.33`), `fonts.bunny.net` (`169.150.247.40`) |
 | `185.24.11.0/24` | `185.24.11.0/24` | `fonts.bunny.net` (`185.24.11.19`), `fonts.bunny.net` (`185.24.11.22`) |
 | `185.76.9.0/24` | `185.76.9.0/24` | `cdn.consentmanager.net` (`185.76.9.11`), `cdn.consentmanager.net` (`185.76.9.12`), `cdn.consentmanager.net` (`185.76.9.27`) |
 | `185.76.11.0/24` | `185.76.11.0/24` | `cdn.consentmanager.net` (`185.76.11.120`), `cdn.consentmanager.net` (`185.76.11.121`), `cdn.consentmanager.net` (`185.76.11.65`), `cdn.consentmanager.net` (`185.76.11.66`) |
-| `185.93.2.0/24` | `185.93.2.0/23` | `fonts.bunny.net` (`185.93.2.251`) |
+| `185.93.2.0/24` | `185.93.2.0/23` | `cdn.consentmanager.net` (`185.93.2.11`), `cdn.consentmanager.net` (`185.93.2.12`), `cdn.consentmanager.net` (`185.93.2.8`), `cdn.consentmanager.net` (`185.93.2.9`), `fonts.bunny.net` (`185.93.2.251`) |
 | `185.93.3.0/24` | `185.93.2.0/23` | `cdn.consentmanager.net` (`185.93.3.4`), `cdn.consentmanager.net` (`185.93.3.5`), `fonts.bunny.net` (`185.93.3.244`) |
 | `185.102.217.0/24` | `185.102.217.0/24` | `fonts.bunny.net` (`185.102.217.65`) |
+| `195.181.162.0/23` | `195.181.162.0/23` | `fonts.bunny.net` (`195.181.163.203`) |
 | `195.181.166.0/24` | `195.181.166.0/24` | `fonts.bunny.net` (`195.181.166.158`) |
 | `195.181.172.0/23` | `195.181.172.0/22` | `cdn.consentmanager.net` (`195.181.172.2`), `cdn.consentmanager.net` (`195.181.172.3`), `cdn.consentmanager.net` (`195.181.172.5`), `cdn.consentmanager.net` (`195.181.172.6`) |
 | `195.181.174.0/23` | `195.181.172.0/22` | `cdn.consentmanager.net` (`195.181.175.40`), `cdn.consentmanager.net` (`195.181.175.41`) |
@@ -9098,6 +9864,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.186.186.0/24` | `185.186.184.0/22` | `api.profi.ru` (`185.186.186.144`), `api.profi.ru` (`185.186.186.145`), `cdn.profi.ru` (`185.186.186.156`), `cdn.profi.ru` (`185.186.186.157`), `profi.ru` (`185.186.186.140`), `profi.ru` (`185.186.186.141`) |
 | `185.186.187.0/24` | `185.186.184.0/22` | `logs.profi.ru` (`185.186.187.84`) |
 
+## AS60592 — Gransy s.r.o.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `46.8.8.0/24` | `46.8.8.220/32`, `46.8.8.222/31`, `46.8.8.224/30`, `46.8.8.228/31` | Ручное разрешение `torrent` |
+
 ## AS60716 — JSC "IskraUralTEL"
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -9114,8 +9886,8 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `85.92.120.0/23` | `85.92.120.0/23` | `20.img.avito.st` (`85.92.120.42`), `30.img.avito.st` (`85.92.120.42`), `cdn.retailrocket.ru` (`85.92.120.46`), `www.avito.st` (`85.92.120.42`) |
-| `85.92.120.0/24` | `85.92.120.0/23` | `20.img.avito.st` (`85.92.120.42`), `30.img.avito.st` (`85.92.120.42`), `cdn.retailrocket.ru` (`85.92.120.46`), `www.avito.st` (`85.92.120.42`) |
+| `85.92.120.0/23` | `85.92.120.0/23` | `20.img.avito.st` (`85.92.120.42`), `30.img.avito.st` (`85.92.120.42`), `cdn.retailrocket.ru` (`85.92.120.46`), `static.avito.ru` (`85.92.120.42`), `www.avito.st` (`85.92.120.42`) |
+| `85.92.120.0/24` | `85.92.120.0/23` | `20.img.avito.st` (`85.92.120.42`), `30.img.avito.st` (`85.92.120.42`), `cdn.retailrocket.ru` (`85.92.120.46`), `static.avito.ru` (`85.92.120.42`), `www.avito.st` (`85.92.120.42`) |
 | `85.92.121.0/24` | `85.92.120.0/23` | Нет наблюдений |
 
 ## AS60771 — Comiten Corp LLC
@@ -9135,6 +9907,11 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `37.48.64.0/18` | `37.48.64.0/18` | `extreme-ip-lookup.com` (`37.48.65.182`) |
+| `82.192.64.0/19` | `82.192.67.238/32` | Ручное разрешение `torrent` |
+| `85.17.0.0/16` | `85.17.55.112/32` | Ручное разрешение `torrent` |
+| `89.149.192.0/18` | `89.149.242.167/32` | Ручное разрешение `torrent` |
+| `178.162.128.0/18` | `178.162.174.46/32`, `178.162.174.102/32` | Ручное разрешение `torrent` |
+| `178.162.174.0/23` | `178.162.174.46/32`, `178.162.174.102/32` | Ручное разрешение `torrent` |
 
 ## AS60837 — AO First Container Terminal
 
@@ -9172,6 +9949,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `95.172.136.0/24` | `95.172.136.0/24` | `almetevsk.taximaxim.ru` (`95.172.136.2`), `leninogorsk.taximaxim.ru` (`95.172.136.2`) |
+
+## AS61138 — Zappie Host LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.121.168.0/24` | `185.121.168.96/32` | Ручное разрешение `torrent` |
 
 ## AS61178 — LLC VK (Digital Transformation Plus LLC)
 
@@ -9252,11 +10035,11 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `37.0.126.0/24` | `37.0.120.0/21` | Нет наблюдений |
 | `37.0.127.0/24` | `37.0.120.0/21` | `kimberlite.io` (`37.0.127.86`), `kimberlite.io` (`37.0.127.87`), `kimberlite.io` (`37.0.127.91`), `kimberlite.io` (`37.0.127.92`), `match.ohmy.bid` (`37.0.127.198`), `match.ohmy.bid` (`37.0.127.199`), `match.ohmy.bid` (`37.0.127.200`), `match.ohmy.bid` (`37.0.127.201`), `match.ohmy.bid` (`37.0.127.202`), `match.ohmy.bid` (`37.0.127.203`), `match.ohmy.bid` (`37.0.127.204`), `match.ohmy.bid` (`37.0.127.205`), `match.ohmy.bid` (`37.0.127.206`), `match.ohmy.bid` (`37.0.127.207`), `match.ohmy.bid` (`37.0.127.208`) |
 | `46.21.255.0/24` | `46.21.255.0/24` | Ручной импорт |
-| `62.76.88.0/22` | `62.76.88.0/22` | `downloads.upd.kaspersky.com` (`62.76.91.139`), `s02.upd.kaspersky.com` (`62.76.91.139`), `s03.upd.kaspersky.com` (`62.76.91.139`), `s04.upd.kaspersky.com` (`62.76.91.139`), `s17.upd.kaspersky.com` (`62.76.91.139`), `s19.upd.kaspersky.com` (`62.76.91.139`) |
+| `62.76.88.0/22` | `62.76.88.0/22` | `downloads.upd.kaspersky.com` (`62.76.91.139`), `s02.upd.kaspersky.com` (`62.76.91.139`), `s03.upd.kaspersky.com` (`62.76.91.139`), `s04.upd.kaspersky.com` (`62.76.91.139`), `s17.upd.kaspersky.com` (`62.76.91.139`), `s18.upd.kaspersky.com` (`62.76.91.139`), `s19.upd.kaspersky.com` (`62.76.91.139`) |
 | `62.76.88.0/24` | `62.76.88.0/22` | Нет наблюдений |
 | `62.76.89.0/24` | `62.76.88.0/22` | Нет наблюдений |
 | `62.76.90.0/24` | `62.76.88.0/22` | Нет наблюдений |
-| `62.76.91.0/24` | `62.76.88.0/22` | `downloads.upd.kaspersky.com` (`62.76.91.139`), `s02.upd.kaspersky.com` (`62.76.91.139`), `s03.upd.kaspersky.com` (`62.76.91.139`), `s04.upd.kaspersky.com` (`62.76.91.139`), `s17.upd.kaspersky.com` (`62.76.91.139`), `s19.upd.kaspersky.com` (`62.76.91.139`) |
+| `62.76.91.0/24` | `62.76.88.0/22` | `downloads.upd.kaspersky.com` (`62.76.91.139`), `s02.upd.kaspersky.com` (`62.76.91.139`), `s03.upd.kaspersky.com` (`62.76.91.139`), `s04.upd.kaspersky.com` (`62.76.91.139`), `s17.upd.kaspersky.com` (`62.76.91.139`), `s18.upd.kaspersky.com` (`62.76.91.139`), `s19.upd.kaspersky.com` (`62.76.91.139`) |
 | `91.107.86.0/23` | `91.107.86.0/23` | `stat1.clickfraud.ru` (`91.107.87.76`) |
 | `91.107.86.0/24` | `91.107.86.0/23` | Нет наблюдений |
 | `91.107.87.0/24` | `91.107.86.0/23` | `stat1.clickfraud.ru` (`91.107.87.76`) |
@@ -9266,9 +10049,9 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.40.28.0/22` | `185.40.28.0/22` | `cdnnew.video-mech.ru` (`185.40.31.91`), `cdnnew.video-mech.ru` (`185.40.31.92`) |
 | `185.40.30.0/24` | `185.40.28.0/22` | Нет наблюдений |
 | `185.40.31.0/24` | `185.40.28.0/22` | `cdnnew.video-mech.ru` (`185.40.31.91`), `cdnnew.video-mech.ru` (`185.40.31.92`) |
-| `212.8.232.0/22` | `212.8.232.0/22` | `crl.kaspersky.com` (`212.8.233.173`), `s13.upd.kaspersky.com` (`212.8.233.167`), `s14.upd.kaspersky.com` (`212.8.233.167`), `s15.upd.kaspersky.com` (`212.8.233.167`), `s18.upd.kaspersky.com` (`212.8.233.167`), `s19.upd.kaspersky.com` (`212.8.233.167`) |
+| `212.8.232.0/22` | `212.8.232.0/22` | `crl.kaspersky.com` (`212.8.233.173`), `s11.upd.kaspersky.com` (`212.8.233.167`), `s13.upd.kaspersky.com` (`212.8.233.167`), `s14.upd.kaspersky.com` (`212.8.233.167`), `s15.upd.kaspersky.com` (`212.8.233.167`), `s18.upd.kaspersky.com` (`212.8.233.167`), `s19.upd.kaspersky.com` (`212.8.233.167`) |
 | `212.8.232.0/24` | `212.8.232.0/22` | Нет наблюдений |
-| `212.8.233.0/24` | `212.8.232.0/22` | `crl.kaspersky.com` (`212.8.233.173`), `s13.upd.kaspersky.com` (`212.8.233.167`), `s14.upd.kaspersky.com` (`212.8.233.167`), `s15.upd.kaspersky.com` (`212.8.233.167`), `s18.upd.kaspersky.com` (`212.8.233.167`), `s19.upd.kaspersky.com` (`212.8.233.167`) |
+| `212.8.233.0/24` | `212.8.232.0/22` | `crl.kaspersky.com` (`212.8.233.173`), `s11.upd.kaspersky.com` (`212.8.233.167`), `s13.upd.kaspersky.com` (`212.8.233.167`), `s14.upd.kaspersky.com` (`212.8.233.167`), `s15.upd.kaspersky.com` (`212.8.233.167`), `s18.upd.kaspersky.com` (`212.8.233.167`), `s19.upd.kaspersky.com` (`212.8.233.167`) |
 | `212.8.234.0/24` | `212.8.232.0/22` | Нет наблюдений |
 | `212.8.235.0/24` | `212.8.232.0/22` | Нет наблюдений |
 | `217.199.220.0/24` | `217.199.220.0/24` | `sync.dsp.solta.io` (`217.199.220.72`), `sync.dsp.solta.io` (`217.199.220.73`) |
@@ -9362,6 +10145,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `134.195.197.0/24` | `134.195.197.0/24` | `fonts.bunny.net` (`134.195.197.135`) |
+| `134.195.198.0/24` | `134.195.198.230/32` | Ручное разрешение `torrent` |
 
 ## AS62610 — Zenlayer Inc
 
@@ -9386,6 +10170,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `38.91.100.0/23` | `38.91.100.0/23` | `extreme-ip-lookup.com` (`38.91.101.186`) |
+| `142.202.48.0/24` | `142.202.48.88/32` | Ручное разрешение `torrent` |
 | `216.106.188.0/24` | `216.106.188.0/24` | `extreme-ip-lookup.com` (`216.106.188.200`) |
 | `216.152.144.0/24` | `216.152.144.0/24` | `20.img.avito.st` (`216.152.144.199`), `30.img.avito.st` (`216.152.144.199`), `50.img.avito.st` (`216.152.144.199`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`216.152.144.222`), `ads-storage.avito.ru` (`216.152.144.199`), `cdn-2.facecast.net` (`216.152.144.226`), `cdn.cloud.ru` (`216.152.144.252`), `cdn.retailrocket.ru` (`216.152.144.211`), `img.vkusvill.ru` (`216.152.144.252`), `static.avito.ru` (`216.152.144.199`), `static.okko.tv` (`216.152.144.222`), `www.avito.st` (`216.152.144.199`) |
 
@@ -9465,11 +10250,38 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `5.188.222.0/24` | `5.188.0.0/16` | Ручной импорт |
 
+## AS135097 — LUOGELANG (FRANCE) LIMITED
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `154.212.192.0/18` | `154.212.206.56/32` | Ручное разрешение `torrent` |
+
+## AS135600 — Whiz Communications Pte Ltd
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `38.72.80.0/21` | `38.72.84.234/32` | Ручное разрешение `torrent` |
+
 ## AS135905 — Vietnam P&T
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `103.151.240.0/24` | `103.151.240.0/24` | `ir-20.ozone.ru` (`103.151.240.252`), `ir-20.ozone.ru` (`103.151.240.253`) |
+
+## AS136525 — Wancom (Pvt) Ltd.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `182.190.213.0/24` | `182.190.213.192/32` | Ручное разрешение `torrent` |
+
+## AS136809 — FAST ZONE IT
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `177.122.26.0/24` | `177.122.26.0/24` | Входной ASN `AS51115` |
+| `177.122.76.0/24` | `177.122.76.0/24` | Входной ASN `AS51115` |
+| `177.122.192.0/24` | `177.122.192.0/22` | Входной ASN `AS51115` |
+| `177.122.193.0/24` | `177.122.192.0/22` | Входной ASN `AS51115` |
 
 ## AS136907 — Huawei Cloud
 
@@ -9479,6 +10291,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `101.46.32.0/20` | `101.46.32.0/20` | `foquz.kaspersky.com` (`101.46.46.29`), `services.ucp.kaspersky-labs.com` (`101.46.38.225`) |
 | `110.238.80.0/20` | `110.238.80.0/20` | `match.360yield.com` (`110.238.82.182`) |
 | `111.91.0.0/20` | `111.91.0.0/20` | `match.360yield.com` (`111.91.0.119`) |
+| `183.87.128.0/20` | `183.87.136.19/32` | Ручное разрешение `torrent` |
 
 ## AS137410 — MiM Digital Marketing Solution Ltd.
 
@@ -9509,6 +10322,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `156.225.109.0/24` | `156.225.109.0/24` | `ir-20.ozone.ru` (`156.225.109.3`) |
 | `156.238.128.0/24` | `156.238.128.0/24` | `ir-20.ozone.ru` (`156.238.128.68`) |
 
+## AS141342 — FIBERISH (PVT) LTD
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `202.63.202.0/24` | `202.63.202.69/32` | Ручное разрешение `torrent` |
+
+## AS141610 — PT Nusa Data Multimedia
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `38.52.147.0/24` | `38.52.147.22/32` | Ручное разрешение `torrent` |
+
 ## AS141825 — EXTREME COMPUTE TECHNOLOGIES PRIVATE LIMITED
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -9532,6 +10357,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `37.128.250.0/24` | `37.128.240.0/20` | Нет наблюдений |
+
+## AS153312 — BTIT Consulting Limited
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `160.30.240.0/23` | `160.30.240.158/32` | Ручное разрешение `torrent` |
+
+## AS154653 — ParkLogic Pty Ltd
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `162.4.84.0/24` | `162.4.84.215/32` | Ручное разрешение `torrent` |
 
 ## AS196695 — NetOne Rus JSC
 
@@ -9629,12 +10466,19 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `91.236.49.0/24` | `91.236.48.0/22` | Входной ASN `AS197482` |
 | `91.236.50.0/24` | `91.236.48.0/22` | Входной ASN `AS197482` |
 | `91.236.51.0/24` | `91.236.48.0/22` | `2gis.ru` (`91.236.51.50`), `captcha.2gis.ru` (`91.236.51.50`) |
+| `177.122.195.0/24` | `177.122.192.0/22` | Входной ASN `AS197482` |
 
 ## AS197535 — LLC "Svyazenergo"
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `37.230.146.0/24` | `37.230.128.0/17` | Ручной импорт |
+
+## AS197540 — netcup GmbH
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.216.176.0/22` | `185.216.179.62/32` | Ручное разрешение `torrent` |
 
 ## AS197571 — LLC "Search portal Sputnik"
 
@@ -9655,10 +10499,10 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `31.31.196.0/24` | `31.31.196.0/24` | Ручной импорт |
 | `31.177.75.0/24` | `31.177.64.0/19` | Ручной импорт |
 | `80.78.249.0/24` | `80.78.249.0/24` | `tt.ttarget.ru` (`80.78.249.254`) |
-| `89.108.72.0/22` | `89.108.72.0/22` | `c.pravo.ru` (`89.108.74.51`), `pravo.ru` (`89.108.74.51`), `service.pravo.ru` (`89.108.74.51`), `storage.pravo.ru` (`89.108.74.51`) |
+| `89.108.72.0/22` | `89.108.72.0/22` | `c.pravo.ru` (`89.108.74.51`), `calltouch.weborama.io` (`89.108.74.153`), `pravo.ru` (`89.108.74.51`), `service.pravo.ru` (`89.108.74.51`), `storage.pravo.ru` (`89.108.74.51`) |
 | `89.108.72.0/24` | `89.108.72.0/22` | Нет наблюдений |
 | `89.108.73.0/24` | `89.108.72.0/22` | Нет наблюдений |
-| `89.108.74.0/24` | `89.108.72.0/22` | `c.pravo.ru` (`89.108.74.51`), `pravo.ru` (`89.108.74.51`), `service.pravo.ru` (`89.108.74.51`), `storage.pravo.ru` (`89.108.74.51`) |
+| `89.108.74.0/24` | `89.108.72.0/22` | `c.pravo.ru` (`89.108.74.51`), `calltouch.weborama.io` (`89.108.74.153`), `pravo.ru` (`89.108.74.51`), `service.pravo.ru` (`89.108.74.51`), `storage.pravo.ru` (`89.108.74.51`) |
 | `89.108.75.0/24` | `89.108.72.0/22` | Нет наблюдений |
 | `89.108.80.0/24` | `89.108.80.0/24` | `wcm-ru.frontend.weborama.fr` (`89.108.80.101`), `wcm-ru.frontend.weborama.fr` (`89.108.80.102`), `wcm-ru.frontend.weborama.fr` (`89.108.80.103`), `wcm-ru.frontend.weborama.fr` (`89.108.80.104`), `wcm.weborama-tech.ru` (`89.108.80.101`), `wcm.weborama-tech.ru` (`89.108.80.102`), `wcm.weborama-tech.ru` (`89.108.80.103`), `wcm.weborama-tech.ru` (`89.108.80.104`) |
 | `89.108.116.0/22` | `89.108.116.0/22` | `x01.aidata.io` (`89.108.119.28`), `x01.aidata.io` (`89.108.119.43`) |
@@ -9705,7 +10549,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `194.67.66.0/24` | `194.67.64.0/20` | Ручной импорт |
 | `194.67.67.0/24` | `194.67.64.0/20` | Ручной импорт |
 | `194.67.68.0/24` | `194.67.64.0/20` | Ручной импорт |
-| `194.67.71.0/24` | `194.67.64.0/20` | `adfox-hb-bidder.rutarget.ru` (`194.67.71.142`), `adfox-hb-bidder.rutarget.ru` (`194.67.71.175`), `adriver-sync.rutarget.ru` (`194.67.71.154`), `adriver-sync.rutarget.ru` (`194.67.71.171`), `adriver-sync.rutarget.ru` (`194.67.71.196`), `adriver-sync.rutarget.ru` (`194.67.71.26`), `adriver-sync.rutarget.ru` (`194.67.71.3`), `crm.deepcall.ru` (`194.67.71.194`), `rutarget.ru` (`194.67.71.105`), `rutarget.ru` (`194.67.71.114`), `rutarget.ru` (`194.67.71.119`), `rutarget.ru` (`194.67.71.139`), `rutarget.ru` (`194.67.71.13`), `rutarget.ru` (`194.67.71.15`), `rutarget.ru` (`194.67.71.183`), `solta-sync.rutarget.ru` (`194.67.71.147`), `solta-sync.rutarget.ru` (`194.67.71.30`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.120`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.162`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.182`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.199`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.25`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.43`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.48`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.75`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.77`), `yandex-sync.rutarget.ru` (`194.67.71.110`), `yandex-sync.rutarget.ru` (`194.67.71.171`), `yandex-sync.rutarget.ru` (`194.67.71.17`), `yandex-sync.rutarget.ru` (`194.67.71.187`), `yandex-sync.rutarget.ru` (`194.67.71.29`), `yandex-sync.rutarget.ru` (`194.67.71.38`), `yandex-sync.rutarget.ru` (`194.67.71.42`), `yandex-sync.rutarget.ru` (`194.67.71.4`), `yandex-sync.rutarget.ru` (`194.67.71.74`), `yandex-sync.rutarget.ru` (`194.67.71.77`), `yandex-sync.rutarget.ru` (`194.67.71.91`) |
+| `194.67.71.0/24` | `194.67.64.0/20` | `adfox-hb-bidder.rutarget.ru` (`194.67.71.142`), `adfox-hb-bidder.rutarget.ru` (`194.67.71.175`), `adriver-sync.rutarget.ru` (`194.67.71.154`), `adriver-sync.rutarget.ru` (`194.67.71.171`), `adriver-sync.rutarget.ru` (`194.67.71.196`), `adriver-sync.rutarget.ru` (`194.67.71.26`), `adriver-sync.rutarget.ru` (`194.67.71.3`), `adriver-sync.rutarget.ru` (`194.67.71.45`), `crm.deepcall.ru` (`194.67.71.194`), `rutarget.ru` (`194.67.71.105`), `rutarget.ru` (`194.67.71.114`), `rutarget.ru` (`194.67.71.119`), `rutarget.ru` (`194.67.71.139`), `rutarget.ru` (`194.67.71.13`), `rutarget.ru` (`194.67.71.15`), `rutarget.ru` (`194.67.71.183`), `solta-sync.rutarget.ru` (`194.67.71.147`), `solta-sync.rutarget.ru` (`194.67.71.176`), `solta-sync.rutarget.ru` (`194.67.71.17`), `solta-sync.rutarget.ru` (`194.67.71.30`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.120`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.162`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.182`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.199`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.25`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.43`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.48`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.75`), `yandex-dmp-sync.rutarget.ru` (`194.67.71.77`), `yandex-sync.rutarget.ru` (`194.67.71.110`), `yandex-sync.rutarget.ru` (`194.67.71.171`), `yandex-sync.rutarget.ru` (`194.67.71.17`), `yandex-sync.rutarget.ru` (`194.67.71.187`), `yandex-sync.rutarget.ru` (`194.67.71.29`), `yandex-sync.rutarget.ru` (`194.67.71.38`), `yandex-sync.rutarget.ru` (`194.67.71.42`), `yandex-sync.rutarget.ru` (`194.67.71.4`), `yandex-sync.rutarget.ru` (`194.67.71.74`), `yandex-sync.rutarget.ru` (`194.67.71.77`), `yandex-sync.rutarget.ru` (`194.67.71.91`) |
 | `194.67.72.0/24` | `194.67.64.0/20` | `event-logger-bff.svc.reg.ru` (`194.67.72.33`), `external.login.reg.ru` (`194.67.72.32`), `header-bff.svc.reg.ru` (`194.67.72.33`), `login.reg.ru` (`194.67.72.32`), `reg.ru` (`194.67.72.31`), `showcase-static.reg.ru` (`194.67.72.36`), `sw.reg.ru` (`194.67.72.43`), `sw.reg.ru` (`194.67.72.44`), `www.reg.ru` (`194.67.72.31`) |
 | `194.67.74.0/24` | `194.67.64.0/20` | Ручной импорт |
 | `194.67.75.0/24` | `194.67.64.0/20` | Ручной импорт |
@@ -10185,6 +11029,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `195.161.52.0/23` | `195.161.0.0/16` | Нет наблюдений |
 
+## AS199952 — AVATEL TELECOM, SA
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.227.8.0/22` | `185.227.11.20/32` | Ручное разрешение `torrent` |
+
 ## AS200095 — AGENTSTVO-E Ltd
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -10196,32 +11046,32 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `37.203.128.0/24` | `37.203.128.0/23` | `crl.kaspersky.com` (`37.203.128.12`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.18`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.51`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.55`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.59`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.18`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.51`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.55`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.59`), `downloads.upd.kaspersky.com` (`37.203.128.10`), `s10.upd.kaspersky.com` (`37.203.128.10`), `s11.upd.kaspersky.com` (`37.203.128.10`), `s12.upd.kaspersky.com` (`37.203.128.10`), `s13.upd.kaspersky.com` (`37.203.128.10`) |
+| `37.203.128.0/24` | `37.203.128.0/23` | `crl.kaspersky.com` (`37.203.128.12`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.18`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.51`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.55`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.128.59`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.18`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.51`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.55`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.128.59`), `downloads.upd.kaspersky.com` (`37.203.128.10`), `s10.upd.kaspersky.com` (`37.203.128.10`), `s11.upd.kaspersky.com` (`37.203.128.10`), `s12.upd.kaspersky.com` (`37.203.128.10`), `s13.upd.kaspersky.com` (`37.203.128.10`), `s15.upd.kaspersky.com` (`37.203.128.10`), `s17.upd.kaspersky.com` (`37.203.128.10`) |
 | `37.203.129.0/24` | `37.203.128.0/23` | `crl.kaspersky.com` (`37.203.129.7`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.129.51`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.129.55`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.129.59`), `dc1-file.ksn.kaspersky-labs.com` (`37.203.129.88`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.129.51`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.129.55`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.129.59`), `dc1-st.ksn.kaspersky-labs.com` (`37.203.129.88`), `downloads.upd.kaspersky.com` (`37.203.129.5`), `s10.upd.kaspersky.com` (`37.203.129.5`), `s11.upd.kaspersky.com` (`37.203.129.5`), `s12.upd.kaspersky.com` (`37.203.129.5`), `s13.upd.kaspersky.com` (`37.203.129.5`) |
 | `77.74.177.0/24` | `77.74.177.0/24` | `touch.kaspersky.com` (`77.74.177.233`) |
 | `77.74.178.0/23` | `77.74.178.0/23` | `touch.kaspersky.com` (`77.74.178.23`) |
 | `77.74.178.0/24` | `77.74.178.0/23` | `touch.kaspersky.com` (`77.74.178.23`) |
 | `77.74.182.0/24` | `77.74.182.0/24` | `activation-v2.kaspersky.com` (`77.74.182.140`) |
-| `79.133.168.0/23` | `79.133.168.0/22` | `crl.kaspersky.com` (`79.133.169.9`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.53`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.56`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.59`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.9`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.30`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.53`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.56`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.59`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.9`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.30`), `s12.upd.kaspersky.com` (`79.133.169.7`), `s13.upd.kaspersky.com` (`79.133.169.7`), `s14.upd.kaspersky.com` (`79.133.169.7`), `s15.upd.kaspersky.com` (`79.133.169.7`), `s18.upd.kaspersky.com` (`79.133.169.7`), `tr2.kaspersky.com` (`79.133.168.10`), `tr2.kaspersky.com` (`79.133.168.54`), `tr2.kaspersky.com` (`79.133.168.57`), `tr2.kaspersky.com` (`79.133.168.60`), `tr2.kaspersky.com` (`79.133.169.140`), `tr2.kaspersky.com` (`79.133.169.143`), `tr2.kaspersky.com` (`79.133.169.146`), `tr2.kaspersky.com` (`79.133.169.31`) |
+| `79.133.168.0/23` | `79.133.168.0/22` | `crl.kaspersky.com` (`79.133.169.9`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.53`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.56`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.59`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.9`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.30`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.53`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.56`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.59`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.9`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.30`), `s11.upd.kaspersky.com` (`79.133.169.7`), `s12.upd.kaspersky.com` (`79.133.169.7`), `s13.upd.kaspersky.com` (`79.133.169.7`), `s14.upd.kaspersky.com` (`79.133.169.7`), `s15.upd.kaspersky.com` (`79.133.169.7`), `s18.upd.kaspersky.com` (`79.133.169.7`), `tr2.kaspersky.com` (`79.133.168.10`), `tr2.kaspersky.com` (`79.133.168.54`), `tr2.kaspersky.com` (`79.133.168.57`), `tr2.kaspersky.com` (`79.133.168.60`), `tr2.kaspersky.com` (`79.133.169.140`), `tr2.kaspersky.com` (`79.133.169.143`), `tr2.kaspersky.com` (`79.133.169.146`), `tr2.kaspersky.com` (`79.133.169.31`) |
 | `79.133.168.0/24` | `79.133.168.0/22` | `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.53`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.56`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.59`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.168.9`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.53`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.56`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.59`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.168.9`), `tr2.kaspersky.com` (`79.133.168.10`), `tr2.kaspersky.com` (`79.133.168.54`), `tr2.kaspersky.com` (`79.133.168.57`), `tr2.kaspersky.com` (`79.133.168.60`) |
-| `79.133.169.0/24` | `79.133.168.0/22` | `crl.kaspersky.com` (`79.133.169.9`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.30`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.30`), `s12.upd.kaspersky.com` (`79.133.169.7`), `s13.upd.kaspersky.com` (`79.133.169.7`), `s14.upd.kaspersky.com` (`79.133.169.7`), `s15.upd.kaspersky.com` (`79.133.169.7`), `s18.upd.kaspersky.com` (`79.133.169.7`), `tr2.kaspersky.com` (`79.133.169.140`), `tr2.kaspersky.com` (`79.133.169.143`), `tr2.kaspersky.com` (`79.133.169.146`), `tr2.kaspersky.com` (`79.133.169.31`) |
+| `79.133.169.0/24` | `79.133.168.0/22` | `crl.kaspersky.com` (`79.133.169.9`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.169.30`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.139`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.142`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.145`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.169.30`), `s11.upd.kaspersky.com` (`79.133.169.7`), `s12.upd.kaspersky.com` (`79.133.169.7`), `s13.upd.kaspersky.com` (`79.133.169.7`), `s14.upd.kaspersky.com` (`79.133.169.7`), `s15.upd.kaspersky.com` (`79.133.169.7`), `s18.upd.kaspersky.com` (`79.133.169.7`), `tr2.kaspersky.com` (`79.133.169.140`), `tr2.kaspersky.com` (`79.133.169.143`), `tr2.kaspersky.com` (`79.133.169.146`), `tr2.kaspersky.com` (`79.133.169.31`) |
 | `79.133.170.0/23` | `79.133.168.0/22` | `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.5`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.63`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.66`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.69`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.22`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.54`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.57`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.60`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.5`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.63`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.66`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.69`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.22`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.54`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.57`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.60`), `tr2.kaspersky.com` (`79.133.170.64`), `tr2.kaspersky.com` (`79.133.170.67`), `tr2.kaspersky.com` (`79.133.170.6`), `tr2.kaspersky.com` (`79.133.170.70`), `tr2.kaspersky.com` (`79.133.171.23`), `tr2.kaspersky.com` (`79.133.171.55`), `tr2.kaspersky.com` (`79.133.171.58`), `tr2.kaspersky.com` (`79.133.171.61`) |
 | `79.133.170.0/24` | `79.133.168.0/22` | `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.5`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.63`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.66`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.170.69`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.5`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.63`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.66`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.170.69`), `tr2.kaspersky.com` (`79.133.170.64`), `tr2.kaspersky.com` (`79.133.170.67`), `tr2.kaspersky.com` (`79.133.170.6`), `tr2.kaspersky.com` (`79.133.170.70`) |
 | `79.133.171.0/24` | `79.133.168.0/22` | `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.22`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.54`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.57`), `dc1-file.ksn.kaspersky-labs.com` (`79.133.171.60`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.22`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.54`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.57`), `dc1-st.ksn.kaspersky-labs.com` (`79.133.171.60`), `tr2.kaspersky.com` (`79.133.171.23`), `tr2.kaspersky.com` (`79.133.171.55`), `tr2.kaspersky.com` (`79.133.171.58`), `tr2.kaspersky.com` (`79.133.171.61`) |
 | `82.202.184.0/23` | `82.202.160.0/19` | Ручной импорт |
-| `91.198.230.0/24` | `91.198.230.0/24` | `crl.kaspersky.com` (`91.198.230.9`), `dc1-file.ksn.kaspersky-labs.com` (`91.198.230.102`), `dc1-file.ksn.kaspersky-labs.com` (`91.198.230.104`), `dc1-file.ksn.kaspersky-labs.com` (`91.198.230.105`), `dc1-st.ksn.kaspersky-labs.com` (`91.198.230.102`), `dc1-st.ksn.kaspersky-labs.com` (`91.198.230.104`), `dc1-st.ksn.kaspersky-labs.com` (`91.198.230.105`), `downloads.upd.kaspersky.com` (`91.198.230.5`), `downloads.upd.kaspersky.com` (`91.198.230.7`), `s00.upd.kaspersky.com` (`91.198.230.5`), `s00.upd.kaspersky.com` (`91.198.230.7`), `s01.upd.kaspersky.com` (`91.198.230.5`), `s01.upd.kaspersky.com` (`91.198.230.7`), `s02.upd.kaspersky.com` (`91.198.230.5`), `s02.upd.kaspersky.com` (`91.198.230.7`), `s03.upd.kaspersky.com` (`91.198.230.5`), `s03.upd.kaspersky.com` (`91.198.230.7`), `s04.upd.kaspersky.com` (`91.198.230.7`), `s05.upd.kaspersky.com` (`91.198.230.7`), `s13.upd.kaspersky.com` (`91.198.230.5`), `s14.upd.kaspersky.com` (`91.198.230.5`), `s14.upd.kaspersky.com` (`91.198.230.7`), `s15.upd.kaspersky.com` (`91.198.230.5`), `s16.upd.kaspersky.com` (`91.198.230.5`), `s17.upd.kaspersky.com` (`91.198.230.5`), `s18.upd.kaspersky.com` (`91.198.230.7`), `tr2.kaspersky.com` (`91.198.230.103`), `tr2.kaspersky.com` (`91.198.230.106`), `tr2.kaspersky.com` (`91.198.230.107`) |
+| `91.198.230.0/24` | `91.198.230.0/24` | `crl.kaspersky.com` (`91.198.230.9`), `dc1-file.ksn.kaspersky-labs.com` (`91.198.230.102`), `dc1-file.ksn.kaspersky-labs.com` (`91.198.230.104`), `dc1-file.ksn.kaspersky-labs.com` (`91.198.230.105`), `dc1-st.ksn.kaspersky-labs.com` (`91.198.230.102`), `dc1-st.ksn.kaspersky-labs.com` (`91.198.230.104`), `dc1-st.ksn.kaspersky-labs.com` (`91.198.230.105`), `downloads.upd.kaspersky.com` (`91.198.230.5`), `downloads.upd.kaspersky.com` (`91.198.230.7`), `s00.upd.kaspersky.com` (`91.198.230.5`), `s00.upd.kaspersky.com` (`91.198.230.7`), `s01.upd.kaspersky.com` (`91.198.230.5`), `s01.upd.kaspersky.com` (`91.198.230.7`), `s02.upd.kaspersky.com` (`91.198.230.5`), `s02.upd.kaspersky.com` (`91.198.230.7`), `s03.upd.kaspersky.com` (`91.198.230.5`), `s03.upd.kaspersky.com` (`91.198.230.7`), `s04.upd.kaspersky.com` (`91.198.230.7`), `s05.upd.kaspersky.com` (`91.198.230.7`), `s13.upd.kaspersky.com` (`91.198.230.5`), `s14.upd.kaspersky.com` (`91.198.230.5`), `s14.upd.kaspersky.com` (`91.198.230.7`), `s15.upd.kaspersky.com` (`91.198.230.5`), `s15.upd.kaspersky.com` (`91.198.230.7`), `s16.upd.kaspersky.com` (`91.198.230.5`), `s17.upd.kaspersky.com` (`91.198.230.5`), `s17.upd.kaspersky.com` (`91.198.230.7`), `s18.upd.kaspersky.com` (`91.198.230.5`), `s18.upd.kaspersky.com` (`91.198.230.7`), `tr2.kaspersky.com` (`91.198.230.103`), `tr2.kaspersky.com` (`91.198.230.106`), `tr2.kaspersky.com` (`91.198.230.107`) |
 | `93.159.227.0/24` | `93.159.227.0/24` | `activation-v2.kaspersky.com` (`93.159.227.50`) |
 | `93.159.228.0/23` | `93.159.228.0/23` | `activation-v2.kaspersky.com` (`93.159.229.150`), `touch.kaspersky.com` (`93.159.228.11`) |
 | `93.159.228.0/24` | `93.159.228.0/23` | `touch.kaspersky.com` (`93.159.228.11`) |
 | `185.85.15.0/24` | `185.85.15.0/24` | `touch.kaspersky.com` (`185.85.15.23`), `touch.kaspersky.com` (`185.85.15.31`) |
-| `185.201.0.0/24` | `185.201.0.0/22` | `crl.kaspersky.com` (`185.201.0.7`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.0.39`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.0.42`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.0.45`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.0.39`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.0.42`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.0.45`), `downloads.upd.kaspersky.com` (`185.201.0.5`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.0.101`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.0.103`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.0.105`), `s04.upd.kaspersky.com` (`185.201.0.5`), `s05.upd.kaspersky.com` (`185.201.0.5`), `s06.upd.kaspersky.com` (`185.201.0.5`), `s07.upd.kaspersky.com` (`185.201.0.5`), `s08.upd.kaspersky.com` (`185.201.0.5`), `s09.upd.kaspersky.com` (`185.201.0.5`), `s10.upd.kaspersky.com` (`185.201.0.5`), `s14.upd.kaspersky.com` (`185.201.0.5`), `s15.upd.kaspersky.com` (`185.201.0.5`), `s16.upd.kaspersky.com` (`185.201.0.5`), `tr2.kaspersky.com` (`185.201.0.40`), `tr2.kaspersky.com` (`185.201.0.43`), `tr2.kaspersky.com` (`185.201.0.46`) |
-| `185.201.1.0/24` | `185.201.0.0/22` | `crl.kaspersky.com` (`185.201.1.41`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.1.82`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.1.87`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.1.92`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.1.82`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.1.87`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.1.92`), `downloads.upd.kaspersky.com` (`185.201.1.104`), `s04.upd.kaspersky.com` (`185.201.1.104`), `s08.upd.kaspersky.com` (`185.201.1.104`), `s09.upd.kaspersky.com` (`185.201.1.104`), `s10.upd.kaspersky.com` (`185.201.1.104`), `s11.upd.kaspersky.com` (`185.201.1.104`), `s12.upd.kaspersky.com` (`185.201.1.104`), `s12.upd.kaspersky.com` (`185.201.1.43`), `s13.upd.kaspersky.com` (`185.201.1.104`), `s13.upd.kaspersky.com` (`185.201.1.43`), `s14.upd.kaspersky.com` (`185.201.1.104`), `s14.upd.kaspersky.com` (`185.201.1.43`), `s15.upd.kaspersky.com` (`185.201.1.104`), `s16.upd.kaspersky.com` (`185.201.1.104`), `s17.upd.kaspersky.com` (`185.201.1.104`), `s18.upd.kaspersky.com` (`185.201.1.104`), `tr2.kaspersky.com` (`185.201.1.84`), `tr2.kaspersky.com` (`185.201.1.89`), `tr2.kaspersky.com` (`185.201.1.94`) |
-| `185.201.2.0/24` | `185.201.0.0/22` | `crl.kaspersky.com` (`185.201.2.7`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.2.11`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.2.16`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.2.21`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.2.11`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.2.16`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.2.21`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.2.100`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.2.96`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.2.98`), `s11.upd.kaspersky.com` (`185.201.2.5`), `s12.upd.kaspersky.com` (`185.201.2.5`), `s16.upd.kaspersky.com` (`185.201.2.5`), `s18.upd.kaspersky.com` (`185.201.2.5`), `tr2.kaspersky.com` (`185.201.2.12`), `tr2.kaspersky.com` (`185.201.2.17`), `tr2.kaspersky.com` (`185.201.2.22`) |
+| `185.201.0.0/24` | `185.201.0.0/22` | `crl.kaspersky.com` (`185.201.0.7`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.0.39`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.0.42`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.0.45`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.0.39`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.0.42`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.0.45`), `downloads.upd.kaspersky.com` (`185.201.0.5`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.0.101`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.0.103`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.0.105`), `s04.upd.kaspersky.com` (`185.201.0.5`), `s05.upd.kaspersky.com` (`185.201.0.5`), `s06.upd.kaspersky.com` (`185.201.0.5`), `s07.upd.kaspersky.com` (`185.201.0.5`), `s08.upd.kaspersky.com` (`185.201.0.5`), `s09.upd.kaspersky.com` (`185.201.0.5`), `s10.upd.kaspersky.com` (`185.201.0.5`), `s13.upd.kaspersky.com` (`185.201.0.5`), `s14.upd.kaspersky.com` (`185.201.0.5`), `s15.upd.kaspersky.com` (`185.201.0.5`), `s16.upd.kaspersky.com` (`185.201.0.5`), `tr2.kaspersky.com` (`185.201.0.40`), `tr2.kaspersky.com` (`185.201.0.43`), `tr2.kaspersky.com` (`185.201.0.46`) |
+| `185.201.1.0/24` | `185.201.0.0/22` | `crl.kaspersky.com` (`185.201.1.41`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.1.82`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.1.87`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.1.92`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.1.82`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.1.87`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.1.92`), `downloads.upd.kaspersky.com` (`185.201.1.104`), `s04.upd.kaspersky.com` (`185.201.1.104`), `s08.upd.kaspersky.com` (`185.201.1.104`), `s09.upd.kaspersky.com` (`185.201.1.104`), `s10.upd.kaspersky.com` (`185.201.1.104`), `s11.upd.kaspersky.com` (`185.201.1.104`), `s11.upd.kaspersky.com` (`185.201.1.43`), `s12.upd.kaspersky.com` (`185.201.1.104`), `s12.upd.kaspersky.com` (`185.201.1.43`), `s13.upd.kaspersky.com` (`185.201.1.104`), `s13.upd.kaspersky.com` (`185.201.1.43`), `s14.upd.kaspersky.com` (`185.201.1.104`), `s14.upd.kaspersky.com` (`185.201.1.43`), `s15.upd.kaspersky.com` (`185.201.1.104`), `s16.upd.kaspersky.com` (`185.201.1.104`), `s17.upd.kaspersky.com` (`185.201.1.104`), `s18.upd.kaspersky.com` (`185.201.1.104`), `s19.upd.kaspersky.com` (`185.201.1.104`), `tr2.kaspersky.com` (`185.201.1.84`), `tr2.kaspersky.com` (`185.201.1.89`), `tr2.kaspersky.com` (`185.201.1.94`) |
+| `185.201.2.0/24` | `185.201.0.0/22` | `crl.kaspersky.com` (`185.201.2.7`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.2.11`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.2.16`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.2.21`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.2.11`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.2.16`), `dc1-st.ksn.kaspersky-labs.com` (`185.201.2.21`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.2.100`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.2.96`), `ks.ekp.ucp.kaspersky-labs.com` (`185.201.2.98`), `s11.upd.kaspersky.com` (`185.201.2.5`), `s12.upd.kaspersky.com` (`185.201.2.5`), `s16.upd.kaspersky.com` (`185.201.2.5`), `s18.upd.kaspersky.com` (`185.201.2.5`), `s19.upd.kaspersky.com` (`185.201.2.5`), `tr2.kaspersky.com` (`185.201.2.12`), `tr2.kaspersky.com` (`185.201.2.17`), `tr2.kaspersky.com` (`185.201.2.22`) |
 | `185.201.3.0/24` | `185.201.0.0/22` | `crl.kaspersky.com` (`185.201.3.13`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.3.101`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.3.104`), `dc1-file.ksn.kaspersky-labs.com` (`185.201.3.107`), `downloads.upd.kaspersky.com` (`185.201.3.11`), `s00.upd.kaspersky.com` (`185.201.3.11`), `s01.upd.kaspersky.com` (`185.201.3.11`), `s02.upd.kaspersky.com` (`185.201.3.11`), `s03.upd.kaspersky.com` (`185.201.3.11`), `s04.upd.kaspersky.com` (`185.201.3.11`), `s05.upd.kaspersky.com` (`185.201.3.11`), `s06.upd.kaspersky.com` (`185.201.3.11`), `s07.upd.kaspersky.com` (`185.201.3.11`), `s08.upd.kaspersky.com` (`185.201.3.11`), `s09.upd.kaspersky.com` (`185.201.3.11`), `s10.upd.kaspersky.com` (`185.201.3.11`), `s11.upd.kaspersky.com` (`185.201.3.11`), `s12.upd.kaspersky.com` (`185.201.3.11`), `s13.upd.kaspersky.com` (`185.201.3.11`), `s14.upd.kaspersky.com` (`185.201.3.11`), `s15.upd.kaspersky.com` (`185.201.3.11`), `s16.upd.kaspersky.com` (`185.201.3.11`), `s17.upd.kaspersky.com` (`185.201.3.11`), `s18.upd.kaspersky.com` (`185.201.3.11`), `s19.upd.kaspersky.com` (`185.201.3.11`) |
-| `193.238.132.0/23` | `193.238.132.0/23` | `crl.kaspersky.com` (`193.238.132.7`), `crl.kaspersky.com` (`193.238.133.5`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.8`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.8`), `downloads.upd.kaspersky.com` (`193.238.132.3`), `downloads.upd.kaspersky.com` (`193.238.133.3`), `s06.upd.kaspersky.com` (`193.238.133.3`), `s07.upd.kaspersky.com` (`193.238.132.3`), `s07.upd.kaspersky.com` (`193.238.133.3`), `s08.upd.kaspersky.com` (`193.238.132.3`), `s08.upd.kaspersky.com` (`193.238.133.3`), `s09.upd.kaspersky.com` (`193.238.133.3`), `s10.upd.kaspersky.com` (`193.238.132.3`), `s11.upd.kaspersky.com` (`193.238.132.3`), `s11.upd.kaspersky.com` (`193.238.133.3`), `s12.upd.kaspersky.com` (`193.238.133.3`), `s15.upd.kaspersky.com` (`193.238.133.3`) |
-| `193.238.132.0/24` | `193.238.132.0/23` | `crl.kaspersky.com` (`193.238.132.7`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.8`), `downloads.upd.kaspersky.com` (`193.238.132.3`), `s07.upd.kaspersky.com` (`193.238.132.3`), `s08.upd.kaspersky.com` (`193.238.132.3`), `s10.upd.kaspersky.com` (`193.238.132.3`), `s11.upd.kaspersky.com` (`193.238.132.3`) |
-| `193.238.133.0/24` | `193.238.132.0/23` | `crl.kaspersky.com` (`193.238.133.5`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.8`), `downloads.upd.kaspersky.com` (`193.238.133.3`), `s06.upd.kaspersky.com` (`193.238.133.3`), `s07.upd.kaspersky.com` (`193.238.133.3`), `s08.upd.kaspersky.com` (`193.238.133.3`), `s09.upd.kaspersky.com` (`193.238.133.3`), `s11.upd.kaspersky.com` (`193.238.133.3`), `s12.upd.kaspersky.com` (`193.238.133.3`), `s15.upd.kaspersky.com` (`193.238.133.3`) |
-| `195.64.114.0/24` | `195.64.114.0/24` | `crl.kaspersky.com` (`195.64.114.62`), `dc1-file.ksn.kaspersky-labs.com` (`195.64.114.11`), `dc1-file.ksn.kaspersky-labs.com` (`195.64.114.14`), `dc1-file.ksn.kaspersky-labs.com` (`195.64.114.17`), `downloads.upd.kaspersky.com` (`195.64.114.59`), `s00.upd.kaspersky.com` (`195.64.114.59`), `s01.upd.kaspersky.com` (`195.64.114.59`), `s02.upd.kaspersky.com` (`195.64.114.59`), `s03.upd.kaspersky.com` (`195.64.114.59`), `s04.upd.kaspersky.com` (`195.64.114.59`), `s05.upd.kaspersky.com` (`195.64.114.59`), `s06.upd.kaspersky.com` (`195.64.114.59`), `s07.upd.kaspersky.com` (`195.64.114.59`), `s08.upd.kaspersky.com` (`195.64.114.59`), `s09.upd.kaspersky.com` (`195.64.114.59`), `s10.upd.kaspersky.com` (`195.64.114.59`), `s11.upd.kaspersky.com` (`195.64.114.59`), `s12.upd.kaspersky.com` (`195.64.114.59`), `s13.upd.kaspersky.com` (`195.64.114.59`), `s14.upd.kaspersky.com` (`195.64.114.59`), `s15.upd.kaspersky.com` (`195.64.114.59`), `s16.upd.kaspersky.com` (`195.64.114.59`), `s17.upd.kaspersky.com` (`195.64.114.59`), `s18.upd.kaspersky.com` (`195.64.114.59`) |
+| `193.238.132.0/23` | `193.238.132.0/23` | `crl.kaspersky.com` (`193.238.132.7`), `crl.kaspersky.com` (`193.238.133.5`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.8`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.8`), `downloads.upd.kaspersky.com` (`193.238.132.3`), `downloads.upd.kaspersky.com` (`193.238.133.3`), `s06.upd.kaspersky.com` (`193.238.132.3`), `s06.upd.kaspersky.com` (`193.238.133.3`), `s07.upd.kaspersky.com` (`193.238.132.3`), `s07.upd.kaspersky.com` (`193.238.133.3`), `s08.upd.kaspersky.com` (`193.238.132.3`), `s08.upd.kaspersky.com` (`193.238.133.3`), `s09.upd.kaspersky.com` (`193.238.132.3`), `s09.upd.kaspersky.com` (`193.238.133.3`), `s10.upd.kaspersky.com` (`193.238.132.3`), `s11.upd.kaspersky.com` (`193.238.132.3`), `s11.upd.kaspersky.com` (`193.238.133.3`), `s12.upd.kaspersky.com` (`193.238.133.3`), `s15.upd.kaspersky.com` (`193.238.133.3`), `s16.upd.kaspersky.com` (`193.238.133.3`) |
+| `193.238.132.0/24` | `193.238.132.0/23` | `crl.kaspersky.com` (`193.238.132.7`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.132.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.54`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.57`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.60`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.132.8`), `downloads.upd.kaspersky.com` (`193.238.132.3`), `s06.upd.kaspersky.com` (`193.238.132.3`), `s07.upd.kaspersky.com` (`193.238.132.3`), `s08.upd.kaspersky.com` (`193.238.132.3`), `s09.upd.kaspersky.com` (`193.238.132.3`), `s10.upd.kaspersky.com` (`193.238.132.3`), `s11.upd.kaspersky.com` (`193.238.132.3`) |
+| `193.238.133.0/24` | `193.238.132.0/23` | `crl.kaspersky.com` (`193.238.133.5`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-file.ksn.kaspersky-labs.com` (`193.238.133.8`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.12`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.15`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.18`), `dc1-st.ksn.kaspersky-labs.com` (`193.238.133.8`), `downloads.upd.kaspersky.com` (`193.238.133.3`), `s06.upd.kaspersky.com` (`193.238.133.3`), `s07.upd.kaspersky.com` (`193.238.133.3`), `s08.upd.kaspersky.com` (`193.238.133.3`), `s09.upd.kaspersky.com` (`193.238.133.3`), `s11.upd.kaspersky.com` (`193.238.133.3`), `s12.upd.kaspersky.com` (`193.238.133.3`), `s15.upd.kaspersky.com` (`193.238.133.3`), `s16.upd.kaspersky.com` (`193.238.133.3`) |
+| `195.64.114.0/24` | `195.64.114.0/24` | `crl.kaspersky.com` (`195.64.114.62`), `dc1-file.ksn.kaspersky-labs.com` (`195.64.114.11`), `dc1-file.ksn.kaspersky-labs.com` (`195.64.114.14`), `dc1-file.ksn.kaspersky-labs.com` (`195.64.114.17`), `downloads.upd.kaspersky.com` (`195.64.114.59`), `s00.upd.kaspersky.com` (`195.64.114.59`), `s01.upd.kaspersky.com` (`195.64.114.59`), `s02.upd.kaspersky.com` (`195.64.114.59`), `s03.upd.kaspersky.com` (`195.64.114.59`), `s04.upd.kaspersky.com` (`195.64.114.59`), `s05.upd.kaspersky.com` (`195.64.114.59`), `s06.upd.kaspersky.com` (`195.64.114.59`), `s07.upd.kaspersky.com` (`195.64.114.59`), `s08.upd.kaspersky.com` (`195.64.114.59`), `s09.upd.kaspersky.com` (`195.64.114.59`), `s10.upd.kaspersky.com` (`195.64.114.59`), `s11.upd.kaspersky.com` (`195.64.114.59`), `s12.upd.kaspersky.com` (`195.64.114.59`), `s13.upd.kaspersky.com` (`195.64.114.59`), `s14.upd.kaspersky.com` (`195.64.114.59`), `s15.upd.kaspersky.com` (`195.64.114.59`), `s16.upd.kaspersky.com` (`195.64.114.59`), `s17.upd.kaspersky.com` (`195.64.114.59`), `s18.upd.kaspersky.com` (`195.64.114.59`), `s19.upd.kaspersky.com` (`195.64.114.59`) |
 
 ## AS200108 — Nemo S.r.l.
 
@@ -10288,15 +11138,15 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `103.76.52.0/22` | `103.76.52.0/22` | Ручной импорт |
 | `111.88.144.0/20` | `111.88.144.0/20` | Ручной импорт |
 | `111.88.240.0/20` | `111.88.240.0/20` | Ручной импорт |
-| `130.193.32.0/19` | `130.193.32.0/19` | `cr-frontend.weborama-tech.ru` (`130.193.54.247`), `ds-frontend.weborama-tech.ru` (`130.193.54.247`), `redirect-frontend.weborama-tech.ru` (`130.193.54.247`), `redirect.frontend.weborama.fr` (`130.193.54.247`), `rtb-eu.b.otm-r.com` (`130.193.59.241`), `wf-ru-frontend.weborama-tech.ru` (`130.193.54.247`) |
+| `130.193.32.0/19` | `130.193.32.0/19` | `cr-frontend.weborama-tech.ru` (`130.193.54.247`), `ds-frontend.weborama-tech.ru` (`130.193.54.247`), `dx-frontend.weborama-tech.ru` (`130.193.54.247`), `redirect-frontend.weborama-tech.ru` (`130.193.54.247`), `redirect.frontend.weborama.fr` (`130.193.54.247`), `rtb-eu.b.otm-r.com` (`130.193.59.241`), `wf-ru-frontend.weborama-tech.ru` (`130.193.54.247`) |
 | `130.193.62.0/24` | `130.193.32.0/19` | Нет наблюдений |
 | `153.51.32.0/19` | `153.51.32.0/19` | `rtb-eu.b.otm-r.com` (`153.51.33.146`), `rtb-eu.b.otm-r.com` (`153.51.33.215`) |
 | `153.51.96.0/19` | `153.51.96.0/19` | `data.videonow.ru` (`153.51.117.235`), `rtb-eu.b.otm-r.com` (`153.51.118.232`) |
 | `153.51.96.0/23` | `153.51.96.0/19` | Нет наблюдений |
 | `153.51.160.0/19` | `153.51.160.0/19` | `data.videonow.ru` (`153.51.174.84`) |
-| `158.160.0.0/16` | `158.160.0.0/16` | `api.flocktory.com` (`158.160.126.5`), `api.inappstory.ru` (`158.160.210.100`), `bls-report.getshop.tv` (`158.160.138.116`), `flocktory.com` (`158.160.126.5`), `hb-bidder.skcrtxr.com` (`158.160.0.250`), `openrtb.skcrtxr.com` (`158.160.184.135`), `personalization-web.g.mindbox.ru` (`158.160.187.127`), `pixel.getads.ru` (`158.160.142.41`), `pixel.konnektu.ru` (`158.160.158.98`), `pixels.getads.ru` (`158.160.142.41`), `rap.skcrtxr.com` (`158.160.39.250`), `sentry-devtools.qsrapp.ru` (`158.160.211.138`), `sentry-relay.avs.io` (`158.160.171.13`), `xdeep.space` (`158.160.185.26`) |
-| `178.154.192.0/19` | `178.154.128.0/17` | `cr-frontend.weborama-tech.ru` (`178.154.212.160`), `ds-frontend.weborama-tech.ru` (`178.154.212.160`), `redirect-frontend.weborama-tech.ru` (`178.154.212.160`), `redirect.frontend.weborama.fr` (`178.154.212.160`), `wf-ru-frontend.weborama-tech.ru` (`178.154.212.160`) |
-| `178.154.224.0/19` | `178.154.128.0/17` | `cr-frontend.weborama-tech.ru` (`178.154.231.214`), `ds-frontend.weborama-tech.ru` (`178.154.231.214`), `redirect-frontend.weborama-tech.ru` (`178.154.231.214`), `redirect.frontend.weborama.fr` (`178.154.231.214`), `wf-ru-frontend.weborama-tech.ru` (`178.154.231.214`) |
+| `158.160.0.0/16` | `158.160.0.0/16` | `api.flocktory.com` (`158.160.126.5`), `api.inappstory.ru` (`158.160.210.100`), `bls-report.getshop.tv` (`158.160.138.116`), `flocktory.com` (`158.160.126.5`), `hb-bidder.skcrtxr.com` (`158.160.0.250`), `openrtb.skcrtxr.com` (`158.160.184.135`), `personalization-speedtest.g.mindbox.ru` (`158.160.187.127`), `personalization-web.g.mindbox.ru` (`158.160.187.127`), `pixel.getads.ru` (`158.160.142.41`), `pixel.konnektu.ru` (`158.160.158.98`), `pixels.getads.ru` (`158.160.142.41`), `rap.skcrtxr.com` (`158.160.39.250`), `sentry-devtools.qsrapp.ru` (`158.160.211.138`), `sentry-relay.avs.io` (`158.160.171.13`), `xdeep.space` (`158.160.185.26`) |
+| `178.154.192.0/19` | `178.154.128.0/17` | `cr-frontend.weborama-tech.ru` (`178.154.212.160`), `ds-frontend.weborama-tech.ru` (`178.154.212.160`), `dx-frontend.weborama-tech.ru` (`178.154.212.160`), `redirect-frontend.weborama-tech.ru` (`178.154.212.160`), `redirect.frontend.weborama.fr` (`178.154.212.160`), `wf-ru-frontend.weborama-tech.ru` (`178.154.212.160`) |
+| `178.154.224.0/19` | `178.154.128.0/17` | `cr-frontend.weborama-tech.ru` (`178.154.231.214`), `ds-frontend.weborama-tech.ru` (`178.154.231.214`), `dx-frontend.weborama-tech.ru` (`178.154.231.214`), `redirect-frontend.weborama-tech.ru` (`178.154.231.214`), `redirect.frontend.weborama.fr` (`178.154.231.214`), `wf-ru-frontend.weborama-tech.ru` (`178.154.231.214`) |
 | `178.154.243.0/24` | `178.154.128.0/17` | Нет наблюдений |
 | `178.154.244.0/24` | `178.154.128.0/17` | Нет наблюдений |
 | `178.154.245.0/24` | `178.154.128.0/17` | Нет наблюдений |
@@ -10355,7 +11205,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `84.252.157.0/24` | `84.252.128.0/18` | Ручной импорт |
 | `84.252.158.0/24` | `84.252.128.0/18` | Ручной импорт |
 | `84.252.159.0/24` | `84.252.128.0/18` | Ручной импорт |
-| `194.76.124.0/24` | `194.76.124.0/24` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`194.76.124.140`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`194.76.124.156`), `cdn.selectel.ru` (`194.76.124.140`), `cdn.selectel.ru` (`194.76.124.156`), `cdn.uxfeedback.ru` (`194.76.124.140`), `cdn.uxfeedback.ru` (`194.76.124.156`), `img.vkusvill.ru` (`194.76.124.140`), `img.vkusvill.ru` (`194.76.124.156`) |
+| `194.76.124.0/24` | `194.76.124.0/24` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`194.76.124.140`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`194.76.124.156`), `cdn.selectel.ru` (`194.76.124.140`), `cdn.selectel.ru` (`194.76.124.156`), `cdn.uxfeedback.ru` (`194.76.124.140`), `cdn.uxfeedback.ru` (`194.76.124.156`), `cstatic-ru-cv.weborama-tech.ru` (`194.76.124.156`), `img.vkusvill.ru` (`194.76.124.140`), `img.vkusvill.ru` (`194.76.124.156`) |
 | `212.134.240.0/24` | `212.134.240.0/24` | `c60.img.avito.st` (`212.134.240.16`), `c70.img.avito.st` (`212.134.240.16`), `c80.img.avito.st` (`212.134.240.16`), `c90.img.avito.st` (`212.134.240.16`), `cdn.3dnews.ru` (`212.134.240.16`), `cdn.dostaevsky.ru` (`212.134.240.16`), `qcdnfront.winline.ru` (`212.134.240.16`), `qcdnwsys.winline.ru` (`212.134.240.16`), `rstatic.citilink.ru` (`212.134.240.16`), `static.yoomoney.ru` (`212.134.240.16`) |
 
 ## AS200651 — FlokiNET ehf
@@ -10402,7 +11252,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `185.198.112.0/24` | `185.198.112.0/24` | `fe.smotreshka.tv` (`185.198.112.16`), `fe.smotreshka.tv` (`185.198.112.17`), `fe.smotreshka.tv` (`185.198.112.18`), `fe.smotreshka.tv` (`185.198.112.19`), `fe.smotreshka.tv` (`185.198.112.20`), `fe.smotreshka.tv` (`185.198.112.21`), `fe.smotreshka.tv` (`185.198.112.22`), `fe.smotreshka.tv` (`185.198.112.23`), `sentry.lfstrm.tv` (`185.198.112.90`), `smotreshka.ru` (`185.198.112.26`), `smotreshka.sequoia-api.lfstrm.tv` (`185.198.112.26`), `smotreshka.server-img.lfstrm.tv` (`185.198.112.26`), `smotreshka.server-img.lfstrm.tv` (`185.198.112.27`), `smotreshka.tv` (`185.198.112.27`), `vss1-s3.vod-streams.m9.lfstrm.tv` (`185.198.112.16`), `vss2-s3.vod-streams.m9.lfstrm.tv` (`185.198.112.18`), `vss3-s3.vod-streams.m9.lfstrm.tv` (`185.198.112.20`) |
+| `185.198.112.0/24` | `185.198.112.0/24` | `fe.smotreshka.tv` (`185.198.112.16`), `fe.smotreshka.tv` (`185.198.112.17`), `fe.smotreshka.tv` (`185.198.112.18`), `fe.smotreshka.tv` (`185.198.112.19`), `fe.smotreshka.tv` (`185.198.112.20`), `fe.smotreshka.tv` (`185.198.112.21`), `fe.smotreshka.tv` (`185.198.112.22`), `fe.smotreshka.tv` (`185.198.112.23`), `sentry.lfstrm.tv` (`185.198.112.90`), `smotreshka.ru` (`185.198.112.26`), `smotreshka.sequoia-api.lfstrm.tv` (`185.198.112.26`), `smotreshka.server-img.lfstrm.tv` (`185.198.112.26`), `smotreshka.server-img.lfstrm.tv` (`185.198.112.27`), `smotreshka.tv` (`185.198.112.27`), `vss1-s3.vod-streams.m9.lfstrm.tv` (`185.198.112.16`), `vss2-s3.vod-streams.m9.lfstrm.tv` (`185.198.112.18`), `vss3-s3.vod-streams.m9.lfstrm.tv` (`185.198.112.20`), `vss4-s3.vod-streams.m9.lfstrm.tv` (`185.198.112.22`) |
 
 ## AS201012 — KEH eCommerce LLC
 
@@ -10436,7 +11286,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `185.76.232.0/22` | `185.76.232.0/22` | `image.sendsay.ru` (`185.76.232.248`), `image.sendsay.ru` (`185.76.233.248`), `image.sendsay.ru` (`185.76.234.248`), `image.sendsay.ru` (`185.76.235.248`) |
+| `185.76.232.0/22` | `185.76.232.0/22` | `image.sendsay.ru` (`185.76.232.248`), `image.sendsay.ru` (`185.76.233.248`), `image.sendsay.ru` (`185.76.234.248`), `image.sendsay.ru` (`185.76.235.248`), `sendsay.ru` (`185.76.232.247`), `sendsay.ru` (`185.76.234.247`) |
 
 ## AS201282 — SMIT Ltd
 
@@ -10541,7 +11391,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `109.238.91.0/24` | `109.238.88.0/22` | Входной ASN `AS201706`, Ручной импорт |
 | `155.212.234.0/24` | `155.212.192.0/18` | `cm.ria.ru` (`155.212.234.52`), `servicepipe.tech` (`155.212.234.5`) |
 | `155.212.235.0/24` | `155.212.192.0/18` | Входной ASN `AS201706`, Ручной импорт |
-| `168.113.248.0/24` | `168.113.248.0/24` | Входной ASN `AS201706` |
+| `168.113.248.0/24` | `168.113.248.0/24` | `sync.ad-cdek.ru` (`168.113.248.101`) |
 | `185.35.4.0/24` | `185.35.4.0/22` | Входной ASN `AS201706`, Ручной импорт |
 | `185.35.5.0/24` | `185.35.4.0/22` | Входной ASN `AS201706`, Ручной импорт |
 | `185.35.6.0/24` | `185.35.4.0/22` | Входной ASN `AS201706`, Ручной импорт |
@@ -10960,11 +11810,11 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `46.42.189.0/24` | `46.42.188.0/22` | Ручной импорт |
-| `91.238.111.0/24` | `91.238.111.0/24` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.238.111.218`), `cdn-c.skcrtxr.com` (`91.238.111.248`), `cdn-s01.rambler.ru` (`91.238.111.248`), `cdn-v.skcrtxr.com` (`91.238.111.248`), `cdn-video.cloud.ru` (`91.238.111.248`), `cdn.cloud.ru` (`91.238.111.248`), `cdn.skcrtxr.com` (`91.238.111.248`), `cstatic-ru-cv.weborama-tech.ru` (`91.238.111.248`), `main-cdn.sbermegamarket.ru` (`91.238.111.248`), `st.top100.ru` (`91.238.111.248`), `static.videonow.ru` (`91.238.111.248`) |
+| `91.238.111.0/24` | `91.238.111.0/24` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`91.238.111.218`), `cdn-2.facecast.net` (`91.238.111.162`), `cdn-c.skcrtxr.com` (`91.238.111.248`), `cdn-s01.rambler.ru` (`91.238.111.248`), `cdn-v.skcrtxr.com` (`91.238.111.248`), `cdn-video.cloud.ru` (`91.238.111.248`), `cdn.cloud.ru` (`91.238.111.248`), `cdn.skcrtxr.com` (`91.238.111.248`), `cstatic-ru-cv.weborama-tech.ru` (`91.238.111.248`), `main-cdn.sbermegamarket.ru` (`91.238.111.248`), `st.top100.ru` (`91.238.111.248`), `static.videonow.ru` (`91.238.111.248`) |
 | `93.171.230.0/24` | `93.171.230.0/24` | `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`93.171.230.16`) |
 | `128.75.233.0/24` | `128.75.224.0/19` | Нет наблюдений |
 | `151.236.66.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.66.125`), `cdn-2.facecast.net` (`151.236.66.162`), `cdn.selectel.ru` (`151.236.66.125`), `cdn.uxfeedback.ru` (`151.236.66.125`), `img.vkusvill.ru` (`151.236.66.125`) |
-| `151.236.68.0/24` | `151.236.64.0/18` | `20.img.avito.st` (`151.236.68.132`), `ads-storage.avito.ru` (`151.236.68.132`), `static.okko.tv` (`151.236.68.121`), `www.avito.st` (`151.236.68.132`) |
+| `151.236.68.0/24` | `151.236.64.0/18` | `20.img.avito.st` (`151.236.68.132`), `ads-storage.avito.ru` (`151.236.68.132`), `cdn.retailrocket.ru` (`151.236.68.108`), `static.okko.tv` (`151.236.68.121`), `www.avito.st` (`151.236.68.132`) |
 | `151.236.69.0/24` | `151.236.64.0/18` | `ads-storage.avito.ru` (`151.236.69.228`), `cdn-2.facecast.net` (`151.236.69.66`), `static.avito.ru` (`151.236.69.228`), `www.avito.st` (`151.236.69.228`) |
 | `151.236.71.0/24` | `151.236.64.0/18` | `20.img.avito.st` (`151.236.71.28`), `30.img.avito.st` (`151.236.71.28`), `40.img.avito.st` (`151.236.71.28`), `50.img.avito.st` (`151.236.71.28`), `ads-storage.avito.ru` (`151.236.71.28`), `cdn-2.facecast.net` (`151.236.71.194`), `cdn-video.cloud.ru` (`151.236.71.248`), `cdn.cloud.ru` (`151.236.71.248`), `cdn.retailrocket.ru` (`151.236.71.144`), `st.top100.ru` (`151.236.71.248`), `static.avito.ru` (`151.236.71.28`), `static.videonow.ru` (`151.236.71.248`), `www.avito.st` (`151.236.71.28`) |
 | `151.236.79.0/24` | `151.236.64.0/18` | Ручной импорт |
@@ -10975,25 +11825,25 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `151.236.98.0/24` | `151.236.64.0/18` | `cdn.retailrocket.ru` (`151.236.98.237`), `static.okko.tv` (`151.236.98.247`) |
 | `151.236.101.0/24` | `151.236.64.0/18` | Ручной импорт |
 | `151.236.103.0/24` | `151.236.64.0/18` | `20.img.avito.st` (`151.236.103.228`), `30.img.avito.st` (`151.236.103.228`), `50.img.avito.st` (`151.236.103.228`), `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.103.221`), `ads-storage.avito.ru` (`151.236.103.228`), `cdn.selectel.ru` (`151.236.103.221`), `cdn.uxfeedback.ru` (`151.236.103.221`), `img.vkusvill.ru` (`151.236.103.221`), `static.avito.ru` (`151.236.103.228`), `www.avito.st` (`151.236.103.228`) |
-| `151.236.104.0/24` | `151.236.64.0/18` | `cdn-video.cloud.ru` (`151.236.104.125`), `cdn.cloud.ru` (`151.236.104.125`), `st.top100.ru` (`151.236.104.125`) |
-| `151.236.108.0/24` | `151.236.64.0/18` | `cdn.tbank-online.com` (`151.236.108.150`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.108.150`) |
-| `151.236.110.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.110.189`), `cdn-video.cloud.ru` (`151.236.110.232`), `cdn.cloud.ru` (`151.236.110.232`), `cdn.selectel.ru` (`151.236.110.189`), `cdn.t-bank-app.ru` (`151.236.110.187`), `cdn.t-static.ru` (`151.236.110.187`), `cdn.tbank-online.com` (`151.236.110.187`), `cdn.uxfeedback.ru` (`151.236.110.189`), `certs.t-bank-app.ru` (`151.236.110.187`), `img.vkusvill.ru` (`151.236.110.189`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.110.187`), `sso-forms-prod.t-static.ru` (`151.236.110.187`), `st.top100.ru` (`151.236.110.232`), `static.videonow.ru` (`151.236.110.232`), `www.cdn-tinkoff.ru` (`151.236.110.187`) |
+| `151.236.104.0/24` | `151.236.64.0/18` | `cdn-s01.rambler.ru` (`151.236.104.125`), `cdn-video.cloud.ru` (`151.236.104.125`), `cdn.cloud.ru` (`151.236.104.125`), `st.top100.ru` (`151.236.104.125`), `static.videonow.ru` (`151.236.104.125`) |
+| `151.236.108.0/24` | `151.236.64.0/18` | `cdn.tbank-online.com` (`151.236.108.150`), `imgproxy-cdn.tbank-online.com` (`151.236.108.150`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.108.150`) |
+| `151.236.110.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.110.189`), `cdn-video.cloud.ru` (`151.236.110.232`), `cdn.cloud.ru` (`151.236.110.232`), `cdn.selectel.ru` (`151.236.110.189`), `cdn.t-bank-app.ru` (`151.236.110.187`), `cdn.t-static.ru` (`151.236.110.187`), `cdn.tbank-online.com` (`151.236.110.187`), `cdn.uxfeedback.ru` (`151.236.110.189`), `certs.t-bank-app.ru` (`151.236.110.187`), `img.vkusvill.ru` (`151.236.110.189`), `imgproxy-cdn.tbank-online.com` (`151.236.110.187`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.110.187`), `sso-forms-prod.t-static.ru` (`151.236.110.187`), `st.top100.ru` (`151.236.110.232`), `static.videonow.ru` (`151.236.110.232`), `www.cdn-tinkoff.ru` (`151.236.110.187`) |
 | `151.236.112.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.112.29`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.112.147`), `cdn.retailrocket.ru` (`151.236.112.237`), `cdn.selectel.ru` (`151.236.112.29`), `cdn.uxfeedback.ru` (`151.236.112.29`), `img.vkusvill.ru` (`151.236.112.29`), `static.okko.tv` (`151.236.112.249`) |
 | `151.236.114.0/24` | `151.236.64.0/18` | Ручной импорт |
-| `151.236.115.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.115.221`), `cdn.retailrocket.ru` (`151.236.115.109`), `cdn.selectel.ru` (`151.236.115.221`), `cdn.t-bank-app.ru` (`151.236.115.219`), `cdn.t-static.ru` (`151.236.115.219`), `cdn.tbank-online.com` (`151.236.115.219`), `cdn.uxfeedback.ru` (`151.236.115.221`), `certs.t-bank-app.ru` (`151.236.115.219`), `img.vkusvill.ru` (`151.236.115.221`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.115.219`), `sso-forms-prod.t-static.ru` (`151.236.115.219`), `static.okko.tv` (`151.236.115.119`), `www.cdn-tinkoff.ru` (`151.236.115.219`) |
+| `151.236.115.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.115.221`), `cdn.retailrocket.ru` (`151.236.115.109`), `cdn.selectel.ru` (`151.236.115.221`), `cdn.t-bank-app.ru` (`151.236.115.219`), `cdn.t-static.ru` (`151.236.115.219`), `cdn.tbank-online.com` (`151.236.115.219`), `cdn.uxfeedback.ru` (`151.236.115.221`), `certs.t-bank-app.ru` (`151.236.115.219`), `img.vkusvill.ru` (`151.236.115.221`), `imgproxy-cdn.tbank-online.com` (`151.236.115.219`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.115.219`), `sso-forms-prod.t-static.ru` (`151.236.115.219`), `static.okko.tv` (`151.236.115.119`), `www.cdn-tinkoff.ru` (`151.236.115.219`) |
 | `151.236.116.0/24` | `151.236.64.0/18` | Ручной импорт |
-| `151.236.117.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.117.61`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.117.215`), `cdn.selectel.ru` (`151.236.117.61`), `cdn.t-bank-app.ru` (`151.236.117.59`), `cdn.t-static.ru` (`151.236.117.59`), `cdn.tbank-online.com` (`151.236.117.59`), `cdn.uxfeedback.ru` (`151.236.117.61`), `certs.t-bank-app.ru` (`151.236.117.59`), `img.vkusvill.ru` (`151.236.117.61`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.117.59`), `sso-forms-prod.t-static.ru` (`151.236.117.59`), `www.cdn-tinkoff.ru` (`151.236.117.59`) |
+| `151.236.117.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.117.61`), `7a891557-ad63-4e02-9c57-292413513b77.okkoinfo.ru` (`151.236.117.215`), `cdn.selectel.ru` (`151.236.117.61`), `cdn.t-bank-app.ru` (`151.236.117.59`), `cdn.t-static.ru` (`151.236.117.59`), `cdn.tbank-online.com` (`151.236.117.59`), `cdn.uxfeedback.ru` (`151.236.117.61`), `certs.t-bank-app.ru` (`151.236.117.59`), `img.vkusvill.ru` (`151.236.117.61`), `imgproxy-cdn.tbank-online.com` (`151.236.117.59`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.117.59`), `sso-forms-prod.t-static.ru` (`151.236.117.59`), `www.cdn-tinkoff.ru` (`151.236.117.59`) |
 | `151.236.118.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.118.252`), `cdn-2.facecast.net` (`151.236.118.34`), `cdn-2.facecast.net` (`151.236.118.66`), `cdn.selectel.ru` (`151.236.118.252`), `cdn.uxfeedback.ru` (`151.236.118.252`), `img.vkusvill.ru` (`151.236.118.252`) |
-| `151.236.119.0/24` | `151.236.64.0/18` | `cdn.t-bank-app.ru` (`151.236.119.92`), `cdn.t-static.ru` (`151.236.119.92`), `cdn.tbank-online.com` (`151.236.119.92`), `img.vkusvill.ru` (`151.236.119.94`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.119.92`) |
-| `151.236.120.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.120.157`), `cdn-c.skcrtxr.com` (`151.236.120.248`), `cdn-v.skcrtxr.com` (`151.236.120.248`), `cdn-video.cloud.ru` (`151.236.120.248`), `cdn.cloud.ru` (`151.236.120.248`), `cdn.skcrtxr.com` (`151.236.120.248`), `cdn.t-bank-app.ru` (`151.236.120.154`), `cdn.t-static.ru` (`151.236.120.154`), `certs.t-bank-app.ru` (`151.236.120.154`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.120.248`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.120.154`), `st.top100.ru` (`151.236.120.248`), `static.videonow.ru` (`151.236.120.248`), `www.cdn-tinkoff.ru` (`151.236.120.154`) |
-| `151.236.121.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.121.248`), `cdn-s01.rambler.ru` (`151.236.121.248`), `cdn-v.skcrtxr.com` (`151.236.121.248`), `cdn-video.cloud.ru` (`151.236.121.248`), `cdn.cloud.ru` (`151.236.121.248`), `cdn.skcrtxr.com` (`151.236.121.248`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.121.248`), `main-cdn.sbermegamarket.ru` (`151.236.121.248`), `st.top100.ru` (`151.236.121.248`), `static.videonow.ru` (`151.236.121.248`) |
-| `185.141.224.0/24` | `185.141.224.0/24` | `cdn-video.cloud.ru` (`185.141.224.48`), `cdn.cloud.ru` (`185.141.224.48`), `certs.t-bank-app.ru` (`185.141.224.220`), `sso-forms-prod.t-static.ru` (`185.141.224.220`) |
+| `151.236.119.0/24` | `151.236.64.0/18` | `cdn.t-bank-app.ru` (`151.236.119.92`), `cdn.t-static.ru` (`151.236.119.92`), `cdn.tbank-online.com` (`151.236.119.92`), `img.vkusvill.ru` (`151.236.119.94`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.119.92`), `sso-forms-prod.t-static.ru` (`151.236.119.92`), `www.cdn-tinkoff.ru` (`151.236.119.92`) |
+| `151.236.120.0/24` | `151.236.64.0/18` | `6ef4e6a1-9d49-47ac-bfed-170f67a815cf.selcdn.net` (`151.236.120.157`), `cdn-c.skcrtxr.com` (`151.236.120.248`), `cdn-s01.rambler.ru` (`151.236.120.248`), `cdn-v.skcrtxr.com` (`151.236.120.248`), `cdn-video.cloud.ru` (`151.236.120.248`), `cdn.cloud.ru` (`151.236.120.248`), `cdn.skcrtxr.com` (`151.236.120.248`), `cdn.t-bank-app.ru` (`151.236.120.154`), `cdn.t-static.ru` (`151.236.120.154`), `certs.t-bank-app.ru` (`151.236.120.154`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.120.248`), `imgproxy-cdn.tbank-online.com` (`151.236.120.154`), `mobile-bank-cdn-fb.tinkoff.ru` (`151.236.120.154`), `st.top100.ru` (`151.236.120.248`), `static.videonow.ru` (`151.236.120.248`), `www.cdn-tinkoff.ru` (`151.236.120.154`) |
+| `151.236.121.0/24` | `151.236.64.0/18` | `cdn-c.skcrtxr.com` (`151.236.121.248`), `cdn-s01.rambler.ru` (`151.236.121.248`), `cdn-v.skcrtxr.com` (`151.236.121.248`), `cdn-video.cloud.ru` (`151.236.121.248`), `cdn.cloud.ru` (`151.236.121.248`), `cdn.dsp-rambler.ru` (`151.236.121.248`), `cdn.skcrtxr.com` (`151.236.121.248`), `cstatic-ru-cv.weborama-tech.ru` (`151.236.121.248`), `main-cdn.sbermegamarket.ru` (`151.236.121.248`), `st.top100.ru` (`151.236.121.248`), `static.videonow.ru` (`151.236.121.248`) |
+| `185.141.224.0/24` | `185.141.224.0/24` | `cdn-s01.rambler.ru` (`185.141.224.48`), `cdn-v.skcrtxr.com` (`185.141.224.48`), `cdn-video.cloud.ru` (`185.141.224.48`), `cdn.cloud.ru` (`185.141.224.48`), `cdn.dsp-rambler.ru` (`185.141.224.48`), `cdn.skcrtxr.com` (`185.141.224.48`), `certs.t-bank-app.ru` (`185.141.224.220`), `sso-forms-prod.t-static.ru` (`185.141.224.220`), `static.videonow.ru` (`185.141.224.48`) |
 
 ## AS204878 — OOO "Sovremennye setevye tekhnologii"
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `212.193.152.0/23` | `212.193.144.0/20` | `aeroflot.ru` (`212.193.153.14`), `aeroflot.ru` (`212.193.153.166`), `bs.serving-sys.ru` (`212.193.152.104`), `bs.serving-sys.ru` (`212.193.153.161`), `bs.serving-sys.ru` (`212.193.153.26`), `cdn.betcity.ru` (`212.193.153.208`), `cdn.betcity.ru` (`212.193.153.27`), `cdn1.tu-tu.ru` (`212.193.153.70`), `cdn2.tu-tu.ru` (`212.193.153.86`), `cdn4.tu-tu.ru` (`212.193.153.217`), `cnt-lbrc-itv01.restream-media.net` (`212.193.153.129`), `cnt-m7-itv01.restream-media.net` (`212.193.153.129`), `cnt-m7-itv04.restream-media.net` (`212.193.153.129`), `gu-st.ru` (`212.193.152.183`), `gu-st.ru` (`212.193.152.230`), `gu-st.ru` (`212.193.152.75`), `gu-st.ru` (`212.193.152.96`), `gu-st.ru` (`212.193.153.0`), `gu-st.ru` (`212.193.153.34`), `gu-st.ru` (`212.193.153.35`), `gu-st.ru` (`212.193.153.45`), `images.restream-media.net` (`212.193.153.130`), `images.restream-media.net` (`212.193.153.136`), `images.restream-media.net` (`212.193.153.142`), `images.restream-media.net` (`212.193.153.145`), `images.restream-media.net` (`212.193.153.147`), `images.restream-media.net` (`212.193.153.149`), `images.restream-media.net` (`212.193.153.153`), `images.restream-media.net` (`212.193.153.159`), `rostics.ru` (`212.193.152.179`), `rostics.ru` (`212.193.152.232`), `rostics.ru` (`212.193.152.243`), `rum-static.ngenix.net` (`212.193.152.182`), `rum.ngenix.net` (`212.193.152.182`), `static.bumlam.com` (`212.193.152.61`), `static.terratraf.com` (`212.193.152.61`), `static.terratraf.io` (`212.193.152.59`), `static.terratraf.io` (`212.193.152.61`), `tele2.ru` (`212.193.152.137`), `tele2.ru` (`212.193.152.85`), `wink.ru` (`212.193.153.133`), `wink.ru` (`212.193.153.141`), `wink.ru` (`212.193.153.154`), `www.aeroflot.ru` (`212.193.153.14`), `www.aeroflot.ru` (`212.193.153.166`) |
+| `212.193.152.0/23` | `212.193.144.0/20` | `aeroflot.ru` (`212.193.153.14`), `aeroflot.ru` (`212.193.153.166`), `bs.serving-sys.ru` (`212.193.152.104`), `bs.serving-sys.ru` (`212.193.153.161`), `bs.serving-sys.ru` (`212.193.153.26`), `cdn.betcity.ru` (`212.193.153.208`), `cdn.betcity.ru` (`212.193.153.27`), `cdn1.tu-tu.ru` (`212.193.153.70`), `cdn2.tu-tu.ru` (`212.193.153.86`), `cdn4.tu-tu.ru` (`212.193.153.217`), `cnt-lbrc-itv01.restream-media.net` (`212.193.153.129`), `cnt-lbrc-itv02.restream-media.net` (`212.193.153.129`), `cnt-lbrc-itv04.restream-media.net` (`212.193.153.129`), `cnt-m7-itv01.restream-media.net` (`212.193.153.129`), `cnt-m7-itv02.restream-media.net` (`212.193.153.129`), `cnt-m7-itv04.restream-media.net` (`212.193.153.129`), `cnt-odcv-itv02.restream-media.net` (`212.193.153.129`), `gu-st.ru` (`212.193.152.183`), `gu-st.ru` (`212.193.152.230`), `gu-st.ru` (`212.193.152.75`), `gu-st.ru` (`212.193.152.96`), `gu-st.ru` (`212.193.153.0`), `gu-st.ru` (`212.193.153.34`), `gu-st.ru` (`212.193.153.35`), `gu-st.ru` (`212.193.153.45`), `images.restream-media.net` (`212.193.153.130`), `images.restream-media.net` (`212.193.153.136`), `images.restream-media.net` (`212.193.153.142`), `images.restream-media.net` (`212.193.153.145`), `images.restream-media.net` (`212.193.153.147`), `images.restream-media.net` (`212.193.153.149`), `images.restream-media.net` (`212.193.153.153`), `images.restream-media.net` (`212.193.153.159`), `rostics.ru` (`212.193.152.179`), `rostics.ru` (`212.193.152.232`), `rostics.ru` (`212.193.152.243`), `rum-static.ngenix.net` (`212.193.152.182`), `rum.ngenix.net` (`212.193.152.182`), `static.bumlam.com` (`212.193.152.61`), `static.terratraf.com` (`212.193.152.61`), `static.terratraf.io` (`212.193.152.59`), `static.terratraf.io` (`212.193.152.61`), `tele2.ru` (`212.193.152.137`), `tele2.ru` (`212.193.152.85`), `wink.ru` (`212.193.153.133`), `wink.ru` (`212.193.153.141`), `wink.ru` (`212.193.153.154`), `www.aeroflot.ru` (`212.193.153.14`), `www.aeroflot.ru` (`212.193.153.166`) |
 | `212.193.154.0/24` | `212.193.144.0/20` | Ручной импорт |
 
 ## AS204933 — Epic Den Bosch B.V.
@@ -11070,6 +11920,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `90.156.252.0/24` | `90.156.192.0/18` | Ручной импорт |
 | `90.156.253.0/24` | `90.156.192.0/18` | Ручной импорт |
 
+## AS205544 — Leaseweb UK Limited
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `23.81.32.0/21` | `23.81.36.29/32` | Ручное разрешение `torrent` |
+
 ## AS205553 — LTD Magistral_Telecom
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -11131,6 +11987,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.200.218.0/24` | `185.200.216.0/22` | Ручной импорт |
 | `185.200.219.0/24` | `185.200.216.0/22` | Ручной импорт |
 
+## AS206092 — F.N.S. HOLDINGS LIMITED
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `173.239.216.0/24` | `173.239.216.79/32` | Ручное разрешение `torrent` |
+
 ## AS206153 — Joint-Stock Company "Prosveshcheniye publishers"
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -11142,6 +12004,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `128.75.250.0/23` | `128.75.224.0/19` | Нет наблюдений |
+
+## AS206238 — Freedom Internet BV
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `178.239.16.0/22` | `178.239.19.29/32` | Ручное разрешение `torrent` |
 
 ## AS206317 — Aphrodite Group Ltd
 
@@ -11181,6 +12049,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `45.145.188.0/23` | `45.145.188.0/23` | Ручной импорт |
 | `193.19.100.0/24` | `193.19.100.0/24` | Ручной импорт |
+
+## AS206834 — Team Internet AG
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `104.247.80.0/22` | `104.247.81.99/32` | Ручное разрешение `torrent` |
 
 ## AS206845 — FSBI SCCS of A. N. Bakulev of The Ministry of Health
 
@@ -11267,6 +12141,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `79.137.132.0/24` | `79.137.128.0/18` | Ручной импорт |
 | `79.137.167.0/24` | `79.137.128.0/18` | Ручной импорт |
 
+## AS207656 — Epinatura LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `193.218.118.0/24` | `193.218.118.74/32`, `193.218.118.81/32` | Ручное разрешение `torrent` |
+
 ## AS207859 — GLAVSTROY Ltd
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -11336,7 +12216,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `5.255.192.0/18` | `5.255.192.0/18` | `wap.yandex.com` (`5.255.255.77`), `www.yandex.ru` (`5.255.255.77`), `ya.ru` (`5.255.255.242`), `yandex.com` (`5.255.255.77`), `yandex.ru` (`5.255.255.77`) |
 | `5.255.197.0/24` | `5.255.192.0/18` | Входной ASN `AS13238` |
 | `5.255.255.0/24` | `5.255.192.0/18` | `wap.yandex.com` (`5.255.255.77`), `www.yandex.ru` (`5.255.255.77`), `ya.ru` (`5.255.255.242`), `yandex.com` (`5.255.255.77`), `yandex.ru` (`5.255.255.77`) |
-| `37.9.64.0/18` | `37.9.0.0/17` | `cdnretkamn5t7jmy24yc.svc.cdn.yandex.net` (`37.9.64.225`), `cdnrhkgfkkpupuotntfj.svc.cdn.yandex.net` (`37.9.64.225`), `cdnrrviubnyuntopbez5.svc.cdn.yandex.net` (`37.9.64.225`), `cloud.cdn.yandex.net` (`37.9.64.225`), `site.yandex.net` (`37.9.64.225`), `strm-mar-134.strm.yandex.net` (`37.9.101.197`), `strm-mar-135.strm.yandex.net` (`37.9.101.198`), `strm-mar-138.strm.yandex.net` (`37.9.101.201`), `strm-mar-142.strm.yandex.net` (`37.9.101.203`), `strm-mar-147.strm.yandex.net` (`37.9.101.205`), `strm-mar-151.strm.yandex.net` (`37.9.101.208`), `strm-mar-153.strm.yandex.net` (`37.9.101.209`), `strm-mar-155.strm.yandex.net` (`37.9.101.210`), `strm-mar-161.strm.yandex.net` (`37.9.101.141`), `strm-mar-163.strm.yandex.net` (`37.9.101.215`), `strm-mar-165.strm.yandex.net` (`37.9.101.217`), `strm-mar-172.strm.yandex.net` (`37.9.101.146`), `strm-mar-173.strm.yandex.net` (`37.9.101.154`), `strm-mar-176.strm.yandex.net` (`37.9.116.134`), `strm-mar-182.strm.yandex.net` (`37.9.116.136`), `strm-mar-184.strm.yandex.net` (`37.9.101.225`), `strm-mar-185.strm.yandex.net` (`37.9.101.232`), `strm-mar-187.strm.yandex.net` (`37.9.101.152`), `strm-mar-193.strm.yandex.net` (`37.9.116.200`), `strm-mar-197.strm.yandex.net` (`37.9.116.141`), `strm-mar-206.strm.yandex.net` (`37.9.101.163`), `strm-mar-207.strm.yandex.net` (`37.9.101.233`), `strm-mar-210.strm.yandex.net` (`37.9.116.205`), `strm-mar-212.strm.yandex.net` (`37.9.116.207`), `strm-mar-213.strm.yandex.net` (`37.9.116.146`), `strm-mar-215.strm.yandex.net` (`37.9.116.208`), `strm-mar-216.strm.yandex.net` (`37.9.116.148`), `strm-mar-217.strm.yandex.net` (`37.9.116.209`), `strm-mar-237.strm.yandex.net` (`37.9.116.162`), `strm-rad-23.strm.yandex.net` (`37.9.93.165`), `strm-spbmiran-23.strm.yandex.net` (`37.9.92.132`), `strm-spbmiran-25.strm.yandex.net` (`37.9.92.134`), `strm-spbmiran-26.strm.yandex.net` (`37.9.92.135`), `strm-spbmiran-27.strm.yandex.net` (`37.9.92.136`), `strm-spbmiran-28.strm.yandex.net` (`37.9.92.137`), `strm-spbmiran-29.strm.yandex.net` (`37.9.92.140`), `strm-spbmiran-30.strm.yandex.net` (`37.9.92.4`), `strm-spbmiran-31.strm.yandex.net` (`37.9.92.5`), `strm-spbmiran-32.strm.yandex.net` (`37.9.92.6`), `strm-spbmiran-33.strm.yandex.net` (`37.9.92.7`), `strm-spbmiran-34.strm.yandex.net` (`37.9.92.8`), `strm-spbmiran-35.strm.yandex.net` (`37.9.92.9`), `strm-spbmiran-36.strm.yandex.net` (`37.9.92.141`), `strm-spbmiran-38.strm.yandex.net` (`37.9.92.143`), `strm-spbmiran-39.strm.yandex.net` (`37.9.92.12`), `strm-spbmiran-40.strm.yandex.net` (`37.9.92.13`), `strm-spbmiran-41.strm.yandex.net` (`37.9.92.14`), `yastatic.net` (`37.9.64.225`) |
+| `37.9.64.0/18` | `37.9.0.0/17` | `cdnretkamn5t7jmy24yc.svc.cdn.yandex.net` (`37.9.64.225`), `cdnrhkgfkkpupuotntfj.svc.cdn.yandex.net` (`37.9.64.225`), `cdnrrviubnyuntopbez5.svc.cdn.yandex.net` (`37.9.64.225`), `cloud.cdn.yandex.net` (`37.9.64.225`), `site.yandex.net` (`37.9.64.225`), `strm-mar-134.strm.yandex.net` (`37.9.101.197`), `strm-mar-135.strm.yandex.net` (`37.9.101.198`), `strm-mar-138.strm.yandex.net` (`37.9.101.201`), `strm-mar-139.strm.yandex.net` (`37.9.101.132`), `strm-mar-142.strm.yandex.net` (`37.9.101.203`), `strm-mar-147.strm.yandex.net` (`37.9.101.205`), `strm-mar-151.strm.yandex.net` (`37.9.101.208`), `strm-mar-153.strm.yandex.net` (`37.9.101.209`), `strm-mar-155.strm.yandex.net` (`37.9.101.210`), `strm-mar-160.strm.yandex.net` (`37.9.101.140`), `strm-mar-161.strm.yandex.net` (`37.9.101.141`), `strm-mar-163.strm.yandex.net` (`37.9.101.215`), `strm-mar-165.strm.yandex.net` (`37.9.101.217`), `strm-mar-170.strm.yandex.net` (`37.9.101.221`), `strm-mar-172.strm.yandex.net` (`37.9.101.146`), `strm-mar-173.strm.yandex.net` (`37.9.101.154`), `strm-mar-176.strm.yandex.net` (`37.9.116.134`), `strm-mar-182.strm.yandex.net` (`37.9.116.136`), `strm-mar-184.strm.yandex.net` (`37.9.101.225`), `strm-mar-185.strm.yandex.net` (`37.9.101.232`), `strm-mar-186.strm.yandex.net` (`37.9.116.198`), `strm-mar-187.strm.yandex.net` (`37.9.101.152`), `strm-mar-193.strm.yandex.net` (`37.9.116.200`), `strm-mar-197.strm.yandex.net` (`37.9.116.141`), `strm-mar-201.strm.yandex.net` (`37.9.101.161`), `strm-mar-205.strm.yandex.net` (`37.9.101.162`), `strm-mar-206.strm.yandex.net` (`37.9.101.163`), `strm-mar-207.strm.yandex.net` (`37.9.101.233`), `strm-mar-210.strm.yandex.net` (`37.9.116.205`), `strm-mar-212.strm.yandex.net` (`37.9.116.207`), `strm-mar-213.strm.yandex.net` (`37.9.116.146`), `strm-mar-215.strm.yandex.net` (`37.9.116.208`), `strm-mar-216.strm.yandex.net` (`37.9.116.148`), `strm-mar-217.strm.yandex.net` (`37.9.116.209`), `strm-mar-237.strm.yandex.net` (`37.9.116.162`), `strm-rad-23.strm.yandex.net` (`37.9.93.165`), `strm-spbmiran-23.strm.yandex.net` (`37.9.92.132`), `strm-spbmiran-25.strm.yandex.net` (`37.9.92.134`), `strm-spbmiran-26.strm.yandex.net` (`37.9.92.135`), `strm-spbmiran-27.strm.yandex.net` (`37.9.92.136`), `strm-spbmiran-28.strm.yandex.net` (`37.9.92.137`), `strm-spbmiran-29.strm.yandex.net` (`37.9.92.140`), `strm-spbmiran-30.strm.yandex.net` (`37.9.92.4`), `strm-spbmiran-31.strm.yandex.net` (`37.9.92.5`), `strm-spbmiran-32.strm.yandex.net` (`37.9.92.6`), `strm-spbmiran-33.strm.yandex.net` (`37.9.92.7`), `strm-spbmiran-34.strm.yandex.net` (`37.9.92.8`), `strm-spbmiran-35.strm.yandex.net` (`37.9.92.9`), `strm-spbmiran-36.strm.yandex.net` (`37.9.92.141`), `strm-spbmiran-38.strm.yandex.net` (`37.9.92.143`), `strm-spbmiran-39.strm.yandex.net` (`37.9.92.12`), `strm-spbmiran-40.strm.yandex.net` (`37.9.92.13`), `strm-spbmiran-41.strm.yandex.net` (`37.9.92.14`), `yastatic.net` (`37.9.64.225`) |
 | `37.9.64.0/24` | `37.9.0.0/17` | `cdnretkamn5t7jmy24yc.svc.cdn.yandex.net` (`37.9.64.225`), `cdnrhkgfkkpupuotntfj.svc.cdn.yandex.net` (`37.9.64.225`), `cdnrrviubnyuntopbez5.svc.cdn.yandex.net` (`37.9.64.225`), `cloud.cdn.yandex.net` (`37.9.64.225`), `site.yandex.net` (`37.9.64.225`), `yastatic.net` (`37.9.64.225`) |
 | `37.9.87.0/24` | `37.9.0.0/17` | Входной ASN `AS13238` |
 | `37.9.112.0/24` | `37.9.0.0/17` | Входной ASN `AS13238` |
@@ -11347,7 +12227,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `77.88.44.0/24` | `77.88.0.0/18` | `wap.yandex.com` (`77.88.44.55`), `www.yandex.ru` (`77.88.44.55`), `ya.ru` (`77.88.44.242`), `yandex.com` (`77.88.44.55`), `yandex.ru` (`77.88.44.55`) |
 | `77.88.55.0/24` | `77.88.0.0/18` | `wap.yandex.com` (`77.88.55.88`), `www.yandex.ru` (`77.88.55.88`), `ya.ru` (`77.88.55.242`), `yandex.com` (`77.88.55.88`), `yandex.ru` (`77.88.55.88`) |
 | `84.252.160.0/19` | `84.252.128.0/18` | Входной ASN `AS13238` |
-| `87.250.224.0/19` | `87.250.224.0/19` | `adfstat.yandex.ru` (`87.250.250.145`), `amc.yandex.ru` (`87.250.250.254`), `an.yandex.ru` (`87.250.250.90`), `api-maps.yandex.ru` (`87.250.251.134`), `api.events.plus.yandex.net` (`87.250.254.191`), `autofill.yandex.ru` (`87.250.251.93`), `avatars.mds.yandex.net` (`87.250.247.181`), `avatars.mds.yandex.net` (`87.250.247.182`), `avatars.mds.yandex.net` (`87.250.247.183`), `bar-navig.yandex.ru` (`87.250.250.75`), `bar-navig.yandex.ru` (`87.250.251.75`), `bs.yandex.ru` (`87.250.250.90`), `cid.yandex.net` (`87.250.251.203`), `csp.yandex.net` (`87.250.250.104`), `favicon.yandex.net` (`87.250.250.36`), `mc.webvisor.org` (`87.250.250.119`), `mc.webvisor.org` (`87.250.251.119`), `mc.yandex.com` (`87.250.250.119`), `mc.yandex.com` (`87.250.251.119`), `mc.yandex.ru` (`87.250.250.119`), `mc.yandex.ru` (`87.250.251.119`), `narwhal.yandex.net` (`87.250.250.141`), `payment-widget.plus.kinopoisk.ru` (`87.250.250.136`), `sba.yandex.net` (`87.250.250.232`), `sba.yandex.net` (`87.250.251.232`), `soft.export.yandex.ru` (`87.250.254.20`), `sovetnik.market.yandex.ru` (`87.250.250.41`), `static-mon.yandex.net` (`87.250.251.92`), `strm.yandex.ru` (`87.250.254.45`), `suggest.sso.dzen.ru` (`87.250.254.106`), `sync.browser.yandex.net` (`87.250.251.183`), `verify.yandex.ru` (`87.250.250.90`), `widget.afisha.yandex.ru` (`87.250.254.37`), `widgets.kinopoisk.ru` (`87.250.250.199`), `yabs.yandex.ru` (`87.250.250.91`) |
+| `87.250.224.0/19` | `87.250.224.0/19` | `adfstat.yandex.ru` (`87.250.250.145`), `amc.yandex.ru` (`87.250.250.254`), `an.yandex.ru` (`87.250.250.90`), `api-maps.yandex.ru` (`87.250.251.134`), `api.events.plus.yandex.net` (`87.250.254.191`), `autofill.yandex.ru` (`87.250.251.93`), `avatars.mds.yandex.net` (`87.250.247.181`), `avatars.mds.yandex.net` (`87.250.247.182`), `avatars.mds.yandex.net` (`87.250.247.183`), `bar-navig.yandex.ru` (`87.250.250.75`), `bar-navig.yandex.ru` (`87.250.251.75`), `bs.yandex.ru` (`87.250.250.90`), `cid.yandex.net` (`87.250.251.203`), `csp.yandex.net` (`87.250.250.104`), `favicon.yandex.net` (`87.250.250.36`), `mc.webvisor.org` (`87.250.250.119`), `mc.webvisor.org` (`87.250.251.119`), `mc.yandex.com` (`87.250.250.119`), `mc.yandex.com` (`87.250.251.119`), `mc.yandex.ru` (`87.250.250.119`), `mc.yandex.ru` (`87.250.251.119`), `narwhal.yandex.net` (`87.250.250.141`), `payment-widget.plus.kinopoisk.ru` (`87.250.250.136`), `runtime.strm.yandex.ru` (`87.250.254.204`), `sba.yandex.net` (`87.250.250.232`), `sba.yandex.net` (`87.250.251.232`), `soft.export.yandex.ru` (`87.250.254.20`), `sovetnik.market.yandex.ru` (`87.250.250.41`), `static-mon.yandex.net` (`87.250.251.92`), `strm.yandex.ru` (`87.250.254.45`), `suggest.sso.dzen.ru` (`87.250.254.106`), `sync.browser.yandex.net` (`87.250.251.183`), `verify.yandex.ru` (`87.250.250.90`), `widget.afisha.yandex.ru` (`87.250.254.37`), `widgets.kinopoisk.ru` (`87.250.250.199`), `yabs.yandex.ru` (`87.250.250.91`) |
 | `87.250.247.0/24` | `87.250.224.0/19` | `avatars.mds.yandex.net` (`87.250.247.181`), `avatars.mds.yandex.net` (`87.250.247.182`), `avatars.mds.yandex.net` (`87.250.247.183`) |
 | `92.255.112.0/20` | `92.255.0.0/17` | Входной ASN `AS13238`, Ручной импорт |
 | `93.158.128.0/18` | `93.158.128.0/18` | `abt.s3.yandex.net` (`93.158.134.158`), `an.yandex.ru` (`93.158.134.90`), `api.weather.yandex.ru` (`93.158.134.248`), `banners.adfox.ru` (`93.158.134.158`), `bar-navig.yandex.ru` (`93.158.134.75`), `browser-updater.yandex.net` (`93.158.134.121`), `bs.yandex.ru` (`93.158.134.90`), `captcha-backgrounds.s3.yandex.net` (`93.158.134.158`), `expert.yandex.ru` (`93.158.134.121`), `favicon.yandex.net` (`93.158.134.36`), `mdd.yandex.net` (`93.158.134.140`), `network-lc.ru` (`93.158.177.1`), `sba.yandex.net` (`93.158.134.232`), `sso.kinopoisk.ru` (`93.158.134.144`), `sso.passport.yandex.ru` (`93.158.134.144`), `sso.ya.ru` (`93.158.134.144`), `travel.yandex.ru` (`93.158.134.81`), `verify.yandex.ru` (`93.158.134.90`), `yabs.yandex.ru` (`93.158.134.91`) |
@@ -11412,13 +12292,13 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `37.230.192.0/21` | `37.230.128.0/17` | `apps3proxy.mosmetro.tech` (`37.230.195.15`), `static.mosmetro.tech` (`37.230.195.15`) |
 | `37.230.224.0/24` | `37.230.128.0/17` | Ручной импорт |
 | `37.230.233.0/24` | `37.230.128.0/17` | Ручной импорт |
-| `45.9.24.0/22` | `45.9.24.0/22` | `adriver-sync.rutarget.ru` (`45.9.24.193`), `adriver-sync.rutarget.ru` (`45.9.26.83`), `rutarget.ru` (`45.9.24.193`), `rutarget.ru` (`45.9.26.83`) |
+| `45.9.24.0/22` | `45.9.24.0/22` | `adriver-sync.rutarget.ru` (`45.9.24.193`), `adriver-sync.rutarget.ru` (`45.9.26.83`), `profile.ad-tech.ru` (`45.9.24.203`), `rutarget.ru` (`45.9.24.193`), `rutarget.ru` (`45.9.26.83`) |
 | `46.243.142.0/23` | `46.243.142.0/23` | `adriver-sync.rutarget.ru` (`46.243.142.239`), `adriver-sync.rutarget.ru` (`46.243.143.249`), `rutarget.ru` (`46.243.142.239`), `rutarget.ru` (`46.243.142.48`), `rutarget.ru` (`46.243.143.249`) |
 | `46.243.172.0/24` | `46.243.172.0/24` | `rutarget.ru` (`46.243.172.93`) |
-| `87.242.88.0/21` | `87.242.88.0/21` | `ssp.rambler.ru` (`87.242.95.157`), `sync.rambler.ru` (`87.242.95.157`) |
+| `87.242.88.0/21` | `87.242.88.0/21` | `cs.rambler.ru` (`87.242.94.75`), `pixel.rambler.ru` (`87.242.95.157`), `ssp.rambler.ru` (`87.242.95.157`), `ssp01.rambler.ru` (`87.242.95.157`), `sync.1dmp.io` (`87.242.89.90`), `sync.rambler.ru` (`87.242.95.157`) |
 | `94.139.252.0/22` | `94.139.240.0/20` | `counter.rambler.ru` (`94.139.255.28`), `kraken-cls.rambler.ru` (`94.139.255.28`), `kraken.rambler.ru` (`94.139.255.28`) |
-| `131.222.134.0/23` | `131.222.134.0/23` | `kraken-mdt.rambler.ru` (`131.222.134.201`) |
-| `131.222.134.0/24` | `131.222.134.0/23` | `kraken-mdt.rambler.ru` (`131.222.134.201`) |
+| `131.222.134.0/23` | `131.222.134.0/23` | `imgredirect.rambler.ru` (`131.222.134.93`), `imgserve.rambler.ru` (`131.222.134.93`), `imgstats.rambler.ru` (`131.222.134.93`), `kraken-mdt.rambler.ru` (`131.222.134.201`), `mpx.rambler.ru` (`131.222.134.93`) |
+| `131.222.134.0/24` | `131.222.134.0/23` | `imgredirect.rambler.ru` (`131.222.134.93`), `imgserve.rambler.ru` (`131.222.134.93`), `imgstats.rambler.ru` (`131.222.134.93`), `kraken-mdt.rambler.ru` (`131.222.134.201`), `mpx.rambler.ru` (`131.222.134.93`) |
 | `178.170.192.0/22` | `178.170.192.0/22` | Ручной импорт |
 | `178.170.196.0/23` | `178.170.196.0/23` | `adriver-sync.rutarget.ru` (`178.170.196.176`), `adriver-sync.rutarget.ru` (`178.170.196.247`), `rutarget.ru` (`178.170.196.176`), `rutarget.ru` (`178.170.196.247`), `rutarget.ru` (`178.170.196.9`) |
 | `188.72.106.0/23` | `188.72.106.0/23` | `adriver-sync.rutarget.ru` (`188.72.107.156`), `adriver-sync.rutarget.ru` (`188.72.107.194`), `adriver-sync.rutarget.ru` (`188.72.107.205`), `adriver-sync.rutarget.ru` (`188.72.107.228`), `rutarget.ru` (`188.72.107.156`), `rutarget.ru` (`188.72.107.194`), `rutarget.ru` (`188.72.107.205`), `rutarget.ru` (`188.72.107.228`) |
@@ -11547,6 +12427,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `195.209.99.0/24` | `195.209.64.0/18` | Ручной импорт |
 
+## AS209874 — Tech Tide Portugal Unipessoal LDA
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `5.231.96.0/24` | `5.231.96.156/32` | Ручное разрешение `torrent` |
+
 ## AS209974 — ITGLOBAL.COM RUS Ltd
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -11594,6 +12480,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `77.105.176.0/24` | `77.105.176.0/20` | Ручной импорт |
 | `89.22.176.0/24` | `89.22.176.0/24` | Ручной импорт |
+
+## AS210464 — ANDREW KRISTULI
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `31.59.141.0/24` | `31.59.141.120/32` | Ручное разрешение `torrent` |
+
+## AS210558 — 1337 Services GmbH
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `45.92.1.0/24` | `45.92.1.100/32` | Ручное разрешение `torrent` |
 
 ## AS210559 — G-Core Labs S.A.
 
@@ -11760,7 +12658,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `95.181.179.0/24` | `95.181.176.0/21` | Входной ASN `AS210756` |
 | `95.181.180.0/24` | `95.181.176.0/21` | Входной ASN `AS210756` |
 | `95.181.181.0/24` | `95.181.176.0/21` | Входной ASN `AS210756` |
-| `95.181.182.0/24` | `95.181.176.0/21` | `20.img.avito.st` (`95.181.182.185`), `30.img.avito.st` (`95.181.182.185`), `40.img.avito.st` (`95.181.182.182`), `40.img.avito.st` (`95.181.182.185`), `50.img.avito.st` (`95.181.182.182`), `50.img.avito.st` (`95.181.182.185`), `cdn-3.facecast.net` (`95.181.182.182`), `cdn.adfinity.pro` (`95.181.182.182`), `cdn.carrotquest.app` (`95.181.182.182`), `cdn.ostrovok.ru` (`95.181.182.182`), `cdn.ostrovok.ru` (`95.181.182.193`), `cdn.targetads.io` (`95.181.182.182`), `cdn1.moe.video` (`95.181.182.182`), `cdn3.moe.video` (`95.181.182.182`), `code.jivo.ru` (`95.181.182.182`), `code.jivosite.com` (`95.181.182.182`), `identitystatic.mts.ru` (`95.181.182.182`), `ir-3.ozone.ru` (`95.181.182.181`), `ir-3.ozone.ru` (`95.181.182.182`), `static.1cloud.ru` (`95.181.182.182`), `static.avito.ru` (`95.181.182.182`), `static.avito.ru` (`95.181.182.185`), `static.mvideo.ru` (`95.181.182.182`), `static.tildacdn.com` (`95.181.182.182`), `www.avito.st` (`95.181.182.182`), `www.avito.st` (`95.181.182.185`) |
+| `95.181.182.0/24` | `95.181.176.0/21` | `20.img.avito.st` (`95.181.182.185`), `30.img.avito.st` (`95.181.182.182`), `30.img.avito.st` (`95.181.182.185`), `40.img.avito.st` (`95.181.182.182`), `40.img.avito.st` (`95.181.182.185`), `50.img.avito.st` (`95.181.182.182`), `50.img.avito.st` (`95.181.182.185`), `cdn-3.facecast.net` (`95.181.182.182`), `cdn.adfinity.pro` (`95.181.182.182`), `cdn.carrotquest.app` (`95.181.182.182`), `cdn.ostrovok.ru` (`95.181.182.182`), `cdn.ostrovok.ru` (`95.181.182.193`), `cdn.targetads.io` (`95.181.182.182`), `cdn1.moe.video` (`95.181.182.182`), `cdn3.moe.video` (`95.181.182.182`), `code.jivo.ru` (`95.181.182.182`), `code.jivosite.com` (`95.181.182.182`), `identitystatic.mts.ru` (`95.181.182.182`), `ir-3.ozone.ru` (`95.181.182.181`), `ir-3.ozone.ru` (`95.181.182.182`), `static.1cloud.ru` (`95.181.182.182`), `static.avito.ru` (`95.181.182.182`), `static.avito.ru` (`95.181.182.185`), `static.mvideo.ru` (`95.181.182.182`), `static.tildacdn.com` (`95.181.182.182`), `www.avito.st` (`95.181.182.182`), `www.avito.st` (`95.181.182.185`) |
 | `95.181.183.0/24` | `95.181.176.0/21` | Входной ASN `AS210756` |
 | `146.185.196.0/24` | `146.185.192.0/19` | Входной ASN `AS210756`, Ручной импорт |
 | `146.185.197.0/24` | `146.185.192.0/19` | Входной ASN `AS210756`, Ручной импорт |
@@ -11772,7 +12670,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | `185.109.28.0/24` | `185.109.28.0/22` | Входной ASN `AS210756`, Ручной импорт |
 | `185.109.29.0/24` | `185.109.28.0/22` | Входной ASN `AS210756`, Ручной импорт |
 | `185.109.30.0/24` | `185.109.28.0/22` | Входной ASN `AS210756`, Ручной импорт |
-| `193.17.93.0/24` | `193.17.93.0/24` | `cdn.t-bank-app.su` (`193.17.93.194`), `cdn.t-static.ru` (`193.17.93.194`), `cdn.tbank-online.com` (`193.17.93.194`), `cdn.tbank.ru` (`193.17.93.194`), `cobrowsing-cdn.tbank.ru` (`193.17.93.194`), `fingerprint.t-static-online.com` (`193.17.93.194`), `imgproxy-cdn.tbank-online.com` (`193.17.93.194`), `mobile-bank.cdn-tinkoff.ru` (`193.17.93.194`), `opis-cdn.tinkoffjournal.ru` (`193.17.93.194`), `polls-media.t-static-online.com` (`193.17.93.194`), `sso-forms-prod.t-static.ru` (`193.17.93.194`), `static2.tinkoffjournal.ru` (`193.17.93.194`), `t-bank-app.ru` (`193.17.93.93`), `tj-static2-origin.t-static.ru` (`193.17.93.194`), `www.cdn-tinkoff.ru` (`193.17.93.194`) |
+| `193.17.93.0/24` | `193.17.93.0/24` | `cdn-app.sberdevices.ru` (`193.17.93.195`), `cdn.t-bank-app.su` (`193.17.93.194`), `cdn.t-static.ru` (`193.17.93.194`), `cdn.tbank-online.com` (`193.17.93.194`), `cdn.tbank.ru` (`193.17.93.194`), `cobrowsing-cdn.tbank.ru` (`193.17.93.194`), `fingerprint.t-static-online.com` (`193.17.93.194`), `imgproxy-cdn.tbank-online.com` (`193.17.93.194`), `mobile-bank.cdn-tinkoff.ru` (`193.17.93.194`), `opis-cdn.tinkoffjournal.ru` (`193.17.93.194`), `polls-media.t-static-online.com` (`193.17.93.194`), `sso-forms-prod.t-static.ru` (`193.17.93.194`), `static2.tinkoffjournal.ru` (`193.17.93.194`), `t-bank-app.ru` (`193.17.93.93`), `tj-static2-origin.t-static.ru` (`193.17.93.194`), `www.cdn-tinkoff.ru` (`193.17.93.194`) |
 | `2a11:27c0::/44` | `2a11:27c0::/38` | Входной ASN `AS210756`, Ручной импорт |
 | `2a11:27c0:10::/44` | `2a11:27c0::/38` | Входной ASN `AS210756`, Ручной импорт |
 | `2a11:27c0:20::/44` | `2a11:27c0::/38` | Входной ASN `AS210756`, Ручной импорт |
@@ -11844,6 +12742,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `79.137.136.0/24` | `79.137.128.0/18` | Ручной импорт |
 
+## AS211507 — Julian Achter
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `217.60.21.0/24` | `217.60.21.96/32`, `217.60.21.180/32` | Ручное разрешение `torrent` |
+
 ## AS211517 — LLC Wildberries
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -11869,6 +12773,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `130.117.7.0/24` | `130.117.0.0/16` | Нет наблюдений |
+
+## AS211593 — HNielsen Technologies ApS
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `185.126.65.0/24` | `185.126.65.92/32` | Ручное разрешение `torrent` |
 
 ## AS211609 — OKKO LLC
 
@@ -11939,7 +12849,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `79.127.134.0/24` | `79.127.134.0/24` | `fonts.bunny.net` (`79.127.134.226`), `fonts.bunny.net` (`79.127.134.230`) |
-| `185.111.111.0/24` | `185.111.111.0/24` | `fonts.bunny.net` (`185.111.111.154`), `fonts.bunny.net` (`185.111.111.155`), `fonts.bunny.net` (`185.111.111.156`) |
+| `185.111.111.0/24` | `185.111.111.0/24` | `fonts.bunny.net` (`185.111.111.154`), `fonts.bunny.net` (`185.111.111.155`), `fonts.bunny.net` (`185.111.111.156`), `fonts.bunny.net` (`185.111.111.158`) |
 
 ## AS212247 — IT Services Ltd
 
@@ -11973,6 +12883,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `130.117.225.0/24` | `130.117.0.0/16` | Нет наблюдений |
+
+## AS212477 — RoyaleHosting B.V.
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `45.137.199.0/24` | `45.137.199.107/32` | Ручное разрешение `torrent` |
 
 ## AS212480 — LLC RUS
 
@@ -12112,13 +13028,25 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `95.163.135.0/24` | `95.163.0.0/16` | `about.my.games` (`95.163.135.67`), `api.my.games` (`95.163.135.67`), `market.my.games` (`95.163.135.67`), `my.games` (`95.163.135.67`), `store.my.games` (`95.163.135.67`) |
+| `95.163.135.0/24` | `95.163.0.0/16` | `about-mg-static.prod-my.games` (`95.163.135.92`), `about.my.games` (`95.163.135.67`), `api.my.games` (`95.163.135.67`), `market.my.games` (`95.163.135.67`), `my.games` (`95.163.135.67`), `static-eu.prod-my.games` (`95.163.135.92`), `store.my.games` (`95.163.135.67`) |
 
 ## AS214395 — Joint-Stock Commercial Bank "NOOSPHERE" (Joint-Stock Company)
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `193.232.96.0/24` | `193.232.0.0/17` | Ручной импорт |
+
+## AS214481 — Wojciech Czapkowicz
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `143.20.64.0/24` | `143.20.64.104/32` | Ручное разрешение `torrent` |
+
+## AS214677 — Matteo Martelloni trading as DELUXHOST
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `143.20.154.0/24` | `143.20.154.228/31` | Ручное разрешение `torrent` |
 
 ## AS214822 — MT FINANCE LLC
 
@@ -12146,7 +13074,7 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `188.72.103.0/24` | `188.72.103.0/24` | `cdn.bronevik.com` (`188.72.103.4`), `cdn.inappstory.ru` (`188.72.103.124`), `img.avs.io` (`188.72.103.188`), `s01.stc.yc.kpcdn.net` (`188.72.103.110`), `s02.api.yc.kpcdn.net` (`188.72.103.110`), `s09.stc.yc.kpcdn.net` (`188.72.103.110`), `s10.stc.yc.kpcdn.net` (`188.72.103.110`), `s11.stc.yc.kpcdn.net` (`188.72.103.110`), `s12.stc.yc.kpcdn.net` (`188.72.103.110`), `s13.stc.yc.kpcdn.net` (`188.72.103.110`), `s14.stc.yc.kpcdn.net` (`188.72.103.110`), `s15.stc.yc.kpcdn.net` (`188.72.103.110`), `s16.stc.yc.kpcdn.net` (`188.72.103.110`), `search-history-api.aviasales.com` (`188.72.103.188`), `seo-currency-config.aviasales.com` (`188.72.103.188`), `static.aviasales.com` (`188.72.103.188`), `web-static.mindbox.ru` (`188.72.103.4`), `web-static.mindbox.ru` (`188.72.103.87`), `web-static.s.mindbox.ru` (`188.72.103.4`), `web-static.s.mindbox.ru` (`188.72.103.87`) |
+| `188.72.103.0/24` | `188.72.103.0/24` | `aviasales.ru` (`188.72.103.86`), `cdn.bronevik.com` (`188.72.103.4`), `cdn.inappstory.ru` (`188.72.103.124`), `explore-api.aviasales.com` (`188.72.103.86`), `flagr.aviasales.com` (`188.72.103.86`), `img.avs.io` (`188.72.103.188`), `s01.stc.yc.kpcdn.net` (`188.72.103.110`), `s02.api.yc.kpcdn.net` (`188.72.103.110`), `s09.stc.yc.kpcdn.net` (`188.72.103.110`), `s10.stc.yc.kpcdn.net` (`188.72.103.110`), `s11.stc.yc.kpcdn.net` (`188.72.103.110`), `s12.stc.yc.kpcdn.net` (`188.72.103.110`), `s13.stc.yc.kpcdn.net` (`188.72.103.110`), `s14.stc.yc.kpcdn.net` (`188.72.103.110`), `s15.stc.yc.kpcdn.net` (`188.72.103.110`), `s16.stc.yc.kpcdn.net` (`188.72.103.110`), `search-history-api.aviasales.com` (`188.72.103.188`), `seo-currency-config.aviasales.com` (`188.72.103.188`), `static.aviasales.com` (`188.72.103.188`), `suggest.aviasales.com` (`188.72.103.188`), `suggest.aviasales.com` (`188.72.103.86`), `web-static.mindbox.ru` (`188.72.103.4`), `web-static.mindbox.ru` (`188.72.103.87`), `web-static.s.mindbox.ru` (`188.72.103.4`), `web-static.s.mindbox.ru` (`188.72.103.87`), `www.aviasales.ru` (`188.72.103.86`) |
 | `188.72.112.0/24` | `188.72.112.0/24` | `fleet-img.cdn.onlinefleet.io` (`188.72.112.1`) |
 
 ## AS215035 — CONNECT-IX SAS
@@ -12273,6 +13201,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `178.185.226.0/24` | `178.184.0.0/14` | Нет наблюдений |
 
+## AS216475 — NKtelecom INC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `103.27.158.0/24` | `103.27.158.117/32` | Ручное разрешение `torrent` |
+
 ## AS218261 — Dimitriev Evgeny Nikolaevich
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -12321,6 +13255,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `130.117.250.0/24` | `130.117.0.0/16` | Нет наблюдений |
 
+## AS271990 — AIRNET, COPROPIEDAD
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `154.223.128.0/24` | `154.223.128.222/32` | Ручное разрешение `torrent` |
+
 ## AS393506 — MY.COM US, INC.
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -12347,6 +13287,12 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | --- | --- | --- |
 | `213.244.145.0/24` | `213.244.128.0/18` | Нет наблюдений |
 
+## AS394838 — Pulse
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `149.106.96.0/19` | `149.106.106.25/32` | Ручное разрешение `torrent` |
+
 ## AS394996 — Paperspace
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
@@ -12370,13 +13316,29 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
-| `108.62.48.0/21` | `108.62.48.0/21` | `c60.img.avito.st` (`108.62.48.16`), `c70.img.avito.st` (`108.62.48.16`), `c80.img.avito.st` (`108.62.48.16`), `c90.img.avito.st` (`108.62.48.16`), `cdn.3dnews.ru` (`108.62.48.16`), `qcdnfront.winline.ru` (`108.62.48.16`), `qcdnwsys.winline.ru` (`108.62.48.16`), `rstatic.citilink.ru` (`108.62.48.16`), `static.yoomoney.ru` (`108.62.48.16`) |
+| `108.62.48.0/21` | `108.62.48.0/21` | `c60.img.avito.st` (`108.62.48.16`), `c70.img.avito.st` (`108.62.48.16`), `c80.img.avito.st` (`108.62.48.16`), `c90.img.avito.st` (`108.62.48.16`), `cdn.3dnews.ru` (`108.62.48.16`), `cdn.dostaevsky.ru` (`108.62.48.16`), `qcdnfront.winline.ru` (`108.62.48.16`), `qcdnwsys.winline.ru` (`108.62.48.16`), `rstatic.citilink.ru` (`108.62.48.16`), `static.yoomoney.ru` (`108.62.48.16`) |
+
+## AS396982 — Google Cloud Platform
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `34.8.0.0/13` | `34.8.38.57/32`, `34.8.196.142/32` | Ручное разрешение `torrent` |
+| `34.64.0.0/11` | `34.66.57.33/32` | Ручное разрешение `torrent` |
+| `34.64.0.0/12` | `34.66.57.33/32` | Ручное разрешение `torrent` |
+| `34.64.0.0/14` | `34.66.57.33/32` | Ручное разрешение `torrent` |
+| `34.66.48.0/20` | `34.66.57.33/32` | Ручное разрешение `torrent` |
 
 ## AS398576 — Premium Choice Broadband
 
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `209.51.187.0/24` | `209.51.160.0/19` | Нет наблюдений |
+
+## AS398823 — PEG TECH INC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `38.28.192.0/19` | `38.28.210.235/32` | Ручное разрешение `torrent` |
 
 ## AS399275 — Solid Systems LLC
 
@@ -12389,6 +13351,18 @@ SHA-256 файла IP.json: `1996629a372ecc2d2395f9c7b26ec333693179284a0af395128
 | Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
 | --- | --- | --- |
 | `131.153.55.0/24` | `131.153.52.0/22` | Нет наблюдений |
+
+## AS400848 — DHI TECHNICAL SERVICES LLC
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `140.235.236.0/23` | `140.235.237.23/32` | Ручное разрешение `torrent` |
+
+## AS402506 — Zenixcloud Inc
+
+| Анонс ASN | Подсети в IP.json | Домен (полученный IP) |
+| --- | --- | --- |
+| `154.201.74.0/23` | `154.201.75.73/32` | Ручное разрешение `torrent` |
 
 ## Подсети без совпадений в снимке BGP.tools
 
