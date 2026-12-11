@@ -323,6 +323,7 @@
         "domain:crm.dsleadsplus.ru",
         "domain:crm.elama-partner.ru",
         "domain:crm.greatresult.ru",
+        "domain:crm.karpitalization.ru",
         "domain:crm.lead-fixer.ru",
         "domain:crm.rostmarketingcentr.ru",
         "domain:crm.sigmatraffic.ru",
@@ -531,12 +532,17 @@
     {
       "ruleTag": "gazeta.ru",
       "domain": [
+        "domain:4--000022d46b1c1311d34a0001ef0fef03--r.stableid.online",
+        "domain:4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stableid.online",
+        "domain:cdn.dsp-rambler.ru",
         "domain:data.24smi.net",
         "domain:gazeta.ru",
         "domain:hlsvod.rambler.eaglecdn.com",
         "domain:img2.24smi.net",
+        "domain:profile.ad-tech.ru",
         "domain:rb.infox.ru",
-        "domain:static.eaglecdn.com"
+        "domain:static.eaglecdn.com",
+        "domain:sync.1dmp.io"
       ]
     },
     {
@@ -584,6 +590,7 @@
       "domain": [
         "domain:hh.ru",
         "domain:hhcdn.ru",
+        "domain:inv-nets.admixer.net",
         "domain:pixel.onaudience.com",
         "domain:us.ck-ie.com"
       ]
@@ -739,9 +746,9 @@
     {
       "ruleTag": "kp.ru",
       "domain": [
-        "domain:image.sendsay.ru",
         "domain:kp.ru",
         "domain:s02.api.yc.kpcdn.net",
+        "domain:sendsay.ru",
         "domain:smi2.net",
         "domain:ssp.24smi.net",
         "domain:stat.media"
@@ -768,6 +775,9 @@
     {
       "ruleTag": "lenta.ru",
       "domain": [
+        "domain:4--000022d46b1c1328898f0001cfcf8403--r.stableid.online",
+        "domain:4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stableid.online",
+        "domain:cdn-app.sberdevices.ru",
         "domain:lenta.ru",
         "domain:sentry-saas.rambler-co.ru"
       ]
@@ -1670,8 +1680,10 @@
       "ruleTag": "wink.ru",
       "domain": [
         "domain:cnt-lbrc-itv01.restream-media.net",
+        "domain:cnt-lbrc-itv02.restream-media.net",
         "domain:cnt-lbrc-itv04.restream-media.net",
         "domain:cnt-m7-itv01.restream-media.net",
+        "domain:cnt-m7-itv02.restream-media.net",
         "domain:cnt-m7-itv04.restream-media.net",
         "domain:cnt-odcv-itv02.restream-media.net",
         "domain:images.restream-media.net",
