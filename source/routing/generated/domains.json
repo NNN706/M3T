@@ -533,15 +533,10 @@
       "domain": [
         "domain:data.24smi.net",
         "domain:gazeta.ru",
+        "domain:hlsvod.rambler.eaglecdn.com",
         "domain:img2.24smi.net",
         "domain:rb.infox.ru",
-        "domain:static1.smi2.net",
-        "domain:static2.smi2.net",
-        "domain:static3.smi2.net",
-        "domain:static4.smi2.net",
-        "domain:static6.smi2.net",
-        "domain:static7.smi2.net",
-        "domain:static8.smi2.net"
+        "domain:static.eaglecdn.com"
       ]
     },
     {
@@ -747,9 +742,9 @@
         "domain:image.sendsay.ru",
         "domain:kp.ru",
         "domain:s02.api.yc.kpcdn.net",
+        "domain:smi2.net",
         "domain:ssp.24smi.net",
-        "domain:stat.media",
-        "domain:target.smi2.net"
+        "domain:stat.media"
       ]
     },
     {
@@ -1191,6 +1186,7 @@
       "domain": [
         "domain:adserver.gear-hub.ru",
         "domain:cdn.advertronic.io",
+        "domain:cdn.alfasense.net",
         "domain:cm.pxltag.com",
         "domain:cs.agency2.ru",
         "domain:dsp.yadro.network",
@@ -1253,11 +1249,13 @@
       "ruleTag": "rbc.ru",
       "domain": [
         "domain:api.mave.digital",
+        "domain:calltouch.weborama.io",
         "domain:cdn.mave.digital",
         "domain:core.smartcallback.ru",
         "domain:cstatic-ru-cv.weborama-tech.ru",
         "domain:ctx.weborama-tech.ru",
         "domain:ds-frontend.weborama-tech.ru",
+        "domain:dx-frontend.weborama-tech.ru",
         "domain:js.hostingradio.ru",
         "domain:meta.hostingradio.ru",
         "domain:monitor.mave.digital",
@@ -1266,6 +1264,7 @@
         "domain:rbc.ru",
         "domain:s.rbk.ru",
         "domain:s0.rbk.ru",
+        "domain:sync.ad-cdek.ru",
         "domain:wf-ru-frontend.weborama-tech.ru"
       ]
     },
@@ -1380,12 +1379,14 @@
         "domain:a.adlook.tech",
         "domain:adv.widdimo.com",
         "domain:asr.openssp.ru",
+        "domain:monet-ads.online",
         "domain:s.a-traffic.net",
         "domain:s.adlook.tv",
         "domain:santa-secret.ru",
         "domain:sdk.adlook.tech",
         "domain:sync.c",
-        "domain:viadata.store"
+        "domain:viadata.store",
+        "domain:widget.adplay.ru"
       ]
     },
     {
@@ -1669,8 +1670,10 @@
       "ruleTag": "wink.ru",
       "domain": [
         "domain:cnt-lbrc-itv01.restream-media.net",
+        "domain:cnt-lbrc-itv04.restream-media.net",
         "domain:cnt-m7-itv01.restream-media.net",
         "domain:cnt-m7-itv04.restream-media.net",
+        "domain:cnt-odcv-itv02.restream-media.net",
         "domain:images.restream-media.net",
         "domain:rum-jobs.ngenix.net",
         "domain:rum-static.ngenix.net",
