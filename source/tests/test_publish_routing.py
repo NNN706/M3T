@@ -19,7 +19,7 @@ with tempfile.TemporaryDirectory() as directory:
     git(repo,'config','user.name','Test');git(repo,'config','user.email','test@example.invalid')
     git(repo,'checkout','-b','test')
     for path in module.LISTS + module.INPUTS[:-1]:
-        target=repo/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text('# fixture: no manual domains\n' if path == 'source/routing/domains.txt' else 'initial\n')
+        target=repo/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text('# fixture: no manual domains\n' if path == 'source/routing/domains-manual.txt' else 'initial\n')
     git(repo,'add','.');git(repo,'commit','-m','Initial');git(repo,'push','origin','test')
     base=git(repo,'rev-parse','HEAD')
     subprocess.run(['git','clone','--branch','test',str(remote),str(other)],check=True,capture_output=True)
@@ -115,12 +115,12 @@ with tempfile.TemporaryDirectory() as directory:
     assert module.TEMPLATE in changed_files and 'source/routing/generated/domains.json' in changed_files
     assert module.publish(repo, payload, published, domains=domain_payload,
                           sources=sources_payload, build_routing=True) == published
-    manual_payload = tmp / 'ip.txt'
+    manual_payload = tmp / 'ip-manual.txt'
     manual_payload.write_text('#### Локальные подсети\n10.0.0.0/8\n\n#### Остальные подсети\n')
     with_manual = module.publish(repo, payload, published, domains=domain_payload,
                                  sources=sources_payload, build_routing=True, manual_ips=manual_payload)
     git(other, 'fetch', 'origin', 'test')
-    assert git(other, 'show', with_manual + ':source/routing/ip.txt') == manual_payload.read_text().strip()
+    assert git(other, 'show', with_manual + ':source/routing/ip-manual.txt') == manual_payload.read_text().strip()
     assert git(other, 'rev-parse', with_manual + '^') == published
 
     # Semantic compaction and cache publication are atomic; removing a manual
@@ -140,7 +140,9 @@ with tempfile.TemporaryDirectory() as directory:
     compacted=module.publish(repo,payload,base,domains=domain_payload,sources=sources_payload,build_routing=True)
     git(other,'fetch','origin','test')
     compact=json.loads(git(other,'show',compacted+':source/routing/generated/domains.json'))
-    assert compact=={'rules':[observed['rules'][1]]}
+    # After compact, finalize regroups by PSL; online.vtb.ru / yandex collapse away under
+    # template parents, leaving unrelated.example under its registrable tag.
+    assert compact=={'rules':[{'ruleTag':'unrelated','domain':['domain:unrelated.example']}]}
     state=json.loads(git(other,'show',compacted+':source/routing/state/sources.json'))
     assert state['domain_observations']==observed
     git(other,'reset','--hard',compacted)
@@ -150,12 +152,17 @@ with tempfile.TemporaryDirectory() as directory:
     restored=module.publish(repo,payload,git(other,'rev-parse','HEAD'),domains=domain_payload,
                             sources=sources_payload,build_routing=True)
     git(other,'fetch','origin','test')
-    assert json.loads(git(other,'show',restored+':source/routing/generated/domains.json'))==observed
+    restored_domains=json.loads(git(other,'show',restored+':source/routing/generated/domains.json'))
+    assert restored_domains=={'rules':[
+        {'ruleTag':'unrelated','domain':['domain:unrelated.example']},
+        {'ruleTag':'vtb.ru','domain':['domain:online.vtb.ru']},
+        {'ruleTag':'yandex','domain':['domain:mc.yandex.ru']},
+    ]}
 
     # Latest manual text can change during a scan; publication uses the newest
     # rules without repeating discovery or overwriting the edited list.
     git(other,'reset','--hard',restored)
-    manual_domains=other/'source/routing/domains.txt'
+    manual_domains=other/'source/routing/domains-manual.txt'
     manual_domains.write_text('#### main\nkeyword:yandex\ndomain:vtb.ru\n')
     git(other,'add','.');git(other,'commit','-m','Edit manual domains');git(other,'push')
     manual_result=module.publish(repo,payload,restored,domains=domain_payload,
@@ -163,8 +170,30 @@ with tempfile.TemporaryDirectory() as directory:
     git(other,'fetch','origin','test')
     compact=json.loads(git(other,'show',manual_result+':source/routing/generated/domains.json'))
     assert compact=={'rules':[
-        {'ruleTag':'main','domain':['domain:vtb.ru','keyword:yandex']},observed['rules'][1]]}
-    assert git(other,'show',manual_result+':source/routing/domains.txt')==manual_domains.read_text().strip()
+        {'ruleTag':'main','domain':['domain:vtb.ru','keyword:yandex']},
+        {'ruleTag':'unrelated','domain':['domain:unrelated.example']}]}
+    assert git(other,'show',manual_result+':source/routing/domains-manual.txt')==manual_domains.read_text().strip()
+
+    # Sibling collapse: avito → registrable when safe; vkuser eTLD+1 when ≥2 and no exclusions.
+    git(other,'reset','--hard',manual_result)
+    template.write_text('{"routing":{"rules":[]}}')
+    manual_domains.write_text('# fixture: no manual domains\n')
+    git(other,'add','.');git(other,'commit','-m','Clear template parents and manual domains');git(other,'push')
+    sibling_obs={'rules':[
+        {'ruleTag':'20.img.avito.st','domain':['domain:20.img.avito.st']},
+        {'ruleTag':'30.img.avito.st','domain':['domain:30.img.avito.st']},
+        {'ruleTag':'1l-s2s.mail.ru','domain':['domain:ok9-14.vkuser.net','domain:ok9-6.vkuser.net']},
+    ]}
+    domain_payload.write_text(json.dumps(sibling_obs))
+    sources_payload.write_text(json.dumps({'rules':[],'domain_observations':sibling_obs}))
+    sibling_pub=module.publish(repo,payload,git(other,'rev-parse','HEAD'),domains=domain_payload,
+                               sources=sources_payload,build_routing=True)
+    git(other,'fetch','origin','test')
+    sibling_domains=json.loads(git(other,'show',sibling_pub+':source/routing/generated/domains.json'))
+    assert sibling_domains=={'rules':[
+        {'ruleTag':'avito.st','domain':['domain:avito.st']},
+        {'ruleTag':'vkuser.net','domain':['domain:vkuser.net']},
+    ]}, sibling_domains
 
     try:module.publish(repo,payload,changed,branch='unsupported')
     except ValueError:pass

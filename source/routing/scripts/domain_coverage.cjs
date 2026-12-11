@@ -37,7 +37,7 @@ function minimize(rules, active = []) {
     .filter(row => row.group === group && kept.has(row)).map(row => row.value))].sort()}))
     .filter(rule => rule.domain.length).sort((a, b) => compare(a.ruleTag, b.ruleTag));
 }
-function readManual(text, label = 'domains.txt') {
+function readManual(text, label = 'domains-manual.txt') {
   const rules = [], tags = new Set();
   let current;
   for (const [index, raw] of text.split(/\r?\n/).entries()) {

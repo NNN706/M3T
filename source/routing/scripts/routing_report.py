@@ -10,7 +10,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-from asn_routes import asn_names, cached_export, table_prefixes
+from asn_routes import TABLE_MAX_AGE, asn_names, cached_export, table_prefixes
 
 
 def summarize(prefixes, snapshot):
@@ -154,7 +154,7 @@ def build_report(path, *, verbose_output=None, provenance=None, sources=None):
     if prefixes:
         # A range tests membership in constant space across all 32-bit ASN values.
         all_asns = range(1, 2**32)
-        snapshot = cached_export('table.jsonl', 7200, lambda path: table_prefixes(path, all_asns))
+        snapshot = cached_export('table.jsonl', TABLE_MAX_AGE, lambda path: table_prefixes(path, all_asns))
         rows = summarize(prefixes, snapshot)
     names = {}
     if rows:

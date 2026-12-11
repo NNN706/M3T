@@ -1,3 +1,4 @@
+# DNS/BGP-only seeds (no Chromium). Websites that need page discovery stay in sites.txt.
 ir-10.ozone.ru
 ir-15.ozone.ru
 ir-17.ozone.ru

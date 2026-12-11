@@ -214,7 +214,7 @@ with tempfile.TemporaryDirectory() as directory:
     assert json.loads(args.output.read_bytes())['rules'] == manual['rules'][1:]
     manual['rules'] = manual['rules'][1:]
     write_json(args.manual_rules, manual)
-    args.manual_ips = tmp / 'ip.txt'
+    args.manual_ips = tmp / 'ip-manual.txt'
     args.manual_ips.write_text('# Imported CIDRs\n11.0.2.0/25\n11.0.2.128/25 # sibling\n52.48.0.0/14\n')
     def run_manual_ips():
         with patch('update_routing.subprocess.run', side_effect=[
@@ -234,7 +234,7 @@ with tempfile.TemporaryDirectory() as directory:
     try:
         run_manual_ips()
     except ValueError as error:
-        assert 'ip.txt, строка 1' in str(error)
+        assert 'ip-manual.txt, строка 1' in str(error)
     else:
         raise AssertionError('Invalid manual CIDR accepted')
     assert args.output.read_bytes() == previous

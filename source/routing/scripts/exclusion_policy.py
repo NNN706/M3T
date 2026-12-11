@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 import socket
 
-from asn_routes import cached_export, table_prefixes
+from asn_routes import TABLE_MAX_AGE, cached_export, table_prefixes
 
 
 EXCLUDE_FILE = Path(__file__).resolve().parent.parent / 'exclude.txt'
@@ -46,7 +46,7 @@ class ExclusionPolicy:
         if not origins:
             return cls(set(), set())
         snapshot = (table.prefixes(origins) if table is not None else
-                    cached_export('table.jsonl', 7200, lambda path: table_prefixes(path, origins)))
+                    cached_export('table.jsonl', TABLE_MAX_AGE, lambda path: table_prefixes(path, origins)))
         return cls(origins, set().union(*snapshot.values()))
 
     def _overlaps(self, network):
