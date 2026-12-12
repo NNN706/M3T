@@ -79,6 +79,21 @@ test('Default profile maps direct to block and proxy to direct without touching 
   assert.equal(isDefaultProfile({name: 'Default'}), true);
   assert.equal(isDefaultProfile({name: 'default'}), false);
   assert.throws(() => mergeProfile({outbounds: [{tag: 'DIRECT', protocol: 'freedom'}], routing: {}}, source), /present: DIRECT\/freedom/);
+  const upper = mergeProfile({
+    dns: profile.dns,
+    routing: {domainStrategy: 'AsIs', rules: []},
+    outbounds: [{tag: 'DIRECT', protocol: 'freedom'}, {tag: 'BLOCK', protocol: 'blackhole'}],
+    inbounds: profile.inbounds,
+  }, {routing: {rules: [
+    {outboundTag: 'direct', domain: ['example.org']},
+    {outboundTag: 'proxy', ip: ['1.1.1.1/32']},
+    {outboundTag: 'block', ip: ['10.0.0.0/8']},
+  ]}});
+  assert.deepEqual(upper.routing.rules, [
+    {outboundTag: 'BLOCK', domain: ['example.org']},
+    {outboundTag: 'DIRECT', ip: ['1.1.1.1/32']},
+    {outboundTag: 'BLOCK', ip: ['10.0.0.0/8']},
+  ]);
 });
 
 test('jsonc source keeps uncommented routing rules only', () => {

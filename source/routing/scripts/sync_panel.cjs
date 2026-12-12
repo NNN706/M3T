@@ -48,7 +48,14 @@ function isAutoTemplate(template) {
 
 // Config profile Default is the node-side Xray config. Client direct traffic
 // is blocked there; client proxy traffic leaves through the profile's direct outbound.
+// The main panel's Default profile names those outbounds BLOCK and DIRECT.
 const PROFILE_OUTBOUND = {direct: 'block', proxy: 'direct'};
+
+function resolveProfileTag(tag, tags) {
+  if (typeof tag !== 'string' || tags.has(tag)) return tag;
+  const matches = [...tags].filter(existing => existing.toLowerCase() === tag.toLowerCase());
+  return matches.length === 1 ? matches[0] : tag;
+}
 
 function mapProfileRules(rules) {
   return rules.map(rule => {
@@ -63,9 +70,12 @@ function mapProfileRules(rules) {
 function mergeProfile(config, source) {
   if (!config || typeof config !== 'object' || Array.isArray(config)) throw Error('Invalid profile config');
   if (!Array.isArray(source.routing?.rules)) throw Error('Invalid source routing');
-  const rules = mapProfileRules(source.routing.rules);
   const outbounds = Array.isArray(config.outbounds) ? config.outbounds : [];
   const tags = new Set(outbounds.map(outbound => outbound?.tag).filter(Boolean));
+  const rules = mapProfileRules(source.routing.rules).map(rule => {
+    if (typeof rule.outboundTag === 'string') rule.outboundTag = resolveProfileTag(rule.outboundTag, tags);
+    return rule;
+  });
   const missing = [...new Set(rules.map(rule => rule.outboundTag).filter(tag => tag && !tags.has(tag)))];
   if (missing.length) {
     const present = outbounds.length
@@ -156,7 +166,7 @@ async function main() {
   }
   console.log(apply ? 'Panel sync completed' : 'Preview completed');
 }
-module.exports = {mergeTemplate, mergeProfile, mapProfileRules, isAutoTemplate, isDefaultProfile, resolveProxyTarget, PREFERRED_BALANCER_TAGS};
+module.exports = {mergeTemplate, mergeProfile, mapProfileRules, resolveProfileTag, isAutoTemplate, isDefaultProfile, resolveProxyTarget, PREFERRED_BALANCER_TAGS};
 if (require.main === module) main().catch(error => {
   console.error(error.message);
   process.exitCode = 1;
