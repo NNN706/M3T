@@ -201,6 +201,26 @@ with tempfile.TemporaryDirectory() as directory:
         {'ruleTag':'vkuser.net','domain':['domain:vkuser.net']},
     ]}, sibling_domains
 
+    # Excluded apex is not invented; a covering domain: drops the leftover full:.
+    git(other,'reset','--hard',sibling_pub)
+    excluded_obs={'rules':[
+        {'ruleTag':'forbes.ru','domain':['domain:cdn.forbes.ru','domain:waterfall.forbes.ru']},
+        {'ruleTag':'datahouse.ru','domain':['domain:code.jivo.ru','domain:telemetry.jivo.ru','full:jivo.ru']},
+    ]}
+    domain_payload.write_text(json.dumps(excluded_obs))
+    sources_payload.write_text(json.dumps({
+        'rules':[], 'domain_observations':excluded_obs,
+        'excluded_domains':['forbes.ru','www.forbes.ru','node-sb1-az3-24.jivo.ru'],
+    }))
+    excluded_pub=module.publish(repo,payload,git(other,'rev-parse','HEAD'),domains=domain_payload,
+                                sources=sources_payload,build_routing=True)
+    git(other,'fetch','origin','test')
+    excluded_domains=json.loads(git(other,'show',excluded_pub+':source/routing/generated/domains.json'))
+    assert excluded_domains=={'rules':[
+        {'ruleTag':'forbes.ru','domain':['domain:cdn.forbes.ru','domain:waterfall.forbes.ru']},
+        {'ruleTag':'jivo.ru','domain':['domain:jivo.ru']},
+    ]}, excluded_domains
+
     try:module.publish(repo,payload,changed,branch='unsupported')
     except ValueError:pass
     else:raise AssertionError('unsupported branch publication enabled')

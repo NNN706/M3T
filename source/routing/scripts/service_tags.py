@@ -103,8 +103,13 @@ def covers_host(matcher, host):
     return False
 
 
-def _collapse_parents(hosts):
-    """Parents with ≥2 observed children (exclusions ignored for invent)."""
+def _collapse_parents(hosts, excluded=()):
+    """Parents with ≥2 observed children. Excluded child hosts do not block invent.
+
+    A parent whose own hostname is excluded is not invented: publishing
+    domain:forbes.ru while forbes.ru is excluded would route that host.
+    """
+    blocked = {host.lower() for host in excluded}
     by_parent = defaultdict(set)
     for host in hosts:
         parent = sibling_parent(host)
@@ -114,18 +119,19 @@ def _collapse_parents(hosts):
         registrable = service_tag(host)
         if registrable != host and '.' in registrable:
             by_parent[registrable].add(host)
-    return {parent for parent, members in by_parent.items() if len(members) >= 2}, by_parent
+    return {parent for parent, members in by_parent.items()
+            if len(members) >= 2 and parent not in blocked}, by_parent
 
 
 def generalize_siblings(data, excluded=()):
     """Replace ≥2 sibling domain: hosts with one domain:parent matcher.
 
     Invents intermediate and registrable (eTLD+1) parents from the matchers
-    already present. `excluded` is ignored for invent/merge — ASN-excluded hosts
-    must already be absent from the input (filtered before collapse). Prefers the
+    already present. An excluded child does not block inventing a parent that
+    is not itself excluded. A parent hostname that is itself excluded is not
+    invented, so its remaining children stay as leaf matchers. Prefers the
     broadest parent so domain:mts.ru wins over domain:a.mts.ru when both qualify.
     """
-    del excluded  # Kept for call-site compatibility; invent ignores exclusions.
     hosts = []
     for rule in data['rules']:
         if set(rule) != {'ruleTag', 'domain'}:
@@ -133,7 +139,7 @@ def generalize_siblings(data, excluded=()):
         for value in rule['domain']:
             if isinstance(value, str) and value.startswith('domain:'):
                 hosts.append(value.split(':', 1)[1].lower())
-    parents, by_parent = _collapse_parents(hosts)
+    parents, by_parent = _collapse_parents(hosts, excluded)
     if not parents:
         return data
     # Prefer the broadest parent (eTLD+1 before intermediate).
@@ -164,7 +170,9 @@ def generalize_siblings(data, excluded=()):
 def respect_exclusions(data, excluded):
     """Narrow or drop matchers that would route ASN-excluded hostnames.
 
-    Used by compact-domains / pre-collapse filtering — not by finalize invent.
+    Used before collapse. After invent, ancestor narrowing is not repeated:
+    an invented domain:parent may cover an excluded child, and converting it
+    back to full:parent would uncover the non-excluded siblings.
     """
     blocked = set(excluded)
     rules = []
@@ -184,12 +192,87 @@ def respect_exclusions(data, excluded):
     return {**data, 'rules': rules}
 
 
-def finalize_domain_rules(data, excluded=()):
-    """Sibling/registrable collapse then PSL ruleTag grouping.
+def drop_excluded_host_matchers(data, excluded):
+    """Drop domain:/full: matchers whose own hostname is ASN-excluded.
 
-    Does not re-apply ASN exclusion narrowing to invented parents: excluded leaves
-    are filtered out before this runs; collapse may invent domain:parent even when
-    an excluded hostname would fall under that parent.
+    Invent can emit domain:forbes.ru from non-excluded children. That matcher
+    must not be published while forbes.ru itself is excluded.
     """
-    del excluded  # Call sites still pass excluded_domains; invent ignores it.
-    return group_rules(generalize_siblings(data), 'domain')
+    blocked = {host.lower() for host in excluded}
+    if not blocked:
+        return data
+    rules = []
+    for rule in data['rules']:
+        if set(rule) != {'ruleTag', 'domain'}:
+            raise ValueError('Exclusion drop requires ruleTag/domain fragments')
+        matchers = []
+        for value in rule['domain']:
+            if isinstance(value, str) and ':' in value:
+                kind, host = value.split(':', 1)
+                if kind in ('domain', 'full') and host.lower() in blocked:
+                    continue
+            matchers.append(value)
+        if matchers:
+            rules.append({'ruleTag': rule['ruleTag'], 'domain': sorted(set(matchers))})
+    return {**data, 'rules': rules}
+
+
+def _matcher_covers(broad, narrow):
+    """Conservative matcher containment, matching domain_coverage.cjs covers()."""
+    if not isinstance(broad, str) or not isinstance(narrow, str):
+        return False
+    if broad != broad.lower() or narrow != narrow.lower() or ':' not in broad or ':' not in narrow:
+        return False
+    broad_kind, broad_text = broad.split(':', 1)
+    narrow_kind, narrow_text = narrow.split(':', 1)
+    if not broad_text or not narrow_text:
+        return False
+    if broad_kind not in ('full', 'domain', 'keyword') or narrow_kind not in ('full', 'domain', 'keyword'):
+        return False
+    if broad_kind == 'keyword':
+        return broad_text in narrow_text
+    if narrow_kind == 'keyword':
+        return False
+    if broad_kind == 'full':
+        return narrow_kind == 'full' and broad_text == narrow_text
+    return narrow_text == broad_text or narrow_text.endswith('.' + broad_text)
+
+
+def minimize_domain_rules(data):
+    """Drop matchers already covered by a broader generated matcher.
+
+    After invent, domain:jivo.ru covers a leftover full:jivo.ru from pre-collapse
+    narrowing. Compact runs before invent, so this pass is what clears that full:.
+    """
+    rules = data['rules']
+    candidates = [(group, index, value)
+                  for group, rule in enumerate(rules)
+                  for index, value in enumerate(rule['domain'])]
+    candidates.sort(key=lambda row: (rules[row[0]]['ruleTag'], row[2], row[1]))
+    kept = set()
+    for i, current in enumerate(candidates):
+        group, index, value = current
+        if any(j != i and _matcher_covers(other[2], value)
+               and (not _matcher_covers(value, other[2]) or j < i)
+               for j, other in enumerate(candidates)):
+            continue
+        kept.add((group, index, value))
+    minimized = []
+    for group, rule in enumerate(rules):
+        domain = sorted({value for row_group, index, value in kept if row_group == group})
+        if domain:
+            minimized.append({'ruleTag': rule['ruleTag'], 'domain': domain})
+    minimized.sort(key=lambda rule: rule['ruleTag'])
+    return {**data, 'rules': minimized}
+
+
+def finalize_domain_rules(data, excluded=()):
+    """Sibling/registrable collapse, then drop excluded host matchers and dedup.
+
+    Collapse may invent domain:parent even when an excluded child falls under
+    that parent. It must not publish domain: or full: for a host that is itself
+    excluded. Publish then minimizes so a leftover full: covered by the invented
+    domain: parent is removed.
+    """
+    collapsed = group_rules(generalize_siblings(data, excluded), 'domain')
+    return drop_excluded_host_matchers(collapsed, excluded)
