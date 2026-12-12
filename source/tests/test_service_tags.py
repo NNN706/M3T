@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'routing/scripts'))
 from service_tags import (
     service_tag, group_rules, sibling_parent, generalize_siblings, finalize_domain_rules,
+    drop_excluded_host_matchers, minimize_domain_rules,
 )
 
 for host, expected in {
@@ -60,6 +61,22 @@ assert finalize_domain_rules(mts) == {'rules': [
 assert finalize_domain_rules(mts, excluded=['c.mts.ru']) == {'rules': [
     {'ruleTag': 'mts.ru', 'domain': ['domain:mts.ru']},
 ]}
+# The excluded host itself is not published as domain:parent; children stay.
+forbes = {'rules': [
+    {'ruleTag': 'forbes.ru', 'domain': ['domain:cdn.forbes.ru', 'domain:waterfall.forbes.ru']},
+]}
+assert finalize_domain_rules(forbes, excluded=['forbes.ru', 'www.forbes.ru']) == {'rules': [
+    {'ruleTag': 'forbes.ru', 'domain': ['domain:cdn.forbes.ru', 'domain:waterfall.forbes.ru']},
+]}
+assert drop_excluded_host_matchers(
+    {'rules': [{'ruleTag': 'forbes.ru', 'domain': ['domain:forbes.ru', 'domain:cdn.forbes.ru']}]},
+    ['forbes.ru'],
+) == {'rules': [{'ruleTag': 'forbes.ru', 'domain': ['domain:cdn.forbes.ru']}]}
+# Invented domain: covers a leftover exact full: from pre-collapse narrowing.
+assert minimize_domain_rules({'rules': [
+    {'ruleTag': 'datahouse.ru', 'domain': ['full:jivo.ru']},
+    {'ruleTag': 'jivo.ru', 'domain': ['domain:jivo.ru']},
+]}) == {'rules': [{'ruleTag': 'jivo.ru', 'domain': ['domain:jivo.ru']}]}
 
 vk = {'rules': [
     {'ruleTag': '1l-s2s.mail.ru', 'domain': [
@@ -71,4 +88,4 @@ assert finalize_domain_rules(vk) == {'rules': [
 ]}
 assert generalize_siblings(vk)['rules'][0]['domain'] == ['domain:vkuser.net']
 
-print('PASS service grouping, PSL suffixes, collapse invent ignores exclusions')
+print('PASS service grouping, PSL suffixes, collapse keeps excluded hosts unpublished')

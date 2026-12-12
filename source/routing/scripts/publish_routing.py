@@ -78,14 +78,18 @@ def publish_payloads(repo, base, payloads, inputs, message, *, build_routing=Fal
                     scripts = Path(__file__).resolve().parent
                     if str(scripts) not in sys.path:
                         sys.path.insert(0, str(scripts))
-                    from service_tags import finalize_domain_rules
+                    from service_tags import finalize_domain_rules, minimize_domain_rules
                     domains_path = worktree / 'source/routing/generated/domains.json'
                     sources_path = worktree / 'source/routing/state/sources.json'
                     excluded = []
                     if sources_path.is_file():
                         excluded = json.loads(sources_path.read_text()).get('excluded_domains') or []
-                    finalized = finalize_domain_rules(
-                        json.loads(domains_path.read_text()), excluded)
+                    # Compact narrows exclusions first; invent can restore a
+                    # domain: parent and leave the old full:. Finalize drops a
+                    # matcher whose host is itself excluded and removes full:
+                    # matchers that the invented parent already covers.
+                    finalized = minimize_domain_rules(finalize_domain_rules(
+                        json.loads(domains_path.read_text()), excluded))
                     domains_path.write_text(json.dumps(finalized, ensure_ascii=False, indent=2) + '\n')
                     subprocess.run([
                         'node', str(Path(__file__).with_name('build_routing.cjs')),
