@@ -14,6 +14,8 @@ test('queue preserves URL paths and mandatory profiles override duplicates',()=>
     {url:'https://example.com/',text:'Login',selector:'button'},
     {url:'https://tax.test/login',text:'Login',selector:'input'}]);
   assert.equal(result.length,3);assert.equal(result[0].required,true);assert.equal(result[2].url,'https://tax.test/login');
+  assert.deepEqual(targets('multiqr.ru multiqrpay.ru', [{url:'https://dzen.ru/',statusOnly:true}]).map(item=>item.url),
+    ['https://multiqr.ru/','https://multiqrpay.ru/','https://dzen.ru/']);
   assert.throws(()=>targets('example.com',[]));
   assert.equal(targets('', [{url:'https://dzen.ru/',statusOnly:true}])[0].required,true);
 });
