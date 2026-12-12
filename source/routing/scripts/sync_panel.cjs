@@ -64,9 +64,15 @@ function mergeProfile(config, source) {
   if (!config || typeof config !== 'object' || Array.isArray(config)) throw Error('Invalid profile config');
   if (!Array.isArray(source.routing?.rules)) throw Error('Invalid source routing');
   const rules = mapProfileRules(source.routing.rules);
-  const tags = new Set((config.outbounds || []).map(outbound => outbound?.tag).filter(Boolean));
+  const outbounds = Array.isArray(config.outbounds) ? config.outbounds : [];
+  const tags = new Set(outbounds.map(outbound => outbound?.tag).filter(Boolean));
   const missing = [...new Set(rules.map(rule => rule.outboundTag).filter(tag => tag && !tags.has(tag)))];
-  if (missing.length) throw Error('Default profile is missing outbounds: ' + missing.join(', '));
+  if (missing.length) {
+    const present = outbounds.length
+      ? outbounds.map(outbound => (outbound?.tag || '(untagged)') + '/' + (outbound?.protocol || '?')).join(', ')
+      : '(none)';
+    throw Error('Default profile is missing outbounds: ' + missing.join(', ') + '; present: ' + present);
+  }
   const result = structuredClone(config);
   result.routing = {...(result.routing || {}), rules};
   return result;
