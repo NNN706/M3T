@@ -58,6 +58,44 @@ test('errors with available balancer tags when proxy cannot be mapped', () => {
   assert.throws(() => mergeTemplate({dns: {}, routing: {}, outbounds: [{tag: 'direct'}]}, source), /balancers=\[\(none\)\]/);
 });
 
+test('Default profile maps direct to block and proxy to direct without touching DNS', () => {
+  const {mergeProfile, mapProfileRules, isDefaultProfile} = require('../../../routing/scripts/sync_panel.cjs');
+  const profile = {
+    dns: {servers: ['9.9.9.9']},
+    routing: {domainStrategy: 'AsIs', rules: [{outboundTag: 'block', ip: ['10.0.0.0/8']}]},
+    outbounds: [{tag: 'direct', protocol: 'freedom'}, {tag: 'block', protocol: 'blackhole'}],
+    inbounds: [{tag: 'in'}],
+  };
+  const result = mergeProfile(profile, source);
+  assert.deepEqual(result.dns, profile.dns);
+  assert.deepEqual(result.inbounds, profile.inbounds);
+  assert.equal(result.routing.domainStrategy, 'AsIs');
+  assert.deepEqual(result.routing.rules, [
+    {outboundTag: 'direct', domain: ['example.org']},
+    {outboundTag: 'block', ip: ['1.1.1.1/32']},
+  ]);
+  assert.deepEqual(mergeProfile(result, source), result);
+  assert.deepEqual(mapProfileRules([{outboundTag: 'block'}, {balancerTag: 'Balancer'}]), [{outboundTag: 'block'}, {balancerTag: 'Balancer'}]);
+  assert.equal(isDefaultProfile({name: 'Default'}), true);
+  assert.equal(isDefaultProfile({name: 'default'}), false);
+  assert.throws(() => mergeProfile({outbounds: [{tag: 'DIRECT'}], routing: {}}, source), /missing outbounds/);
+});
+
+test('jsonc source keeps uncommented routing rules only', () => {
+  const jsonc = require('jsonc-parser');
+  const parsed = jsonc.parse(`{
+    "routing": {"rules": [
+      {"outboundTag": "direct", "ip": ["1.1.1.1"]},
+      // {"outboundTag": "direct", "domain": ["domain:hidden.example"]}
+      {"outboundTag": "proxy", "ip": ["2.2.2.2"]}
+    ]}
+  }`);
+  assert.deepEqual(parsed.routing.rules, [
+    {outboundTag: 'direct', ip: ['1.1.1.1']},
+    {outboundTag: 'proxy', ip: ['2.2.2.2']},
+  ]);
+});
+
 test('only Auto-prefixed XRAY_JSON templates are eligible', () => {
   const {isAutoTemplate} = require('../../../routing/scripts/sync_panel.cjs');
   for (const name of ['AutoRU', 'AutoNL', 'AutoGame', 'autoFIN', 'AUTOUSA']) {

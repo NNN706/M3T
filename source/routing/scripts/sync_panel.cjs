@@ -46,6 +46,36 @@ function isAutoTemplate(template) {
     && /^auto/i.test(template.name);
 }
 
+// Config profile Default is the node-side Xray config. Client direct traffic
+// is blocked there; client proxy traffic leaves through the profile's direct outbound.
+const PROFILE_OUTBOUND = {direct: 'block', proxy: 'direct'};
+
+function mapProfileRules(rules) {
+  return rules.map(rule => {
+    const next = structuredClone(rule);
+    if (typeof next.outboundTag === 'string' && Object.hasOwn(PROFILE_OUTBOUND, next.outboundTag)) {
+      next.outboundTag = PROFILE_OUTBOUND[next.outboundTag];
+    }
+    return next;
+  });
+}
+
+function mergeProfile(config, source) {
+  if (!config || typeof config !== 'object' || Array.isArray(config)) throw Error('Invalid profile config');
+  if (!Array.isArray(source.routing?.rules)) throw Error('Invalid source routing');
+  const rules = mapProfileRules(source.routing.rules);
+  const tags = new Set((config.outbounds || []).map(outbound => outbound?.tag).filter(Boolean));
+  const missing = [...new Set(rules.map(rule => rule.outboundTag).filter(tag => tag && !tags.has(tag)))];
+  if (missing.length) throw Error('Default profile is missing outbounds: ' + missing.join(', '));
+  const result = structuredClone(config);
+  result.routing = {...(result.routing || {}), rules};
+  return result;
+}
+
+function isDefaultProfile(profile) {
+  return profile && profile.name === 'Default';
+}
+
 async function main() {
   const base = process.env.PANEL_URL;
   const token = process.env.PANEL_TOKEN;
@@ -59,7 +89,7 @@ async function main() {
   async function api(method, path, body) {
     let response;
     try {
-      response = await fetch(new URL('/api/subscription-templates' + path, origin), {
+      response = await fetch(new URL(path, origin), {
         method, redirect: 'error', signal: AbortSignal.timeout(30000),
         headers: {Authorization: 'Bearer ' + token, 'Content-Type': 'application/json'},
         ...(body ? {body: JSON.stringify(body)} : {}),
@@ -69,11 +99,11 @@ async function main() {
     try { return (await response.json()).response; }
     catch { throw Error('Panel returned invalid JSON'); }
   }
-  const listing = await api('GET', '');
+  const listing = await api('GET', '/api/subscription-templates');
   const plans = [];
   for (const item of listing.templates) {
     if (!isAutoTemplate(item)) continue;
-    const current = await api('GET', '/' + item.uuid);
+    const current = await api('GET', '/api/subscription-templates/' + item.uuid);
     if (!isAutoTemplate(current)) continue;
     let updated;
     try {
@@ -85,20 +115,42 @@ async function main() {
     if (!isDeepStrictEqual(updated, current.templateJson)) plans.push({current, updated});
   }
   console.log('JSON templates requiring update: ' + plans.length);
+  const profiles = await api('GET', '/api/config-profiles');
+  const matches = (profiles.configProfiles || []).filter(isDefaultProfile);
+  if (matches.length !== 1) throw Error('Expected exactly one config profile named Default, found ' + matches.length);
+  const profile = await api('GET', '/api/config-profiles/' + matches[0].uuid);
+  if (!isDefaultProfile(profile)) throw Error('Config profile is no longer named Default');
+  let profileUpdated;
+  try {
+    profileUpdated = mergeProfile(profile.config, source);
+  } catch (error) {
+    throw Error('Default: ' + error.message);
+  }
+  const profileChanged = !isDeepStrictEqual(profileUpdated, profile.config);
+  console.log('Config profile Default requires update: ' + (profileChanged ? 1 : 0));
   for (const {current, updated} of plans) {
     if (!apply) continue;
     // Refuse to overwrite edits made after preflight.
-    const latest = await api('GET', '/' + current.uuid);
+    const latest = await api('GET', '/api/subscription-templates/' + current.uuid);
     if (!isAutoTemplate(latest)) throw Error('Template no longer matches Auto prefix');
     if (!isDeepStrictEqual(latest.templateJson, current.templateJson)) throw Error('Template changed during preflight');
-    await api('PATCH', '', {uuid: current.uuid, templateJson: updated});
-    const saved = await api('GET', '/' + current.uuid);
+    await api('PATCH', '/api/subscription-templates', {uuid: current.uuid, templateJson: updated});
+    const saved = await api('GET', '/api/subscription-templates/' + current.uuid);
     if (!isDeepStrictEqual(saved.templateJson, updated)) throw Error('Template verification failed');
     console.log('Template updated and verified');
   }
+  if (apply && profileChanged) {
+    const latest = await api('GET', '/api/config-profiles/' + profile.uuid);
+    if (!isDefaultProfile(latest)) throw Error('Config profile is no longer named Default');
+    if (!isDeepStrictEqual(latest.config, profile.config)) throw Error('Config profile changed during preflight');
+    await api('PATCH', '/api/config-profiles', {uuid: profile.uuid, config: profileUpdated});
+    const saved = await api('GET', '/api/config-profiles/' + profile.uuid);
+    if (!isDeepStrictEqual(saved.config, profileUpdated)) throw Error('Config profile verification failed');
+    console.log('Config profile Default updated and verified');
+  }
   console.log(apply ? 'Panel sync completed' : 'Preview completed');
 }
-module.exports = {mergeTemplate, isAutoTemplate, resolveProxyTarget, PREFERRED_BALANCER_TAGS};
+module.exports = {mergeTemplate, mergeProfile, mapProfileRules, isAutoTemplate, isDefaultProfile, resolveProxyTarget, PREFERRED_BALANCER_TAGS};
 if (require.main === module) main().catch(error => {
   console.error(error.message);
   process.exitCode = 1;

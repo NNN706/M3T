@@ -11,7 +11,10 @@ function targets(sites, required) {
     u.hash = ''; return u.href;
   }
   for (const line of sites.split(/\r?\n/).map(s=>s.trim()).filter(s=>s && !s.startsWith('#'))) {
-    const url = normalize(line); queue.set(url,{url,required:false});
+    // sites.txt may list several hosts on one line; the scanner already splits them.
+    for (const value of line.split(/\s+/)) {
+      const url = normalize(value); queue.set(url,{url,required:false});
+    }
   }
   for (const profile of required) {
     if (profile.statusOnly !== true) {

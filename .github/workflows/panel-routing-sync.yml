@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       apply:
-        description: Apply DNS and routing rules to Auto-prefixed XRAY_JSON templates
+        description: Apply DNS and routing rules to Auto XRAY_JSON templates and the Default config profile
         type: boolean
         default: false
   workflow_call:
@@ -37,7 +37,7 @@ jobs:
           node-version: '22'
       - run: npm ci --ignore-scripts --no-audit --no-fund
         working-directory: source/tests/xray
-      - name: Sync DNS and routing rules
+      - name: Sync DNS and routing rules to templates and Default profile
         env:
           PANEL_URL: ${{ secrets.PANEL_URL }}
           PANEL_TOKEN: ${{ secrets.PANEL_TOKEN }}

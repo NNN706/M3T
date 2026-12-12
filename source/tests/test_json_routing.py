@@ -28,7 +28,14 @@ with tempfile.TemporaryDirectory() as directory:
     result=run(3);assert result.returncode==0,result.stderr
     ip_rules=json.loads(output.read_text())['rules'];assert ip_rules[0]['ip']==['192.0.2.0/24']
     assert legacy in ip_rules
-    assert 'domain:old.a.example' in json.loads(domain_file.read_text())['rules'][0]['domain']
+    partial_domains = json.loads(domain_file.read_text())
+    # Partial scans keep the previous host. Sibling collapse may replace the
+    # literal matcher with a covering domain: parent such as domain:a.example.
+    assert any(
+        value == 'domain:old.a.example'
+        or (value.startswith('domain:') and 'old.a.example'.endswith('.' + value.split(':', 1)[1]))
+        for rule in partial_domains['rules'] for value in rule['domain']
+    )
     assert all('domain' not in r for r in ip_rules)
     result=run(0);assert result.returncode==0,result.stderr
     assert legacy in json.loads(output.read_text())['rules']
