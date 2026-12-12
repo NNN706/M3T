@@ -1310,6 +1310,7 @@
           "62.181.53.0/24",
           "80.87.192.0/22",
           "82.146.40.0/21",
+          "93.183.64.0/22",
           "185.146.156.0/23",
           "193.169.128.0/24"
         ],
@@ -2695,9 +2696,30 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "admon.pro",
+      //   "domain": [
+      //     "domain:admon.pro"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "adplay.ru",
       //   "domain": [
       //     "domain:adplay.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "adriver.ru",
+      //   "domain": [
+      //     "domain:adriver.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "adsp.io",
+      //   "domain": [
+      //     "domain:adsp.io"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -2727,6 +2749,13 @@
       //   "domain": [
       //     "domain:afisha.ru",
       //     "domain:stat1.clickfraud.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "al-adtech.com",
+      //   "domain": [
+      //     "domain:al-adtech.com"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -2787,6 +2816,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "b2b-mems.ru",
+      //   "domain": [
+      //     "domain:b2b-mems.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "bazr.ru",
       //   "domain": [
       //     "domain:balam.paradocs.ru",
@@ -2802,6 +2838,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "beeline.ru",
+      //   "domain": [
+      //     "domain:beeline.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "beget.com",
       //   "domain": [
       //     "domain:beget.com",
@@ -2810,9 +2853,23 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "bidderstack.com",
+      //   "domain": [
+      //     "domain:bidderstack.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "bidsetech.ru",
       //   "domain": [
       //     "domain:ntusru.bidsetech.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "bigdata-it.ru",
+      //   "domain": [
+      //     "domain:bigdata-it.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -2869,6 +2926,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "bumlam.com",
+      //   "domain": [
+      //     "domain:bumlam.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "business-online.ru",
       //   "domain": [
       //     "domain:stcdn.business-online.ru"
@@ -2901,6 +2965,20 @@
       //   "ruleTag": "cdek.tech",
       //   "domain": [
       //     "domain:sentry-tech.cdek.tech"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "cdn-tinkoff.ru",
+      //   "domain": [
+      //     "domain:cdn-tinkoff.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "cdn-vk.ru",
+      //   "domain": [
+      //     "domain:cdn-vk.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -2944,25 +3022,21 @@
       //     "domain:adhigh.net",
       //     "domain:adiam.tech",
       //     "domain:adkernel.com",
-      //     "domain:adriver.ru",
-      //     "domain:adsp.io",
+      //     "domain:ads.betweendigital.com",
       //     "domain:adspend.space",
       //     "domain:adtec.ru",
       //     "domain:adx.com.ru",
       //     "domain:aidata.io",
-      //     "domain:al-adtech.com",
       //     "domain:allbdata.ru",
-      //     "domain:betweendigital.com",
       //     "domain:bidster.net",
-      //     "domain:bigdata-it.ru",
       //     "domain:board-traff.ru",
-      //     "domain:bumlam.com",
       //     "domain:buzzoola.com",
       //     "domain:cloud.ru",
       //     "domain:const.uno",
       //     "domain:criteo.com",
       //     "domain:crm.allclient.ru",
       //     "domain:crm.bdataitplus.ru",
+      //     "domain:crm.bigdata.com.ru",
       //     "domain:crm.bigtehshop.ru",
       //     "domain:crm.dsleadsplus.ru",
       //     "domain:crm.elama-partner.ru",
@@ -2974,14 +3048,11 @@
       //     "domain:crm.target-lead.ru",
       //     "domain:datadrivenpromotion.com",
       //     "domain:deepcall.ru",
-      //     "domain:digitaltarget.ru",
       //     "domain:direct-client.ru",
       //     "domain:dvgroup.com",
-      //     "domain:gnezdo.ru",
       //     "domain:gpm-ssp.ru",
       //     "domain:gpmdata.ru",
       //     "domain:hhkld.com",
-      //     "domain:hybrid.ai",
       //     "domain:info-it-data.ru",
       //     "domain:justagent.ru",
       //     "domain:kimberlite.io",
@@ -2992,9 +3063,7 @@
       //     "domain:lk.wr-tech.ru",
       //     "domain:megabdatait.ru",
       //     "domain:megabigteh.ru",
-      //     "domain:mindbox.ru",
       //     "domain:mobilebanner.ru",
-      //     "domain:moe.video",
       //     "domain:moviead55.ru",
       //     "domain:needcallbuy.ru",
       //     "domain:newbigtech.ru",
@@ -3002,13 +3071,10 @@
       //     "domain:ohmy.bid",
       //     "domain:opendsp.ru",
       //     "domain:openssp.net",
-      //     "domain:otm-r.com",
       //     "domain:prodmp.ru",
-      //     "domain:programmatica.com",
       //     "domain:punchmedia.ru",
       //     "domain:qoopler.ru",
       //     "domain:r3ka.ru",
-      //     "domain:rambler.ru",
       //     "domain:rutarget.ru",
       //     "domain:sape.ru",
       //     "domain:sbercloud.tech",
@@ -3019,17 +3085,14 @@
       //     "domain:smi2.ru",
       //     "domain:ssp-statistics.ntsistema.ru",
       //     "domain:sspnet.tech",
-      //     "domain:stbid.ru",
       //     "domain:suprion.ru",
       //     "domain:tds.bid",
       //     "domain:techbigdata.ru",
       //     "domain:top100.ru",
       //     "domain:uma.media",
-      //     "domain:ussp.io",
       //     "domain:utraff.com",
       //     "domain:uuidksinc.net",
       //     "domain:videohead.tech",
-      //     "domain:videonow.ru",
       //     "domain:viva-lead.ru",
       //     "domain:voxexchange.io",
       //     "domain:xdeep.space",
@@ -3055,7 +3118,6 @@
       //   "ruleTag": "contell.ru",
       //   "domain": [
       //     "domain:contell.ru",
-      //     "domain:me-talk.ru",
       //     "domain:verbox.ru"
       //   ],
       //   "outboundTag": "direct"
@@ -3075,9 +3137,7 @@
       //   "ruleTag": "ddos-guard.net",
       //   "domain": [
       //     "domain:ddos-guard.net",
-      //     "domain:mango-office.ru",
-      //     "domain:mng.tl",
-      //     "full:licdn.com"
+      //     "domain:mng.tl"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3107,6 +3167,13 @@
       //   "ruleTag": "devtek.ru",
       //   "domain": [
       //     "domain:pushv2.devtek.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "digitaltarget.ru",
+      //   "domain": [
+      //     "domain:digitaltarget.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3160,9 +3227,23 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "dzeninfra.ru",
+      //   "domain": [
+      //     "domain:dzeninfra.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "eaglecdn.com",
       //   "domain": [
       //     "domain:eaglecdn.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "facct.ru",
+      //   "domain": [
+      //     "domain:facct.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3183,7 +3264,8 @@
       // {
       //   "ruleTag": "forbes.ru",
       //   "domain": [
-      //     "domain:forbes.ru"
+      //     "domain:cdn.forbes.ru",
+      //     "domain:waterfall.forbes.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3206,9 +3288,23 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "getads.ru",
+      //   "domain": [
+      //     "domain:getads.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "gibdd-pay.ru",
       //   "domain": [
       //     "domain:gibdd-pay.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "gnezdo.ru",
+      //   "domain": [
+      //     "domain:gnezdo.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3231,8 +3327,6 @@
       //   "ruleTag": "gov.ru",
       //   "domain": [
       //     "domain:gov.ru",
-      //     "domain:nalog.ru",
-      //     "domain:sputnik.ru",
       //     "domain:vashkontrol.ru"
       //   ],
       //   "outboundTag": "direct"
@@ -3277,6 +3371,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "hybrid.ai",
+      //   "domain": [
+      //     "domain:hybrid.ai"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "iec.exchange",
       //   "domain": [
       //     "domain:iec.exchange"
@@ -3301,6 +3402,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "imgsmail.ru",
+      //   "domain": [
+      //     "domain:imgsmail.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "inappstory.ru",
       //   "domain": [
       //     "domain:inappstory.ru"
@@ -3311,13 +3419,6 @@
       //   "ruleTag": "ip-api.ru",
       //   "domain": [
       //     "domain:ip-api.ru"
-      //   ],
-      //   "outboundTag": "direct"
-      // },
-      // {
-      //   "ruleTag": "ipinfo.io",
-      //   "domain": [
-      //     "full:typekit.net"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3384,6 +3485,7 @@
       // {
       //   "ruleTag": "kassir.ru",
       //   "domain": [
+      //     "domain:flocktory.com",
       //     "domain:kassir.ru",
       //     "domain:player.areels.ru"
       //   ],
@@ -3402,6 +3504,7 @@
       //     "domain:mitdmp.whiteboxdigital.ru",
       //     "domain:rtb-eu-warsaw.intent.ai",
       //     "domain:sync.gonet-ads.com",
+      //     "domain:sync.sspexchange.bringads.com",
       //     "domain:t.adx.opera.com",
       //     "domain:t.rtbwave.com",
       //     "domain:tt.ttarget.ru"
@@ -3496,16 +3599,10 @@
       //   "domain": [
       //     "domain:corp.vkcdn.ru",
       //     "domain:dzen.ru",
-      //     "domain:dzeninfra.ru",
-      //     "domain:imgsmail.ru",
       //     "domain:kz.cloud.vk.kz",
       //     "domain:mail.ru",
-      //     "domain:mradx.net",
-      //     "domain:okcdn.ru",
       //     "domain:target.my.com",
-      //     "domain:userapi.com",
       //     "domain:vk.company",
-      //     "domain:vkuserphoto.ru",
       //     "domain:vkvideo.ru",
       //     "domain:yadro.ru"
       //   ],
@@ -3516,27 +3613,23 @@
       //   "domain": [
       //     "domain:f6.security",
       //     "domain:iitrust.ru",
-      //     "domain:majordomo.ru",
-      //     "domain:max.ru",
-      //     "domain:megafon.ru",
-      //     "domain:memstech.ru",
-      //     "domain:mvideo.ru",
-      //     "domain:mws.ru",
-      //     "domain:ok.ru",
-      //     "domain:ozon.ru",
-      //     "domain:raiffeisen.ru",
-      //     "domain:reg.ru",
-      //     "domain:rostics.ru",
-      //     "domain:ruvds.com",
-      //     "domain:smartape.ru",
-      //     "domain:tbank-online.com",
-      //     "domain:vk.ru",
-      //     "domain:vkusnoitochka.ru",
-      //     "domain:vkusvill.ru",
-      //     "domain:vtb.ru",
       //     "keyword:sberbank",
       //     "keyword:selectel",
       //     "keyword:timeweb"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "majordomo.ru",
+      //   "domain": [
+      //     "domain:majordomo.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "mango-office.ru",
+      //   "domain": [
+      //     "domain:mango-office.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3551,6 +3644,20 @@
       //   "ruleTag": "mave.digital",
       //   "domain": [
       //     "domain:mave.digital"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "max.ru",
+      //   "domain": [
+      //     "domain:max.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "me-talk.ru",
+      //   "domain": [
+      //     "domain:me-talk.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3571,6 +3678,7 @@
       // {
       //   "ruleTag": "megafon.ru",
       //   "domain": [
+      //     "domain:megafon.ru",
       //     "domain:popmechanic.ru"
       //   ],
       //   "outboundTag": "direct"
@@ -3578,7 +3686,7 @@
       // {
       //   "ruleTag": "memstech.ru",
       //   "domain": [
-      //     "domain:b2b-mems.ru"
+      //     "domain:memstech.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3586,6 +3694,20 @@
       //   "ruleTag": "metro.spb.ru",
       //   "domain": [
       //     "domain:metro.spb.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "mindbox.ru",
+      //   "domain": [
+      //     "domain:mindbox.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "moe.video",
+      //   "domain": [
+      //     "domain:moe.video"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3634,6 +3756,20 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "mradx.net",
+      //   "domain": [
+      //     "domain:mradx.net"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "mrgcdn.ru",
+      //   "domain": [
+      //     "domain:mrgcdn.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "mts.ru",
       //   "domain": [
       //     "domain:hicloud.com",
@@ -3665,29 +3801,32 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "mvideo.ru",
+      //   "domain": [
+      //     "domain:mvideo.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "mws.ru",
       //   "domain": [
       //     "domain:abdm.ru",
-      //     "domain:admon.pro",
       //     "domain:afp.ai",
-      //     "domain:beeline.ru",
-      //     "domain:bidderstack.com",
-      //     "domain:bidvol.com",
       //     "domain:digitalcaramel.com",
       //     "domain:dynotech.io",
-      //     "domain:getads.ru",
       //     "domain:getshop.tv",
       //     "domain:giftclick.ru",
       //     "domain:giraff.io",
       //     "domain:lotus-dsp.ru",
       //     "domain:match.qtarget.tech",
       //     "domain:melvad.com",
+      //     "domain:mws.ru",
       //     "domain:new-programmatic.com",
       //     "domain:nitrortb.ru",
       //     "domain:onetarget.ru",
       //     "domain:solta.io",
-      //     "domain:upravel.com",
-      //     "domain:weborama.fr"
+      //     "domain:ssp.bidvol.com",
+      //     "domain:upravel.com"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3709,6 +3848,13 @@
       //   "ruleTag": "mymts.ru",
       //   "domain": [
       //     "domain:mymts.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "nalog.ru",
+      //   "domain": [
+      //     "domain:nalog.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3743,7 +3889,14 @@
       // {
       //   "ruleTag": "ok.ru",
       //   "domain": [
-      //     "domain:cdn-vk.ru"
+      //     "domain:ok.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "okcdn.ru",
+      //   "domain": [
+      //     "domain:okcdn.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3788,6 +3941,20 @@
       //     "domain:af.otthyper.com",
       //     "domain:onetwotrip.com",
       //     "domain:sentry.twiket.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "otm-r.com",
+      //   "domain": [
+      //     "domain:otm-r.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "ozon.ru",
+      //   "domain": [
+      //     "domain:ozon.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3910,6 +4077,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "programmatica.com",
+      //   "domain": [
+      //     "domain:programmatica.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "radar-map.ru",
       //   "domain": [
       //     "domain:cdn.adfinity.pro",
@@ -3920,7 +4094,14 @@
       // {
       //   "ruleTag": "raiffeisen.ru",
       //   "domain": [
-      //     "domain:facct.ru"
+      //     "domain:raiffeisen.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "rambler.ru",
+      //   "domain": [
+      //     "domain:rambler.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -3944,8 +4125,7 @@
       // {
       //   "ruleTag": "reg.ru",
       //   "domain": [
-      //     "domain:flocktory.com",
-      //     "domain:wavesend.ru"
+      //     "domain:reg.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4000,6 +4180,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "rostics.ru",
+      //   "domain": [
+      //     "domain:rostics.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "rt.ru",
       //   "domain": [
       //     "domain:rt.ru"
@@ -4047,6 +4234,7 @@
       // {
       //   "ruleTag": "ruvds.com",
       //   "domain": [
+      //     "domain:ruvds.com",
       //     "domain:static.site-chat.me"
       //   ],
       //   "outboundTag": "direct"
@@ -4130,6 +4318,20 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "skcrtxr.com",
+      //   "domain": [
+      //     "domain:skcrtxr.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "smartape.ru",
+      //   "domain": [
+      //     "domain:smartape.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "smartcallback.ru",
       //   "domain": [
       //     "domain:smartcallback.ru"
@@ -4159,6 +4361,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "sputnik.ru",
+      //   "domain": [
+      //     "domain:sputnik.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "stableid.online",
       //   "domain": [
       //     "domain:stableid.online"
@@ -4169,6 +4378,13 @@
       //   "ruleTag": "starline.ru",
       //   "domain": [
       //     "domain:starline.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "stbid.ru",
+      //   "domain": [
+      //     "domain:stbid.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4215,6 +4431,27 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "t-static-online.com",
+      //   "domain": [
+      //     "domain:t-static-online.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "t-static.ru",
+      //   "domain": [
+      //     "domain:t-static.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "targetads.io",
+      //   "domain": [
+      //     "domain:targetads.io"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "tatar.ru",
       //   "domain": [
       //     "domain:ms-edu.tatar.ru"
@@ -4232,14 +4469,8 @@
       //   "ruleTag": "tbank-online.com",
       //   "domain": [
       //     "domain:2w.ru",
-      //     "domain:cdn-tinkoff.ru",
-      //     "domain:skcrtxr.com",
       //     "domain:statad.ru",
-      //     "domain:t-static-online.com",
-      //     "domain:t-static.ru",
-      //     "domain:targetads.io",
-      //     "domain:tbank.ru",
-      //     "domain:tinkoff.ru"
+      //     "domain:tbank-online.com"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4247,6 +4478,13 @@
       //   "ruleTag": "tbank.global",
       //   "domain": [
       //     "domain:tbank.global"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "tbank.ru",
+      //   "domain": [
+      //     "domain:tbank.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4289,6 +4527,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "tinkoff.ru",
+      //   "domain": [
+      //     "domain:tinkoff.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "tinkoffjournal.ru",
       //   "domain": [
       //     "domain:tinkoffjournal.ru"
@@ -4324,6 +4569,20 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "userapi.com",
+      //   "domain": [
+      //     "domain:userapi.com"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "ussp.io",
+      //   "domain": [
+      //     "domain:ussp.io"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "uxfeedback.ru",
       //   "domain": [
       //     "domain:uxfeedback.ru"
@@ -4345,6 +4604,13 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "videonow.ru",
+      //   "domain": [
+      //     "domain:videonow.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "vk-analytics.ru",
       //   "domain": [
       //     "domain:tracker-api.vk-analytics.ru"
@@ -4352,15 +4618,26 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "vk-portal.net",
+      //   "domain": [
+      //     "domain:vk-portal.net"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "vk.com",
       //   "domain": [
       //     "domain:apptracer.ru",
-      //     "domain:mrgcdn.ru",
       //     "domain:tns-counter.ru",
-      //     "domain:vk-portal.net",
-      //     "domain:vk.team",
-      //     "domain:vkcloud-static.ru",
+      //     "domain:vk.ru",
       //     "domain:vktech-static.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "vk.team",
+      //   "domain": [
+      //     "domain:vk.team"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4368,6 +4645,13 @@
       //   "ruleTag": "vkcloud-static.kz",
       //   "domain": [
       //     "domain:vkcloud-static.kz"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "vkcloud-static.ru",
+      //   "domain": [
+      //     "domain:vkcloud-static.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4386,9 +4670,24 @@
       //   "outboundTag": "direct"
       // },
       // {
+      //   "ruleTag": "vkuserphoto.ru",
+      //   "domain": [
+      //     "domain:vkuserphoto.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
       //   "ruleTag": "vkusnoitochka.ru",
       //   "domain": [
-      //     "domain:qsrapp.ru"
+      //     "domain:qsrapp.ru",
+      //     "domain:vkusnoitochka.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "vkusvill.ru",
+      //   "domain": [
+      //     "domain:vkusvill.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4396,6 +4695,20 @@
       //   "ruleTag": "vsem-edu-oblako.ru",
       //   "domain": [
       //     "domain:image.vsem-edu-oblako.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "vtb.ru",
+      //   "domain": [
+      //     "domain:vtb.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "wavesend.ru",
+      //   "domain": [
+      //     "domain:wavesend.ru"
       //   ],
       //   "outboundTag": "direct"
       // },
@@ -4417,6 +4730,13 @@
       //   "ruleTag": "weborama-tech.ru",
       //   "domain": [
       //     "domain:weborama-tech.ru"
+      //   ],
+      //   "outboundTag": "direct"
+      // },
+      // {
+      //   "ruleTag": "weborama.fr",
+      //   "domain": [
+      //     "domain:weborama.fr"
       //   ],
       //   "outboundTag": "direct"
       // },
