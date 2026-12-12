@@ -193,13 +193,28 @@ jobs:
   panel-sync:
     needs: update
     if: github.ref == 'refs/heads/main' && needs.update.result == 'success'
-    uses: ./.github/workflows/panel-routing-sync.yml
-    with:
-      checkout_ref: ${{ needs.update.outputs.checkout_ref }}
-      apply: true
-    secrets:
-      PANEL_URL: ${{ secrets.PANEL_URL }}
-      PANEL_TOKEN: ${{ secrets.PANEL_TOKEN }}
+    runs-on: [self-hosted, Linux, X64]
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          ref: ${{ needs.update.outputs.checkout_ref }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: source/tests/xray
+      - name: Sync DNS and routing rules to templates and Default profile
+        env:
+          PANEL_URL: ${{ secrets.PANEL_URL }}
+          PANEL_TOKEN: ${{ secrets.PANEL_TOKEN }}
+          APPLY: true
+        run: |
+          args=()
+          if [ "$APPLY" = true ]; then args+=(--apply); fi
+          node source/routing/scripts/sync_panel.cjs 'Templates/Routing-(RU-Direct)/routing-ru.json' "${args[@]}"
 
   routing-report:
     needs: [update, curl-diagnostic]
