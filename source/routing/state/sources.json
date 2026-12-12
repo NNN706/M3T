@@ -2620,6 +2620,12 @@
       ]
     },
     {
+      "ruleTag": "duma.gov.ru",
+      "ip": [
+        "95.173.128.0/21"
+      ]
+    },
+    {
       "ruleTag": "dzen.ru",
       "ip": [
         "5.101.40.0/22",
@@ -3550,6 +3556,12 @@
       ]
     },
     {
+      "ruleTag": "ivi.ru",
+      "ip": [
+        "80.67.43.0/24"
+      ]
+    },
+    {
       "ruleTag": "izbirkom.ru",
       "ip": [
         "5.136.0.0/13"
@@ -3823,7 +3835,6 @@
         "62.122.168.0/21",
         "77.105.176.0/20",
         "79.137.128.0/18",
-        "80.67.43.0/24",
         "80.247.32.0/20",
         "81.29.140.0/24",
         "81.177.122.0/24",
@@ -6246,14 +6257,17 @@
         "85.208.208.0/24",
         "87.240.128.0/18",
         "87.250.224.0/19",
+        "91.226.221.0/24",
         "91.245.225.0/24",
         "93.158.128.0/18",
         "93.186.224.0/21",
         "109.94.208.0/24",
         "141.8.128.0/18",
+        "148.230.70.0/23",
         "170.168.15.0/24",
         "170.168.102.0/24",
         "185.71.66.0/24",
+        "185.245.105.0/24",
         "186.2.163.0/24",
         "193.124.9.0/24",
         "193.124.45.0/24",
@@ -8493,7 +8507,7 @@
         "37.220.162.0/23",
         "46.235.184.0/23",
         "46.235.186.0/24",
-        "46.235.188.0/23",
+        "46.235.188.0/22",
         "77.88.0.0/18",
         "78.41.110.0/23",
         "87.226.128.0/17",
@@ -8507,9 +8521,11 @@
         "138.16.240.0/20",
         "141.8.128.0/18",
         "168.113.128.0/20",
+        "185.17.168.0/24",
         "194.226.130.0/24",
         "195.208.65.0/24",
         "195.209.66.0/24",
+        "195.209.71.0/24",
         "195.209.73.0/24",
         "195.209.74.0/24",
         "195.209.80.0/22",
@@ -8781,12 +8797,15 @@
         "37.18.24.0/24",
         "37.27.121.0/24",
         "37.48.248.0/21",
+        "37.220.161.0/24",
+        "37.220.162.0/23",
         "40.160.0.0/17",
         "45.138.160.0/22",
         "45.139.24.0/22",
         "45.152.112.0/23",
         "46.235.184.0/23",
         "46.235.188.0/22",
+        "51.250.0.0/17",
         "62.109.24.0/21",
         "62.181.53.0/24",
         "77.88.0.0/18",
@@ -8868,7 +8887,7 @@
         "194.226.130.0/24",
         "195.208.65.0/24",
         "195.209.67.0/24",
-        "195.209.80.0/23",
+        "195.209.80.0/22",
         "195.209.87.0/24",
         "195.209.88.0/23",
         "195.209.90.0/24",
@@ -8877,6 +8896,7 @@
         "203.195.121.0/24",
         "212.41.10.0/23",
         "212.193.152.0/23",
+        "212.193.155.0/24",
         "213.159.214.0/23",
         "213.180.192.0/19",
         "217.66.144.0/22",
@@ -9011,7 +9031,6 @@
         "62.122.168.0/21",
         "77.105.176.0/20",
         "79.137.128.0/18",
-        "80.67.43.0/24",
         "80.247.32.0/20",
         "81.29.140.0/24",
         "81.177.122.0/24",
@@ -9622,6 +9641,8 @@
         "ruleTag": "2ip.io",
         "domain": [
           "domain:1725399401795851935866.cm.a.mts.ru",
+          "domain:8238572781797046927557.cm.a.mts.ru",
+          "domain:be2127e6-3d3c-4f60-8464-c3f8178c8fa2.dsp.mts.ru",
           "domain:favicon.yandex.net",
           "domain:get-v6.2ip.io",
           "domain:luxcdn.com",
@@ -10868,9 +10889,16 @@
         ]
       },
       {
+        "ruleTag": "duma.gov.ru",
+        "domain": [
+          "domain:duma.gov.ru"
+        ]
+      },
+      {
         "ruleTag": "dzen.ru",
         "domain": [
           "domain:531111.ms.dzen.ru",
+          "domain:541111.ms.dzen.ru",
           "domain:adv.mail.ru",
           "domain:cdn-probe-jobs.mrgcdn.ru",
           "domain:csp.yandex.net",
@@ -11226,8 +11254,12 @@
         "domain": [
           "domain:4--000022d46b1c1311d34a0001ef0fef03--r.stableid.online",
           "domain:4--000022d46b1c1311d34a0001ef0fef03--r.stbid.ru",
+          "domain:4--000022d46b1cc29c89e7000163df6803--r.stableid.online",
+          "domain:4--000022d46b1cc29c89e7000163df6803--r.stbid.ru",
           "domain:4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stableid.online",
           "domain:4--96a7fda2-e742-4168-8ad9-675cb7b2f4c3--a.stbid.ru",
+          "domain:4--d49505a2-27ae-42b6-8d8c-86529adccc57--a.stableid.online",
+          "domain:4--d49505a2-27ae-42b6-8d8c-86529adccc57--a.stbid.ru",
           "domain:api.vp.rambler.ru",
           "domain:cdn-s01.rambler.ru",
           "domain:cdn.dsp-rambler.ru",
@@ -11567,6 +11599,12 @@
         ]
       },
       {
+        "ruleTag": "ivi.ru",
+        "domain": [
+          "domain:ivi.ru"
+        ]
+      },
+      {
         "ruleTag": "izbirkom.ru",
         "domain": [
           "domain:izbirkom.ru"
@@ -11581,6 +11619,7 @@
       {
         "ruleTag": "kinopoisk.ru",
         "domain": [
+          "domain:01eb0454-1a23-4036-87b2-eb0281b985a3.dsp.mts.ru",
           "domain:2032b09d-ce85-41f9-85b6-0836dd47f23f.dsp.mts.ru",
           "domain:2992728161796542165556.cm.a.mts.ru",
           "domain:2aa28331-205f-4239-9b94-e6432a37e6c6.dsp.mts.ru",
@@ -11592,6 +11631,7 @@
           "domain:5600074341796040187818.cm.a.mts.ru",
           "domain:5638362281795117561408.cm.a.mts.ru",
           "domain:5720191231796815052304.cm.a.mts.ru",
+          "domain:6531073911797047269957.cm.a.mts.ru",
           "domain:6a1f9ef7-0cda-4c9d-9d57-d6a415a6bd6a.dsp.mts.ru",
           "domain:7354481561795268225073.cm.a.mts.ru",
           "domain:7461648931796247212730.cm.a.mts.ru",
@@ -11683,7 +11723,8 @@
           "domain:static5.smi2.net",
           "domain:target.smi2.net",
           "domain:www.kp.ru",
-          "domain:www.spb.kp.ru"
+          "domain:www.spb.kp.ru",
+          "domain:zmi2.com"
         ]
       },
       {
@@ -11747,6 +11788,10 @@
         "domain": [
           "domain:4--000022d46b1c1328898f0001cfcf8403--r.stableid.online",
           "domain:4--000022d46b1c1328898f0001cfcf8403--r.stbid.ru",
+          "domain:4--000022d46b1cc3de6f170001177b1003--r.stableid.online",
+          "domain:4--000022d46b1cc3de6f170001177b1003--r.stbid.ru",
+          "domain:4--6481936b-fd10-4a25-9b81-189197f3e159--a.stableid.online",
+          "domain:4--6481936b-fd10-4a25-9b81-189197f3e159--a.stbid.ru",
           "domain:4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stableid.online",
           "domain:4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru",
           "domain:cdn-app.sberdevices.ru",
@@ -12385,6 +12430,7 @@
         "ruleTag": "mts.ru",
         "domain": [
           "domain:2913089581796948189047.cm.a.mts.ru",
+          "domain:3356028571797047269654.cm.a.mts.ru",
           "domain:8330596381797002059675.cm.a.mts.ru",
           "domain:8564347261796868967521.cm.a.mts.ru",
           "domain:9344781931796913260418.cm.a.mts.ru"
@@ -12446,6 +12492,7 @@
           "domain:4129606181794437662354.cm.a.mts.ru",
           "domain:4135084311794335388817.cm.a.mts.ru",
           "domain:4211347531794420125527.cm.a.mts.ru",
+          "domain:4491696681797047286346.cm.a.mts.ru",
           "domain:4494485441795851974568.cm.a.mts.ru",
           "domain:4636494031794306066312.cm.a.mts.ru",
           "domain:4876386651794402572427.cm.a.mts.ru",
@@ -12629,6 +12676,7 @@
         "ruleTag": "ok.ru",
         "domain": [
           "domain:732231.ms.ok.ru",
+          "domain:742231.ms.ok.ru",
           "domain:ad.mail.ru",
           "domain:amc.yandex.ru",
           "domain:counter.yadro.ru",
@@ -13303,6 +13351,12 @@
         ]
       },
       {
+        "ruleTag": "rtbcdn.ru",
+        "domain": [
+          "full:rtbcdn.ru"
+        ]
+      },
+      {
         "ruleTag": "ru-msk-2.store.cloud.mts.ru",
         "domain": [
           "domain:ru-msk-2.store.cloud.mts.ru"
@@ -13365,6 +13419,7 @@
           "domain:smartcom-ping-test.ruvds.com",
           "domain:smarts-ping-test.ruvds.com",
           "domain:static.me-talk.ru",
+          "domain:static.site-chat.me",
           "domain:swiss-ping-test.ruvds.com",
           "domain:telemax-ping-test.ruvds.com",
           "domain:ufanet-ping-test.ruvds.com",
@@ -14097,6 +14152,7 @@
           "domain:7621231031794402596495.cm.a.mts.ru",
           "domain:7706680171795115028004.cm.a.mts.ru",
           "domain:7951764621795851997367.cm.a.mts.ru",
+          "domain:8009857201797048251480.cm.a.mts.ru",
           "domain:8165519101796948419826.cm.a.mts.ru",
           "domain:8523211921796844554765.cm.a.mts.ru",
           "domain:8992254961794390097914.cm.a.mts.ru",
@@ -14269,6 +14325,7 @@
           "domain:rmetrics.ru",
           "domain:segmentation.tutu.ru",
           "domain:selections.tutu.ru",
+          "domain:sentry.tutu.ru",
           "domain:suggester-avia.tutu.ru",
           "domain:tutu.ru",
           "domain:ux.tutu.ru",
@@ -14568,22 +14625,30 @@
         "domain": [
           "domain:a-136835-1-594-0nm12d-000.pms.mail.ru",
           "domain:a-147411-2-592-0nm12d-000.pms.mail.ru",
+          "domain:a-147544-2-592-0nm12d-000.pms.mail.ru",
           "domain:a-147555-42-598-0nm12d-000.pms.mail.ru",
           "domain:a-161208-10-599-0nm12d-000.pms.mail.ru",
           "domain:a-212293-9-62-0nm12d-000.pms.mail.ru",
+          "domain:a-212384-9-150-0nm12d-000.pms.mail.ru",
+          "domain:a-3957864-4-62-0nm12d-000.pms.mail.ru",
           "domain:a-3957874-4-62-0nm12d-000.pms.mail.ru",
           "domain:a-3957877-4-150-0nm12d-000.pms.mail.ru",
           "domain:a-605906-5-595-0nm12d-000.pms.mail.ru",
+          "domain:a-606195-5-595-0nm12d-000.pms.mail.ru",
           "domain:a-62012-56-600-0nm12d-000.pms.mail.ru",
           "domain:a-62015-56-600-0nm12d-000.pms.mail.ru",
           "domain:a-69241447-51-138-0nm12d-000.pms.mail.ru",
           "domain:a-69241476-51-585-0nm12d-000.pms.mail.ru",
           "domain:a-69241490-51-585-0nm12d-000.pms.mail.ru",
+          "domain:a-69241914-51-585-0nm12d-000.pms.mail.ru",
           "domain:a-69242007-51-585-0nm12d-000.pms.mail.ru",
           "domain:a-69655071-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-69655369-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-69655373-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-72995203-8-525-0nm12d-000.pms.mail.ru",
+          "domain:a-72996112-8-587-0nm12d-000.pms.mail.ru",
+          "domain:a-72996170-8-48-0nm12d-000.pms.mail.ru",
+          "domain:a-72996176-8-48-0nm12d-000.pms.mail.ru",
           "domain:a-73397792-6-575-0nm12d-000.pms.mail.ru",
           "domain:a-73406973-6-77-0nm12d-000.pms.mail.ru",
           "domain:a-73407400-6-575-0nm12d-000.pms.mail.ru",
@@ -14592,10 +14657,17 @@
           "domain:a-73435106-7-588-0nm12d-000.pms.mail.ru",
           "domain:a-73439995-6-575-0nm12d-000.pms.mail.ru",
           "domain:a-73440451-6-575-0nm12d-000.pms.mail.ru",
+          "domain:a-73441487-7-588-0nm12d-000.pms.mail.ru",
           "domain:a-73441833-6-77-0nm12d-000.pms.mail.ru",
           "domain:a-73442244-6-575-0nm12d-000.pms.mail.ru",
           "domain:a-73442750-6-575-0nm12d-000.pms.mail.ru",
           "domain:a-73442801-6-77-0nm12d-000.pms.mail.ru",
+          "domain:a-73444721-6-1-0nm12d-000.pms.mail.ru",
+          "domain:a-73446204-6-77-0nm12d-000.pms.mail.ru",
+          "domain:a-73447015-6-575-0nm12d-000.pms.mail.ru",
+          "domain:a-73447050-6-77-0nm12d-000.pms.mail.ru",
+          "domain:a-73447053-6-575-0nm12d-000.pms.mail.ru",
+          "domain:a-73447079-6-575-0nm12d-000.pms.mail.ru",
           "domain:sun9-52.vkuserphoto.ru",
           "domain:vd350.okcdn.ru",
           "domain:vd526.okcdn.ru",
@@ -14655,9 +14727,12 @@
           "domain:a3285273130-s73767.cdn.ngenix.net",
           "domain:a3285278385-s73767.cdn.ngenix.net",
           "domain:a3569455134-s73767.cdn.ngenix.net",
+          "domain:a787201723-s73767.cdn.ngenix.net",
+          "domain:b23a91c3-4ee6-4254-9370-2d8e01a53f6c.rum-reflector.ngenix.net",
           "domain:cdn.targetads.io",
           "domain:cnt-lbrc-itv01.restream-media.net",
           "domain:cnt-lbrc-itv02.restream-media.net",
+          "domain:cnt-lbrc-itv03.restream-media.net",
           "domain:cnt-lbrc-itv04.restream-media.net",
           "domain:cnt-m7-itv01.restream-media.net",
           "domain:cnt-m7-itv02.restream-media.net",
@@ -14852,11 +14927,13 @@
           "domain:b1aa7494-f4f8-11f1-86e0-002590c0647c.n3.sync.bumlam.com",
           "domain:b54a8bc4-896c-4ccf-b409-030983d31502.dsp.mts.ru",
           "domain:cdn-c.skcrtxr.com",
+          "domain:cdn-roxot-seller.skcrtxr.com",
           "domain:cdn.skcrtxr.com",
           "domain:cm.pxltag.com",
           "domain:cs.agency2.ru",
           "domain:csync.skcrtxr.com",
           "domain:dc.xoalt.com",
+          "domain:ds.serving-sys.ru",
           "domain:dsp.yadro.network",
           "domain:e2699aa6-f43f-11f1-8c81-002590c82436.n2.sync.bumlam.com",
           "domain:e2699aa6-f43f-11f1-8c81-002590c82436.n4.sync.bumlam.com",
@@ -14864,12 +14941,14 @@
           "domain:f2221a2f-d83e-423f-968b-581594337d6c.dsp.mts.ru",
           "domain:fcgi4.gnezdo.ru",
           "domain:geoip.xoalt.com",
+          "domain:grid.skcrtxr.com",
           "domain:hb-bidder.skcrtxr.com",
           "domain:hb.bumlam.com",
           "domain:pb.adriver.ru",
           "domain:pix.bumlam.com",
           "domain:pp.userapi.com",
           "domain:r00.yaplakal.ru",
+          "domain:rst.skcrtxr.com",
           "domain:rtb.adbustr.com",
           "domain:rtb.alfasense.com",
           "domain:s01.yapfiles.ru",
@@ -14908,7 +14987,8 @@
           "domain:www.yapfiles.ru",
           "domain:www.yaplakal.com",
           "domain:yapfiles.ru",
-          "domain:yaplakal.com"
+          "domain:yaplakal.com",
+          "domain:zmi2.com"
         ]
       },
       {
@@ -14989,6 +15069,7 @@
     "pw.music.r.vk.com",
     "rebus-dg.rustore.ru",
     "rtb-eu-warsaw.intent.ai",
+    "rtbcdn.ru",
     "sberpay.ru",
     "sentry-edu.mos.ru",
     "sentry-tech.cdek.tech",
@@ -15254,6 +15335,7 @@
     "analytics-ipv6.tiktokw.us",
     "analytics.google.com",
     "analytics.tiktok.com",
+    "api-eu.carrotquest.io",
     "api.hcaptcha.com",
     "api.iconify.design",
     "api.messenger.yandexcom.net",
@@ -15322,6 +15404,7 @@
     "m.stripe.network",
     "match.360yield.com",
     "my.g2.com",
+    "netdna.bootstrapcdn.com",
     "newassets.hcaptcha.com",
     "node-sb1-az1-23.jivosite.com",
     "node-sb1-az1-26.jivosite.com",
