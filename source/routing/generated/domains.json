@@ -1152,6 +1152,12 @@
       ]
     },
     {
+      "ruleTag": "onef.pro",
+      "domain": [
+        "domain:onef.pro"
+      ]
+    },
+    {
       "ruleTag": "oneme.ru",
       "domain": [
         "domain:oneme.ru"
@@ -1697,7 +1703,7 @@
         "domain:cdn.ostrovok.ru",
         "domain:eventtrace.ru",
         "domain:fleet-img.cdn.onlinefleet.io",
-        "domain:partner.mycarrental.ru",
+        "domain:mycarrental.ru",
         "domain:rmetrics.ru",
         "domain:tutu.ru"
       ]
