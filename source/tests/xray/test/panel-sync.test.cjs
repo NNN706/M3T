@@ -19,7 +19,9 @@ test('sync changes only DNS and rules and converts proxy to BalancerTCP', () => 
   assert.equal(result.custom, true);
   assert.deepEqual(result.routing.rules[0], {balancerTag: 'BalancerTCP', domain: ['example.org']});
   assert.equal(result.routing.rules[1].outboundTag, 'direct');
+  assert.deepEqual(result.routing.rules.slice(2), [{network: 'tcp,udp', balancerTag: 'BalancerTCP'}]);
   assert.deepEqual(mergeTemplate(result, source), result);
+  assert.deepEqual(mergeTemplate(target, result), result);
 });
 
 test('maps proxy to Balancer when BalancerTCP is absent', () => {
@@ -27,6 +29,7 @@ test('maps proxy to Balancer when BalancerTCP is absent', () => {
   const result = mergeTemplate(target, source);
   assert.deepEqual(result.routing.rules[0], {balancerTag: 'Balancer', domain: ['example.org']});
   assert.equal(result.routing.rules[1].outboundTag, 'direct');
+  assert.deepEqual(result.routing.rules.at(-1), {network: 'tcp,udp', balancerTag: 'Balancer'});
   assert.equal(resolveProxyTarget(target).tag, 'Balancer');
 });
 
@@ -39,6 +42,7 @@ test('maps proxy to the sole balancer tag when preferred names are absent', () =
 test('keeps outboundTag proxy when template has proxy outbound and no balancers', () => {
   const target = {dns: {}, routing: {rules: []}, outbounds: [{tag: 'proxy'}, {tag: 'direct'}]};
   const result = mergeTemplate(target, source);
+  assert.equal(result.routing.rules.length, 2);
   assert.deepEqual(result.routing.rules[0], {outboundTag: 'proxy', domain: ['example.org']});
   assert.equal(result.routing.rules[1].outboundTag, 'direct');
 });
@@ -111,13 +115,44 @@ test('jsonc source keeps uncommented routing rules only', () => {
   ]);
 });
 
-test('only Auto-prefixed XRAY_JSON templates are eligible', () => {
+test('XRAY_JSON templates match Auto or Balancer anywhere', () => {
   const {isAutoTemplate} = require('../../../routing/scripts/sync_panel.cjs');
-  for (const name of ['AutoRU', 'AutoNL', 'AutoGame', 'autoFIN', 'AUTOUSA']) {
+  for (const name of ['AutoRU', 'AutoNL', 'AutoGame', 'autoFIN', 'AUTOUSA', 'Auto Balancer', 'Balancer', 'RU balancers', 'MyAutoRU', 'RU AUTO', 'MyBALANCERru', 'RU Balancer']) {
     assert.equal(isAutoTemplate({name, templateType: 'XRAY_JSON'}), true);
   }
-  for (const name of ['Default', 'Custom', 'LocalTest', 'TelegramJSON', 'For V2RayTun', 'zoha', 'MyAutoRU', '', undefined]) {
+  for (const name of ['Default', 'Custom', 'LocalTest', 'TelegramJSON', 'For V2RayTun', 'zoha', '', undefined]) {
     assert.equal(isAutoTemplate({name, templateType: 'XRAY_JSON'}), false);
   }
-  assert.equal(isAutoTemplate({name: 'AutoRU', templateType: 'MIHOMO'}), false);
+  assert.equal(isAutoTemplate({name: 'Auto Balancer', templateType: 'MIHOMO'}), false);
+});
+
+const {panelApi} = require('../../../routing/scripts/sync_panel.cjs');
+const origin = new URL('https://panel.invalid');
+const endpoint = '/api/subscription-templates';
+
+test('panel redirects stop before forwarding credentials and hide Location secrets', async () => {
+  for (const [location, reason] of [
+    ['/_stub/?key=private', 'redirect to /_stub/; check panel_access_api_tokens'],
+    ['https://private.invalid/_stub/', 'redirect blocked'],
+  ]) {
+    let calls = 0;
+    const api = panelApi(origin, 'private', async (_, options) => {
+      calls++;
+      assert.equal(options.redirect, 'manual');
+      return new Response(null, {status: 302, headers: {location}});
+    });
+    await assert.rejects(api('GET', endpoint), {message: 'GET ' + endpoint + ' HTTP 302 ' + reason});
+    assert.equal(calls, 1);
+  }
+});
+
+test('panel transport errors only expose known diagnostics', async () => {
+  for (const [code, reason] of [
+    ['ENOTFOUND', 'DNS ENOTFOUND'], ['CERT_HAS_EXPIRED', 'TLS/certificate error'],
+    ['ETIMEDOUT', 'timeout ETIMEDOUT'], ['ECONNRESET', 'ECONNRESET'],
+    ['private', 'unknown transport error'],
+  ]) {
+    const api = panelApi(origin, 'private', async () => { throw Error('private', {cause: {code}}); });
+    await assert.rejects(api('GET', endpoint + '/private'), {message: 'GET ' + endpoint + ' connection failed: ' + reason});
+  }
 });

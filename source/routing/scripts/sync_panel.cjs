@@ -24,15 +24,18 @@ function mergeTemplate(template, source) {
   const result = structuredClone(template);
   if (!source.dns || !Array.isArray(source.routing?.rules)) throw Error('Invalid source DNS/routing');
   const rules = structuredClone(source.routing.rules);
-  if (rules.some(rule => rule.outboundTag === 'proxy')) {
+  const hasBalancer = template.routing?.balancers?.some(b => b?.tag);
+  if (hasBalancer || rules.some(rule => rule.outboundTag === 'proxy')) {
     const target = resolveProxyTarget(template);
     if (target.kind === 'balancer') {
+      const fallback = {network: 'tcp,udp', balancerTag: target.tag};
       for (const rule of rules) {
         if (rule.outboundTag === 'proxy') {
           delete rule.outboundTag;
           rule.balancerTag = target.tag;
         }
       }
+      if (!isDeepStrictEqual(rules.at(-1), fallback)) rules.push(fallback);
     }
   }
   result.dns = structuredClone(source.dns);
@@ -43,7 +46,7 @@ function mergeTemplate(template, source) {
 function isAutoTemplate(template) {
   return template.templateType === 'XRAY_JSON'
     && typeof template.name === 'string'
-    && /^auto/i.test(template.name);
+    && /auto|balancer/i.test(template.name);
 }
 
 // Config profile Default is the node-side Xray config. Client direct traffic
@@ -92,6 +95,47 @@ function isDefaultProfile(profile) {
   return profile && profile.name === 'Default';
 }
 
+function connectionReason(error) {
+  if (error.name === 'TimeoutError') return 'timeout';
+  const code = error.cause?.code;
+  if (['ENOTFOUND', 'EAI_AGAIN'].includes(code)) return 'DNS ' + code;
+  if (['ETIMEDOUT', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_HEADERS_TIMEOUT'].includes(code)) return 'timeout ' + code;
+  if (['ECONNRESET', 'ECONNREFUSED', 'EHOSTUNREACH', 'ENETUNREACH', 'UND_ERR_SOCKET'].includes(code)) return code;
+  if (/^(ERR_TLS_|ERR_SSL_|CERT_|DEPTH_ZERO_|SELF_SIGNED_|UNABLE_TO_)/.test(code)) return 'TLS/certificate error';
+  return 'unknown transport error';
+}
+
+function panelApi(origin, token, request = fetch) {
+  return async function api(method, path, body) {
+    const endpoint = path.startsWith('/api/subscription-templates') ? '/api/subscription-templates' : '/api/config-profiles';
+    const context = method + ' ' + endpoint;
+    let response;
+    try {
+      response = await request(new URL(path, origin), {
+        method, redirect: 'manual', signal: AbortSignal.timeout(30000),
+        headers: {Authorization: 'Bearer ' + token, 'Content-Type': 'application/json'},
+        ...(body ? {body: JSON.stringify(body)} : {}),
+      });
+    } catch (error) {
+      throw Error(context + ' connection failed: ' + connectionReason(error));
+    }
+    if (response.status >= 300 && response.status < 400) {
+      const location = response.headers.get('location');
+      let stub = false;
+      try {
+        const target = new URL(location, origin);
+        stub = target.origin === origin.origin && target.pathname === '/_stub/';
+      } catch { /* Never log untrusted Location values. */ }
+      throw Error(context + ' HTTP ' + response.status + (stub
+        ? ' redirect to /_stub/; check panel_access_api_tokens'
+        : ' redirect blocked'));
+    }
+    if (!response.ok) throw Error(context + ' returned HTTP ' + response.status);
+    try { return (await response.json()).response; }
+    catch { throw Error(context + ' returned invalid JSON'); }
+  };
+}
+
 async function main() {
   const base = process.env.PANEL_URL;
   const token = process.env.PANEL_TOKEN;
@@ -102,19 +146,7 @@ async function main() {
   const errors = [];
   const source = jsonc.parse(fs.readFileSync(process.argv[2], 'utf8'), errors, {allowTrailingComma: true});
   if (errors.length) throw Error('Invalid routing JSONC');
-  async function api(method, path, body) {
-    let response;
-    try {
-      response = await fetch(new URL(path, origin), {
-        method, redirect: 'error', signal: AbortSignal.timeout(30000),
-        headers: {Authorization: 'Bearer ' + token, 'Content-Type': 'application/json'},
-        ...(body ? {body: JSON.stringify(body)} : {}),
-      });
-    } catch { throw Error('Panel connection failed'); }
-    if (!response.ok) throw Error('Panel API returned HTTP ' + response.status);
-    try { return (await response.json()).response; }
-    catch { throw Error('Panel returned invalid JSON'); }
-  }
+  const api = panelApi(origin, token);
   const listing = await api('GET', '/api/subscription-templates');
   const plans = [];
   for (const item of listing.templates) {
@@ -148,7 +180,7 @@ async function main() {
     if (!apply) continue;
     // Refuse to overwrite edits made after preflight.
     const latest = await api('GET', '/api/subscription-templates/' + current.uuid);
-    if (!isAutoTemplate(latest)) throw Error('Template no longer matches Auto prefix');
+    if (!isAutoTemplate(latest)) throw Error('Template no longer matches Auto or Balancer pattern');
     if (!isDeepStrictEqual(latest.templateJson, current.templateJson)) throw Error('Template changed during preflight');
     await api('PATCH', '/api/subscription-templates', {uuid: current.uuid, templateJson: updated});
     const saved = await api('GET', '/api/subscription-templates/' + current.uuid);
@@ -166,7 +198,7 @@ async function main() {
   }
   console.log(apply ? 'Panel sync completed' : 'Preview completed');
 }
-module.exports = {mergeTemplate, mergeProfile, mapProfileRules, resolveProfileTag, isAutoTemplate, isDefaultProfile, resolveProxyTarget, PREFERRED_BALANCER_TAGS};
+module.exports = {panelApi, mergeTemplate, mergeProfile, mapProfileRules, resolveProfileTag, isAutoTemplate, isDefaultProfile, resolveProxyTarget, PREFERRED_BALANCER_TAGS};
 if (require.main === module) main().catch(error => {
   console.error(error.message);
   process.exitCode = 1;
