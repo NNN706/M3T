@@ -1,0 +1,39 @@
+name: Deploy routing to PROD and CLIENT
+on:
+  workflow_dispatch:
+    inputs:
+      panel:
+        description: Панель для обновления
+        type: choice
+        options: [both, PROD, CLIENT]
+        default: both
+
+permissions:
+  contents: read
+
+concurrency:
+  group: panel-routing-manual
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Linux, X64]
+    strategy:
+      fail-fast: false
+      matrix:
+        panel: ${{ fromJSON(inputs.panel == 'both' && '["PROD","CLIENT"]' || inputs.panel == 'PROD' && '["PROD"]' || '["CLIENT"]') }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: source/tests/xray
+      - name: Sync DNS and routing rules to templates and Default profile
+        env:
+          PANEL_URL: ${{ secrets[format('{0}_PANEL_URL', matrix.panel)] }}
+          PANEL_TOKEN: ${{ secrets[format('{0}_PANEL_TOKEN', matrix.panel)] }}
+        run: node source/routing/scripts/sync_panel.cjs 'Templates/Routing-(RU-Direct)/routing-ru.json' --apply
