@@ -692,6 +692,12 @@
       ]
     },
     {
+      "ruleTag": "imgria.ru",
+      "domain": [
+        "domain:imgria.ru"
+      ]
+    },
+    {
       "ruleTag": "imgsmail.ru",
       "domain": [
         "domain:imgsmail.ru"
@@ -1013,6 +1019,12 @@
       ]
     },
     {
+      "ruleTag": "mt.ru",
+      "domain": [
+        "domain:mt.ru"
+      ]
+    },
+    {
       "ruleTag": "mts.ru",
       "domain": [
         "domain:hicloud.com",
@@ -1316,10 +1328,14 @@
     {
       "ruleTag": "rbc.ru",
       "domain": [
+        "domain:a.bringads.ru",
+        "domain:ad-eu-bid.veonadx.com",
         "domain:calltouch.weborama.io",
         "domain:pixel.adlooxtracking.ru",
         "domain:rbc.ru",
-        "domain:sync.ad-cdek.ru"
+        "domain:sync.ad-cdek.ru",
+        "domain:sync.nemedia.codes",
+        "domain:z.cdn.adtarget.market"
       ]
     },
     {
@@ -1361,7 +1377,6 @@
     {
       "ruleTag": "ria.ru",
       "domain": [
-        "domain:cdnn21.imgria.ru",
         "domain:ria.ru"
       ]
     },
@@ -1943,6 +1958,9 @@
     {
       "ruleTag": "yaplakal.com",
       "domain": [
+        "domain:cdn2-1.olnl.net",
+        "domain:fl.imgsniper.com",
+        "domain:jitsu.roznanie.ru",
         "domain:r00.yaplakal.ru",
         "domain:rtb.adbustr.com",
         "domain:rtb.alfasense.com",
@@ -1955,6 +1973,7 @@
       "ruleTag": "yclients.com",
       "domain": [
         "domain:neo.tildaapi.com",
+        "domain:neo.tildaapi.one",
         "domain:yclients.com"
       ]
     },
