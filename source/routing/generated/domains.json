@@ -374,6 +374,7 @@
         "domain:crm.greatresult.ru",
         "domain:crm.karpitalization.ru",
         "domain:crm.lead-fixer.ru",
+        "domain:crm.lead.store",
         "domain:crm.rostmarketingcentr.ru",
         "domain:crm.sigmatraffic.ru",
         "domain:crm.target-lead.ru",
@@ -1473,7 +1474,9 @@
     {
       "ruleTag": "sber.ru",
       "domain": [
-        "domain:sber.ru"
+        "domain:sber.cdnvideo.ru",
+        "domain:sber.ru",
+        "domain:stmtag.ru"
       ]
     },
     {
@@ -1923,12 +1926,6 @@
       "ruleTag": "yaklass.ru",
       "domain": [
         "domain:yaklass.ru"
-      ]
-    },
-    {
-      "ruleTag": "yandex-net.ru",
-      "domain": [
-        "domain:proxy.mob.maps.yandex-net.ru"
       ]
     },
     {
