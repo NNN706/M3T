@@ -996,6 +996,8 @@
     {
       "ruleTag": "afisha.ru",
       "ip": [
+        "5.255.192.0/18",
+        "45.9.24.0/22",
         "46.42.186.0/24",
         "77.88.0.0/18",
         "78.159.249.0/24",
@@ -3168,6 +3170,7 @@
         "45.139.24.0/22",
         "46.42.185.0/24",
         "46.42.186.0/24",
+        "46.243.205.0/24",
         "62.105.128.0/19",
         "77.88.0.0/18",
         "77.223.108.0/22",
@@ -3336,7 +3339,8 @@
         "77.88.0.0/18",
         "78.159.249.0/24",
         "79.137.0.0/17",
-        "81.222.127.0/24",
+        "81.9.0.0/17",
+        "81.222.126.0/23",
         "82.196.128.0/19",
         "87.240.128.0/18",
         "87.242.104.0/21",
@@ -3362,6 +3366,7 @@
         "151.236.83.0/24",
         "151.236.91.0/24",
         "151.236.94.0/24",
+        "151.236.106.0/24",
         "151.236.110.0/24",
         "151.236.112.0/24",
         "151.236.115.0/24",
@@ -3802,6 +3807,7 @@
         "188.42.189.0/24",
         "188.42.191.0/24",
         "188.42.196.0/24",
+        "188.72.103.0/24",
         "188.120.240.0/21",
         "188.124.54.0/23",
         "193.3.184.0/24",
@@ -5080,6 +5086,7 @@
         "192.31.178.0/23",
         "195.181.172.0/22",
         "207.211.213.0/24",
+        "207.211.214.0/24",
         "212.147.228.0/22",
         "212.188.0.0/17"
       ]
@@ -6704,6 +6711,7 @@
       "ip": [
         "37.203.128.0/23",
         "46.46.184.0/22",
+        "79.133.168.0/23",
         "80.231.0.0/16",
         "93.191.8.0/21",
         "95.167.0.0/16",
@@ -6736,8 +6744,7 @@
         "79.133.168.0/23",
         "80.231.0.0/16",
         "95.167.0.0/16",
-        "185.201.1.0/24",
-        "185.201.2.0/23",
+        "185.201.0.0/22",
         "193.238.132.0/23",
         "195.64.114.0/24",
         "209.51.160.0/19",
@@ -6752,6 +6759,7 @@
         "79.133.168.0/23",
         "80.231.0.0/16",
         "91.198.230.0/24",
+        "93.191.8.0/21",
         "95.167.0.0/16",
         "185.201.0.0/22",
         "193.238.132.0/23",
@@ -6764,7 +6772,7 @@
     {
       "ruleTag": "s14.upd.kaspersky.com",
       "ip": [
-        "37.203.129.0/24",
+        "37.203.128.0/23",
         "46.46.184.0/22",
         "79.133.168.0/23",
         "80.231.0.0/16",
@@ -7561,6 +7569,7 @@
       "ruleTag": "stat.okko.tv",
       "ip": [
         "31.132.32.0/24",
+        "109.238.88.0/24",
         "178.18.218.0/23"
       ]
     },
@@ -7568,13 +7577,15 @@
       "ruleTag": "stat.playfamily.ru",
       "ip": [
         "31.132.32.0/24",
-        "178.18.218.0/23"
+        "178.18.218.0/23",
+        "185.169.152.0/22"
       ]
     },
     {
       "ruleTag": "stat2.okko.tv",
       "ip": [
         "31.132.32.0/24",
+        "109.238.90.0/24",
         "178.18.218.0/23"
       ]
     },
@@ -7594,6 +7605,7 @@
       "ruleTag": "static.avito.ru",
       "ip": [
         "23.82.136.0/21",
+        "31.131.196.0/23",
         "31.222.226.0/24",
         "46.42.187.0/24",
         "46.42.191.0/24",
@@ -7616,6 +7628,7 @@
         "151.236.103.0/24",
         "151.236.122.0/23",
         "185.31.113.0/24",
+        "212.134.240.0/24",
         "213.244.128.0/18",
         "216.152.144.0/24"
       ]
@@ -8912,8 +8925,11 @@
     {
       "ruleTag": "www.avito.st",
       "ip": [
+        "23.82.136.0/21",
         "31.222.226.0/24",
         "46.42.187.0/24",
+        "46.234.96.0/19",
+        "64.120.40.0/22",
         "78.159.248.0/24",
         "78.159.252.0/24",
         "81.222.127.0/24",
@@ -8921,6 +8937,7 @@
         "89.218.0.0/16",
         "91.240.170.0/24",
         "95.181.182.0/24",
+        "130.117.0.0/16",
         "151.236.69.0/24",
         "151.236.71.0/24",
         "151.236.83.0/24",
@@ -8930,6 +8947,8 @@
         "151.236.122.0/23",
         "176.114.120.0/21",
         "185.31.113.0/24",
+        "212.109.208.0/21",
+        "213.244.128.0/18",
         "216.152.144.0/24"
       ]
     },
@@ -10525,7 +10544,6 @@
       {
         "ruleTag": "avito.ru",
         "domain": [
-          "domain:www.avito.st",
           "full:avito.ru"
         ]
       },
@@ -11129,6 +11147,7 @@
       {
         "ruleTag": "detmir.ru",
         "domain": [
+          "domain:api.detmir.ru",
           "domain:catalog-cdn.detmir.st",
           "domain:detmir.ru",
           "domain:elk-rum.detmir.ru",
@@ -11696,6 +11715,7 @@
           "domain:api.vp.rambler.ru",
           "domain:cdn-s01.rambler.ru",
           "domain:cdn.dsp-rambler.ru",
+          "domain:cnt.rambler.ru",
           "domain:cs.rambler.ru",
           "domain:data.24smi.net",
           "domain:ext.clickstream.sbrf.ru",
@@ -12091,6 +12111,7 @@
           "domain:c37dd13a-3809-4e63-92ad-105a90c609e2.dsp.mts.ru",
           "domain:c70d44c1-85f7-46e5-b483-9dfd6864148c.dsp.mts.ru",
           "domain:c862898f-f32b-4f64-ae2a-5b6e3bf6ccd8.dsp.mts.ru",
+          "domain:cdnrmmhfbmozlswruhrk.svc.cdn.yandex.net",
           "domain:cdnrrviubnyuntopbez5.svc.cdn.yandex.net",
           "domain:cm.tns-counter.ru",
           "domain:cs.ifedata.ru",
@@ -12115,6 +12136,7 @@
           "domain:sso.passport.yandex.ru",
           "domain:static-mon.yandex.net",
           "domain:storage.mds.yandex.net",
+          "domain:strm-m9-145.strm.yandex.net",
           "domain:strm-mar-139.strm.yandex.net",
           "domain:strm-mar-170.strm.yandex.net",
           "domain:strm.yandex.ru",
@@ -12130,7 +12152,8 @@
           "domain:widgets.kinopoisk.ru",
           "domain:www.kinopoisk.ru",
           "domain:yandex-dmp-sync.rutarget.ru",
-          "domain:yandex-sync.rutarget.ru"
+          "domain:yandex-sync.rutarget.ru",
+          "domain:yccdn-test.cdn.yandex.net"
         ]
       },
       {
@@ -12233,6 +12256,7 @@
           "domain:4--6481936b-fd10-4a25-9b81-189197f3e159--a.stbid.ru",
           "domain:4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stableid.online",
           "domain:4--99e5a188-683a-4fd8-9914-ca4ba6ff2c0a--a.stbid.ru",
+          "domain:api.lenta.ru",
           "domain:cdn-app.sberdevices.ru",
           "domain:cdn-s01.rambler.ru",
           "domain:cdn.dsp-rambler.ru",
@@ -12434,8 +12458,12 @@
           "domain:a-69241476-51-585-0nm12d-000.pms.mail.ru",
           "domain:a-69241490-51-585-0nm12d-000.pms.mail.ru",
           "domain:a-69241622-51-1-0nm12d-000.pms.mail.ru",
+          "domain:a-69242381-51-585-0nm12d-000.pms.mail.ru",
           "domain:a-69242583-51-585-0nm12d-000.pms.mail.ru",
           "domain:a-69242692-51-62-0nm12d-000.pms.mail.ru",
+          "domain:a-69243090-51-585-0nm12d-000.pms.mail.ru",
+          "domain:a-69243101-51-585-0nm12d-000.pms.mail.ru",
+          "domain:a-69243160-51-138-0nm12d-000.pms.mail.ru",
           "domain:a-69653774-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-69653777-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-69654879-53-586-0nm12d-000.pms.mail.ru",
@@ -12446,6 +12474,7 @@
           "domain:a-69655951-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-69655954-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-69655962-53-586-0nm12d-000.pms.mail.ru",
+          "domain:a-69656300-53-586-0nm12d-000.pms.mail.ru",
           "domain:a-72992923-8-587-0nm12d-000.pms.mail.ru",
           "domain:a-72997258-8-57-0nm12d-000.pms.mail.ru",
           "domain:a-73144668-6-575-0nm12d-000.pms.mail.ru",
@@ -12493,6 +12522,16 @@
           "domain:a-73488416-6-575-0nm12d-000.pms.mail.ru",
           "domain:a-73489209-6-77-0nm12d-000.pms.mail.ru",
           "domain:a-73489300-6-1-0nm12d-000.pms.mail.ru",
+          "domain:a-73518122-7-588-0nm12d-000.pms.mail.ru",
+          "domain:a-73518788-6-187-0nm12d-000.pms.mail.ru",
+          "domain:a-73518948-6-175-0nm12d-000.pms.mail.ru",
+          "domain:a-73519526-6-1-0nm12d-000.pms.mail.ru",
+          "domain:a-73520223-6-475-0nm12d-000.pms.mail.ru",
+          "domain:a-73520380-6-150-0nm12d-000.pms.mail.ru",
+          "domain:a-73521193-7-475-0nm12d-000.pms.mail.ru",
+          "domain:a-73521591-6-77-0nm12d-000.pms.mail.ru",
+          "domain:a-73521735-6-575-0nm12d-000.pms.mail.ru",
+          "domain:a-73522200-6-575-0nm12d-000.pms.mail.ru",
           "domain:account.mail.ru",
           "domain:ad.mail.ru",
           "domain:an.mail.ru",
@@ -13441,6 +13480,7 @@
           "domain:cdn.profi.ru",
           "domain:hit.04xmhp.ru",
           "domain:hitcrypt.04xmhp.ru",
+          "domain:online.profi.ru",
           "domain:profi.ru",
           "domain:webstat.profi.ru"
         ]
@@ -15257,11 +15297,13 @@
           "domain:a3285274794-s73767.cdn.ngenix.net",
           "domain:a3285275060-s73767.cdn.ngenix.net",
           "domain:a3285275313-s73767.cdn.ngenix.net",
+          "domain:a3285276851-s73767.cdn.ngenix.net",
           "domain:a3285278385-s73767.cdn.ngenix.net",
           "domain:a3569455134-s73767.cdn.ngenix.net",
           "domain:a3569456158-s73767.cdn.ngenix.net",
           "domain:a787201723-s73767.cdn.ngenix.net",
           "domain:b23a91c3-4ee6-4254-9370-2d8e01a53f6c.rum-reflector.ngenix.net",
+          "domain:bef12a38-8ded-4511-830a-fef2406e4403.rum-reflector.ngenix.net",
           "domain:cdn.targetads.io",
           "domain:cnt-lbrc-itv01.restream-media.net",
           "domain:cnt-lbrc-itv02.restream-media.net",
@@ -15468,6 +15510,7 @@
           "domain:2-6b21a487276fb9eeb968f85e.id.adx.com.ru",
           "domain:2220ce96-f9de-11f1-86e0-002590c0647c.n3.sync.bumlam.com",
           "domain:4778914361796948451904.cm.a.mts.ru",
+          "domain:4d6f527a-faab-11f1-8eba-002590c82436.n5.sync.bumlam.com",
           "domain:5--2--6b1a0bce0a5f8aacda138092.stbid.ru",
           "domain:5--2--6b1d520b0a5f8aacdad0e22a.stbid.ru",
           "domain:5--2--6b21a487276fb9eeb968f85e.stbid.ru",
@@ -16097,6 +16140,7 @@
     "wp.24smi.org",
     "www.artfut.com",
     "www.aviasales.ru",
+    "www.avito.st",
     "www.clarity.ms",
     "www.forbes.ru",
     "www.g2.com",
