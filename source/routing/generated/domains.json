@@ -1953,9 +1953,16 @@
       ]
     },
     {
+      "ruleTag": "yapfiles.com",
+      "domain": [
+        "domain:yapfiles.com"
+      ]
+    },
+    {
       "ruleTag": "yaplakal.com",
       "domain": [
         "domain:cdn2-1.olnl.net",
+        "domain:coub.com",
         "domain:fl.imgsniper.com",
         "domain:jitsu.roznanie.ru",
         "domain:r00.yaplakal.ru",
