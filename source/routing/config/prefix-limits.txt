@@ -1,7 +1,17 @@
 # ASN IPv4-mask: keep only blocks containing observed DNS IPs.
 # IPv6 is unchanged. Narrower existing prefixes remain narrower.
 # Hetzner Online / Hetzner Cloud
-AS24940 /24
-AS212317 /24
-AS213230 /24
-AS215859 /24
+AS24940 /26
+AS212317 /26
+AS213230 /26
+AS215859 /26
+
+AS16276 /26
+
+# Lumen (Level 3)
+AS3356 /24
+
+AS174 /24
+AS7552 /24
+AS12389 /19
+AS31133 /19

@@ -27,7 +27,7 @@ with tempfile.TemporaryDirectory() as directory:
     args = argparse.Namespace(
         scanner=root / 'SubnetResolve.sh', verbose=False, allow_partial=True, resume=None,
         full_refresh=False, domains_output=tmp / 'domains.json', sources_output=tmp / 'sources.json',
-        output=tmp / 'IP.json', evidence=tmp / 'evidence', manual_rules=None, manual_ips=None,
+        output=tmp / 'IP.json', evidence=tmp / 'evidence', manual_ips=None,
         torrent_ips=torrent, prefix_limit_policy=None, previous_provenance=None,
         sites=tmp / 'sites.txt', asn_file=None,
     )

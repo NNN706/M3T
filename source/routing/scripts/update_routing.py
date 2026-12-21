@@ -125,7 +125,7 @@ def format_manual_ips(prefixes):
     for network in sorted(set(networks), key=lambda n: (n.version, int(n.network_address), n.prefixlen)):
         local = any(network.version == block.version and network.subnet_of(block) for block in local_blocks)
         groups[local].append(str(network))
-    return ('# Ручные подсети direct; ASN-исключения применяются автоматически.\n'
+    return ('# Ручные подсети direct; разрешены поверх ASN-исключений.\n'
             '# Целиком найденные у сервисов блоки переносятся из этого списка в их ruleTag.\n\n'
             '#### Локальные подсети\n' + '\n'.join(groups[True]) + '\n\n'
             '#### Остальные подсети\n' + '\n'.join(groups[False]) + '\n')
@@ -241,7 +241,6 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
         print(f'Некорректное DNS-имя в sites.txt/domains.txt: {host!r}. Остальные записи будут обработаны.', file=sys.stderr)
     entries = [(host, url) for host, url in entries if host not in invalid]
     dns_entries = [(host, url) for host, url in dns_entries if host not in invalid]
-    manual_path = getattr(args, 'manual_rules', None)
     manual_ips = getattr(args, 'manual_ips', None)
     limits = getattr(args, 'prefix_limit_policy', None)
     previous_provenance = getattr(args, 'previous_provenance', None)
@@ -249,56 +248,16 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
     if manual_ips is not None:
         outputs['ip-manual.txt'] = manual_ips
     manual = {'rules': []}
-    if manual_path is not None and manual_path.is_file():
-        if manual_path.suffix == '.json':
-            manual = json.loads(manual_path.read_bytes())
-        else:
-            tag = None
-            groups = {}
-            for line_number, line in enumerate(manual_path.read_text().splitlines(), 1):
-                if line.startswith('#### '):
-                    tag = line[5:].strip()
-                    if not tag or tag == 'legacy' or tag in groups:
-                        raise ValueError(f'{manual_path.name}, строка {line_number}: некорректная группа {tag!r}')
-                    groups[tag] = []
-                else:
-                    value = line.split('#', 1)[0].strip()
-                    if not value:
-                        continue
-                    if tag is None:
-                        raise ValueError(f'{manual_path.name}, строка {line_number}: перед подсетями нужен заголовок #### ruleTag')
-                    try:
-                        groups[tag].append(str(ipaddress.ip_network(value, strict=True)))
-                    except ValueError as error:
-                        raise ValueError(f'{manual_path.name}, строка {line_number}: некорректная подсеть {value!r}') from error
-            manual = {'rules': [{'ruleTag': tag, 'ip': values} for tag, values in sorted(groups.items())]}
     if manual_ips is not None and manual_ips.is_file():
-        prefixes = load_cidr_file(manual_ips, 'ip-manual.txt')
-        if any(rule['ruleTag'] == 'legacy' for rule in manual['rules']):
-            raise ValueError('Группа legacy задаётся только в ip-manual.txt, удалите её из config/manual.txt')
-        raw_manual_ips = prefixes
-        manual['rules'].append({'ruleTag': 'legacy', 'ip': prefixes, 'respect_exclusions': True})
+        raw_manual_ips = load_cidr_file(manual_ips, 'ip-manual.txt')
+        manual['rules'].append({'ruleTag': 'legacy', 'ip': raw_manual_ips})
     torrent_ips = getattr(args, 'torrent_ips', None)
     if torrent_ips is not None and torrent_ips.is_file():
         torrent_prefixes = load_cidr_file(torrent_ips, 'torrent.txt')
         if torrent_prefixes:
-            if any(rule['ruleTag'] == 'torrent' for rule in manual['rules']):
-                raise ValueError('Группа torrent задаётся только в torrent.txt, удалите её из config/manual.txt')
-            # Dest /32 from torrentBlocked stay direct even inside excluded ASN ranges.
-            manual['rules'].append({'ruleTag': 'torrent', 'ip': torrent_prefixes, 'respect_exclusions': False})
+            manual['rules'].append({'ruleTag': 'torrent', 'ip': torrent_prefixes})
             outputs['torrent.txt'] = torrent_ips
-    manual['rules'].sort(key=lambda rule: rule['ruleTag'])
-    policies = {rule['ruleTag']: rule.get('respect_exclusions', False) for rule in manual['rules']}
-    if any(type(value) is not bool for value in policies.values()):
-        raise ValueError('manual.json: respect_exclusions должен быть true или false')
     manual = compact_rules(manual, [rule['ruleTag'] for rule in manual['rules']], dual_stack=True)
-    if exclusion:
-        restricted = exclusion.filter_ip_rules({'rules': [
-            rule for rule in manual['rules'] if policies[rule['ruleTag']]
-        ]})['rules']
-        manual['rules'] = sorted(restricted + [
-            rule for rule in manual['rules'] if not policies[rule['ruleTag']]
-        ], key=lambda rule: rule['ruleTag'])
     ipv4_index = exclusion.ipv4_index() if exclusion else None
     manifest = {
         'version': 1,
@@ -313,8 +272,6 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
         'domain_seeds': [list(entry) for entry in dns_entries],
         'asns': sorted(explicit),
     }
-    if manual_path is not None:
-        manifest['inputs']['manual_rules'] = routing_fingerprint({'manual': manual_path})['manual']
     if manual_ips is not None:
         manifest['inputs']['manual_ips'] = routing_fingerprint({'manual': manual_ips})['manual']
     if torrent_ips is not None:
@@ -633,14 +590,11 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
     write_json(args.domains_output, finalize_domain_rules(domains, excluded_domains))
     write_json(args.sources_output, sources)
     if manual_ips is not None:
-        if exclusion is not None:
-            filtered = exclusion.filter_ip_rules({'rules': [{'ruleTag': 'legacy', 'ip': raw_manual_ips}]})
-            raw_manual_ips = [prefix for rule in filtered['rules'] for prefix in rule['ip']]
         if limits is not None:
             narrowed = limits.filter_rules({'rules': [{'ruleTag': 'legacy', 'ip': raw_manual_ips}]}, domains, provenance)
             raw_manual_ips = [value for rule in narrowed['rules'] for value in rule['ip']]
         remaining = redistribute_legacy({'rules': [
-            *[rule for rule in sources['rules'] if rule['ruleTag'] != 'legacy'],
+            *[rule for rule in sources['rules'] if rule['ruleTag'] not in {'legacy', 'torrent'}],
             {'ruleTag': 'legacy', 'ip': raw_manual_ips},
         ]})
         legacy = next((rule['ip'] for rule in remaining['rules'] if rule['ruleTag'] == 'legacy'), [])
@@ -691,7 +645,6 @@ def main():
         parser.error('--full-refresh requires --incremental')
     if args.resume and (not args.incremental or not args.evidence):
         parser.error('--resume requires --incremental and --evidence')
-    args.manual_rules = args.sites.parent / 'config/manual.txt'
     args.manual_ips = args.sites.with_name('ip-manual.txt')
     args.torrent_ips = args.sites.with_name('torrent.txt')
     args.domain_seeds = args.sites.with_name('domains.txt')

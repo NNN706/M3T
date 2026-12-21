@@ -67,11 +67,8 @@ IP.json теперь объединяется глобально между вс
 
 Ручные CIDR задаются в `source/routing/ip-manual.txt`, по одной подсети на строку.
 Разделы `#### Локальные подсети` и `#### Остальные подсети` помогают ориентироваться;
-ASN-исключения применяются к обоим разделам. Заголовки и комментарии `#` не влияют на маршрут.
+оба раздела разрешают указанные CIDR поверх ASN-исключений. Заголовки и комментарии `#` не влияют на маршрут.
 `source/routing/torrent.txt` — Dest /32 из torrentBlocked как ruleTag `torrent` (DIRECT, без ASN-исключений).
-
-Специальные разрешения поверх ASN-исключений задаются в `source/routing/config/manual.txt`:
-заголовок `#### ruleTag`, затем CIDR по одному на строку. Здесь сохраняются две разрешённые Amazon /24.
 
 Update публикует IP.json, domains.json, sources.json и собранный
 Templates/Routing-(RU-Direct)/routing-ru.json одним коммитом. IP-правила
@@ -84,7 +81,7 @@ Templates/Routing-(RU-Direct)/routing-ru.json одним коммитом. IP-п
 
 - [sites.txt](../routing/sites.txt) — сайты для Chromium-сбора и DNS/BGP.
 - [domains.txt](../routing/domains.txt) — хосты без веб-интерфейса: только DNS/BGP, без Chromium.
-- [ip-manual.txt](../routing/ip-manual.txt) — ручные CIDR direct, включая legacy; ASN-исключения применяются.
+- [ip-manual.txt](../routing/ip-manual.txt) — ручные CIDR direct, в группе legacy поверх ASN-исключений.
 - [domains-manual.txt](../routing/domains-manual.txt) — ручная основа общих доменных правил, включая группу main.
 - [torrent.txt](../routing/torrent.txt) — Dest /32 torrentBlocked → ruleTag `torrent` DIRECT.
 - [asn.txt](../routing/asn.txt) — ASN для выгрузки анонсов.
@@ -92,11 +89,10 @@ Templates/Routing-(RU-Direct)/routing-ru.json одним коммитом. IP-п
 - [asn-report-full.md](../routing/asn-report-full.md) — общий отчёт с подсетями и DNS-наблюдениями.
 
 `routing/generated/` содержит итоговые `IP.json` и `domains.json`; `routing/state/` —
-исходную принадлежность сетей и DNS-наблюдения. `routing/config/manual.txt` задаёт
-адресные разрешения поверх ASN-исключений. Код сборки и публикации — в
+исходную принадлежность сетей и DNS-наблюдения. Код сборки и публикации — в
 `routing/scripts/`, тесты — в `tests/`, проверки Xray — в `tests/xray/`.
 
-Изменения sites.txt, domains.txt, domains-manual.txt, ip-manual.txt, torrent.txt, asn.txt, exclude.txt или config/manual.txt запускают Update в test.
+Изменения sites.txt, domains.txt, domains-manual.txt, ip-manual.txt, torrent.txt, asn.txt или exclude.txt запускают Update в test.
 Пустые строки и комментарии `#` разрешены в ip-manual.txt. Указывайте CIDR с корректным адресом сети.
 Краткий ASN-отчёт отдельным файлом больше не публикуется.
 

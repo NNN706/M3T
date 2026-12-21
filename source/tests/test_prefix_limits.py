@@ -43,6 +43,18 @@ assert policy.filter_rules({'rules': [{'ruleTag': 'manual', 'ip': ['188.40.167.1
 assert policy.filter_rules(raw, domains, {host: {'AS999': values['AS24940']} for host, values in records.items()})['rules'] == []
 adjacent = {'rules': [{'ruleTag': 'x', 'ip': ['188.40.166.0/24', '188.40.167.0/24']}], 'ipv4_prefix_limits': policy.signature()}
 assert global_rules(adjacent)['rules'] == adjacent['rules']
+# The configured Lumen override selects observed blocks inside the BGP announcement.
+lumen_lengths = read_limits(root / 'routing/config/prefix-limits.txt')
+lumen = PrefixLimits({3356: lumen_lengths[3356]}, {3356: ['4.0.0.0/9']})
+lumen_rules = lumen.filter_rules(
+    {'rules': [{'ruleTag': 'lumen.example', 'ip': ['4.0.0.0/9']}]},
+    {'rules': []},
+    {'lumen.example': {'AS3356': ['4.1.2.3', '4.1.3.4']}},
+)
+lumen_rules['ipv4_prefix_limits'] = lumen.signature()
+assert global_rules(lumen_rules)['rules'] == [
+    {'ruleTag': 'lumen.example', 'ip': ['4.1.2.0/24', '4.1.3.0/24']},
+]
 # Complete refresh replaces stale observations; partial observations retain old evidence.
 assert merge_observations(records, {'2ip.io': {'complete': True, 'results': []}})['2ip.io'] == {}
 assert merge_observations(records, {'2ip.io': {'complete': False, 'results': []}})['2ip.io']['AS24940'] == {'188.40.167.81'}
