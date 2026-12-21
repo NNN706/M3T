@@ -1,4 +1,5 @@
 """BGP export validation, cache protection and ASN coverage."""
+from ipaddress import IPv4Address
 import os
 from pathlib import Path
 from subprocess import CompletedProcess
@@ -9,6 +10,7 @@ from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'routing/scripts'))
 import asn_routes
+import bgp_lookup
 
 TABLE = (
     '{"CIDR":"192.0.2.0/24","ASN":100,"Hits":30}\n'
@@ -37,6 +39,24 @@ with TemporaryDirectory() as directory, patch.dict(os.environ, {'XDG_CACHE_HOME'
             assert curl.call_count == 2
 
         target = Path(directory) / 'SubnetResolve/bgp-tools/table.jsonl'
+        addresses = list(map(IPv4Address, ['192.0.2.1', '192.0.2.200', '203.0.113.1']))
+        target.write_text(TABLE + '{"CIDR":"192.0.2.128/25","ASN":200}\n'
+                          '{"CIDR":"192.0.2.128/25","ASN":300}\n')
+        with patch.object(asn_routes.subprocess, 'run') as curl:
+            resolve = lambda: asn_routes.cached_export(
+                'table.jsonl', asn_routes.TABLE_MAX_AGE, lambda path: bgp_lookup.lookup(path, addresses))
+            assert [line.split(' | ')[:3] for line in resolve()] == [
+                ['100', '192.0.2.1', '192.0.2.0/24'],
+                ['200', '192.0.2.200', '192.0.2.128/25'],
+                ['300', '192.0.2.200', '192.0.2.128/25'],
+                ['NA', '203.0.113.1', 'NA'],
+            ]
+            with patch.object(bgp_lookup, 'table_prefixes', side_effect=AssertionError):
+                assert len(resolve()) == 4
+            target.write_text(TABLE)
+            assert len(resolve()) == 3
+            curl.assert_not_called()
+
         table = asn_routes.BgpTable()
         with patch.object(asn_routes, 'table_prefixes', wraps=asn_routes.table_prefixes) as parse:
             assert table.prefixes({100}) == {100: {'192.0.2.0/24', '2001:db8::/32'}}

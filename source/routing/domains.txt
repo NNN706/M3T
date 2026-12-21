@@ -21,7 +21,13 @@ ir.ozone.ru
 logs-gateway-prod.o3t.ru
 st-11.ozone.ru
 xapi.ozon.ru
+ozone.ru
 
+
+
+multiqrpay.ru
+
+oneme.ru
 r0.mradx.net
 api2.oneme.ru
 fd.oneme.ru
@@ -310,6 +316,7 @@ solea-parent.dfs.ivi.ru
 storyboard.dfs.ivi.ru
 thumbs.dfs.ivi.ru
 
+sberpay.ru
 cbro.online.sberbank.ru
 ddp-mobile.online.sberbank.ru
 mpsbol.ant.sberbank.ru
@@ -494,6 +501,8 @@ eumserver.bcs.ru
 events.cardsmobile.ru
 ftrr04.finam.ru
 gorzdrav.spb.ru
+future.gosuslugi.ru
+search.gosuslugi.ru
 i.bspb.ru
 pwa.bspb.ru
 image.vsem-edu-oblako.ru

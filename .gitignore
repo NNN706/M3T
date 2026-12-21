@@ -4,6 +4,8 @@
 **/__pycache__/
 
 # Local-only M3T ForCommunity agent guidance (kept on Admiralteskiy)
-/AGENTS.md
-/agent.md
+AGENTS.md
+agents.md
+agent.md
+SKILL.md
 /docs/m3t-agent-skills/

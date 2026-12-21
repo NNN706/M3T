@@ -71,8 +71,7 @@ vkusvill.ru
 cdek.ru
 avito.ru
 
-future.gosuslugi.ru
-search.gosuslugi.ru
+
 lk.gosuslugi.ru
 dom.gosuslugi.ru
 portfolio.gosuslugi.ru
@@ -132,8 +131,7 @@ yango.com
 wildberries.ru
 rutube.sport
 rutube.ru
-oneme.ru 
-sberpay.ru
+
 sber.ru
 id.sber.ru
 finance.wb.ru
@@ -156,7 +154,7 @@ taximaxim.ru
 youla.ru
 rzd-bonus.ru
 tu-tu.ru
-ozone.ru
+
 post.itms.ru
 itms.ru
 
@@ -194,7 +192,7 @@ yaklass.ru
 drive2.ru
 forbes.ru
 motivtelecom.ru
-multiqr.ru multiqrpay.ru
+multiqr.ru
 my.games
 afisha.ru
 citymobil.ru

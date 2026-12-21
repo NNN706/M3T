@@ -22,7 +22,7 @@ with tempfile.TemporaryDirectory() as directory:
         (100, '192.0.2.0/24'), (100, '192.0.2.0/24'), (100, '198.51.100.0/24'),
         (101, '192.0.2.0/24'), (101, '2001:db8::/48'),
         (102, '203.0.113.0/24'),
-        (103, '198.51.100.0/24'),
+        (103, '198.51.100.0/26'),
     ]))
     names = Path(directory) / 'asns.csv'
     names.write_text('asn,name\nAS100,"Example | Inc."\nAS101,Other origin\n')
@@ -69,7 +69,8 @@ with tempfile.TemporaryDirectory() as directory:
 
     details = verbose.read_text()
     assert '| `192.0.2.0/24` | `192.0.2.0/25`, `192.0.2.128/25` | `asset.example` (`192.0.2.201`), `old.example`' in details
-    assert '| `192.0.2.0/24` | `192.0.2.0/25`, `192.0.2.128/25` | Нет наблюдений |' in details
+    assert '| `192.0.2.0/24` | `192.0.2.0/25`, `192.0.2.128/25` | Домены подсети — `192.0.2.128/25`: `asset.example`, `old.example`, `service.example` |' in details
+    assert '| `198.51.100.0/26` | `198.51.100.0/25` | Домены подсети — `198.51.100.0/25`: `service.example` |' in details
     assert '`resume.example` (`2001:db8::7`)' in details
     assert '198.51.100.220' not in details and '192.0.4.1' not in details
 
