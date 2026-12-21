@@ -20,7 +20,6 @@ on:
       - 'source/routing/sites.txt'
       - 'source/routing/asn.txt'
       - 'source/routing/exclude.txt'
-      - 'source/routing/config/manual.txt'
       - 'source/routing/domains.txt'
       - 'source/routing/domains-manual.txt'
       - 'source/routing/config/prefix-limits.txt'

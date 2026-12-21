@@ -3,11 +3,8 @@ keyword:selectel
 keyword:timeweb
 keyword:sberbank
 keyword:yandex
-domain:fornex.com
 domain:f6.security
-domain:ipinfo.io
 domain:ifconfig.me
-domain:2ip.io
 domain:iitrust.ru
 
 #### cdnvideo.com
@@ -48,7 +45,6 @@ domain:justagent.ru
 domain:kombinat.digital
 domain:ohmy.bid
 domain:mobilebanner.ru
-domain:otclick-adv.ru
 domain:konnektu.ru
 domain:adhigh.net
 domain:segmel.com

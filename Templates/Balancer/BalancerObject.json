@@ -1,0 +1,26 @@
+      {
+        "tag": "BalancerTCP",
+        "selector": [
+          "PROXY",
+          "RU"
+        ],
+        "strategy": {
+          "type": "leastLoad",
+          "settings": {
+            "costs": [
+              {
+                "match": "^RU",
+                "value": 5,
+                "regexp": true
+              }
+            ],
+            "maxRTT": "1s",
+            "expected": 1,
+            "baselines": [
+              "1s"
+            ],
+            "tolerance": 0.01
+          }
+        },
+        "fallbackTag": "$bridge"
+      }

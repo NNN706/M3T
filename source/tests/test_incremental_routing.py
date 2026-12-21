@@ -200,10 +200,9 @@ with tempfile.TemporaryDirectory() as directory:
     args = argparse.Namespace(scanner=root / 'SubnetResolve.sh', verbose=False, allow_partial=True,
                               domains_output=tmp / 'domains.json', sources_output=tmp / 'sources.json',
                               output=tmp / 'IP.json', evidence=tmp / 'evidence',
-                              manual_ips=tmp / 'ip-manual.txt', manual_rules=tmp / 'manual.txt')
+                              manual_ips=tmp / 'ip-manual.txt')
     original = '#### Локальные подсети\n10.0.0.0/8\n\n#### Остальные подсети\n192.0.2.0/24\n'
     args.manual_ips.write_text(original)
-    args.manual_rules.write_text('#### manual.example\n198.51.100.0/24\n')
     discovery = {'pages': [{'site': 'z.example', 'domains': [], 'errors': []}]}
     response = {'domain': 'z.example', 'complete': True, 'results': [{'prefix': '192.0.2.0/24'}]}
     with patch('update_routing.subprocess.run', side_effect=[
@@ -214,7 +213,6 @@ with tempfile.TemporaryDirectory() as directory:
     published = {p: p.read_bytes() for p in (args.output, args.domains_output, args.sources_output, args.manual_ips)}
     assert json.loads(args.sources_output.read_text())['rules'] == [
         {'ruleTag': 'legacy', 'ip': ['10.0.0.0/8']},
-        {'ruleTag': 'manual.example', 'ip': ['198.51.100.0/24']},
         {'ruleTag': 'z.example', 'ip': ['192.0.2.0/24']},
     ]
     assert '\n192.0.2.0/24\n' not in args.manual_ips.read_text()

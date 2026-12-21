@@ -165,70 +165,51 @@ with tempfile.TemporaryDirectory() as directory:
 
 print('PASS Cloudflare/Fastly early IPv4 filtering, mixed IPs, domain exclusions, resume and IPv6 subtraction')
 
-# Manual rules override the denied ASN only at the explicitly configured CIDRs.
+# The current ip-manual.txt replaces legacy config overrides and survives ASN exclusion.
 with tempfile.TemporaryDirectory() as directory:
     tmp = Path(directory)
     args = argparse.Namespace(
         scanner=scanner, verbose=False, allow_partial=True, resume=None,
         domains_output=tmp / 'domains.json', sources_output=tmp / 'sources.json',
-        output=tmp / 'IP.json', evidence=tmp / 'evidence', manual_rules=tmp / 'manual.json',
+        output=tmp / 'IP.json', evidence=tmp / 'evidence', manual_ips=tmp / 'ip-manual.txt',
     )
-    manual = {'rules': [{'ruleTag': 'manual.example', 'ip': ['52.208.237.0/24', '54.154.123.0/24']}]}
-    write_json(args.manual_rules, manual)
-    policy = ExclusionPolicy({16509}, ['52.48.0.0/14', '52.208.0.0/13', '54.154.0.0/15', '63.32.0.0/14'])
-    write_json(args.sources_output, {'rules': [{'ruleTag': 'legacy', 'ip': [
-        '52.48.0.0/14', '52.208.0.0/13', '54.154.0.0/15', '63.32.0.0/14',
-    ]}]})
+    migrated = ['52.208.237.0/24', '54.154.123.0/24']
+    args.manual_ips.write_text('# Imported CIDRs\n' + '\n'.join(migrated) + '\n')
+    policy = ExclusionPolicy({16509}, ['52.208.0.0/13', '54.154.0.0/15'])
+    previous_override = {'ruleTag': 'manual.example', 'ip': migrated}
+    write_json(args.sources_output, {'rules': [
+        previous_override, {'ruleTag': 'legacy', 'ip': ['52.208.0.0/13', '54.154.0.0/15']},
+    ], 'manual_rules': [previous_override]})
     write_json(args.domains_output, {'rules': []})
     entries = [('manual.example', 'manual.example')]
     discovery = {'pages': [{'site': 'manual.example', 'domains': [], 'errors': []}]}
     response = {'domain': 'manual.example', 'complete': True, 'results': [],
                 'excluded_ips': ['52.208.237.126', '54.154.123.78'], 'errors': []}
-    for full_refresh, partial in ((False, False), (True, False), (True, True)):
-        args.full_refresh = full_refresh
-        discovery['pages'][0]['errors'] = ['Fixture browser failure'] if partial else []
-        with patch('update_routing.subprocess.run', side_effect=[
-            subprocess.CompletedProcess([], 0, json.dumps(discovery)),
-            subprocess.CompletedProcess([], 0, json.dumps(response)),
-        ]), patch('exclusion_policy.lookup_addresses', return_value=set()):
-            incremental_update(args, entries, set(), lambda *_: ([], [], ''), policy)
-        assert json.loads(args.output.read_bytes()) == manual
-        assert json.loads(args.sources_output.read_bytes())['manual_rules'] == manual['rules']
-    manual['rules'][0]['ip'].remove('54.154.123.0/24')
-    write_json(args.manual_rules, manual)
-    args.full_refresh = False
-    with patch('update_routing.subprocess.run', side_effect=[
-        subprocess.CompletedProcess([], 0, json.dumps(discovery)),
-        subprocess.CompletedProcess([], 0, json.dumps(response)),
-    ]), patch('exclusion_policy.lookup_addresses', return_value=set()):
-        incremental_update(args, entries, set(), lambda *_: ([], [], ''), policy)
-    assert json.loads(args.output.read_bytes()) == manual
-    manual['rules'].insert(0, {'ruleTag': 'legacy', 'ip': ['52.48.0.0/14'],
-                               'respect_exclusions': True})
-    write_json(args.manual_rules, manual)
-    with patch('update_routing.subprocess.run', side_effect=[
-        subprocess.CompletedProcess([], 0, json.dumps(discovery)),
-        subprocess.CompletedProcess([], 0, json.dumps(response)),
-    ]), patch('exclusion_policy.lookup_addresses', return_value=set()):
-        incremental_update(args, entries, set(), lambda *_: ([], [], ''), policy)
-    assert json.loads(args.output.read_bytes())['rules'] == manual['rules'][1:]
-    manual['rules'] = manual['rules'][1:]
-    write_json(args.manual_rules, manual)
-    args.manual_ips = tmp / 'ip-manual.txt'
-    args.manual_ips.write_text('# Imported CIDRs\n11.0.2.0/25\n11.0.2.128/25 # sibling\n52.48.0.0/14\n')
+
     def run_manual_ips():
         with patch('update_routing.subprocess.run', side_effect=[
             subprocess.CompletedProcess([], 0, json.dumps(discovery)),
             subprocess.CompletedProcess([], 0, json.dumps(response)),
         ]), patch('exclusion_policy.lookup_addresses', return_value=set()):
             incremental_update(args, entries, set(), lambda *_: ([], [], ''), policy)
+
+    for full_refresh, partial in ((False, False), (True, False), (True, True)):
+        args.full_refresh = full_refresh
+        discovery['pages'][0]['errors'] = ['Fixture browser failure'] if partial else []
+        run_manual_ips()
+        expected = [{'ruleTag': 'legacy', 'ip': migrated}]
+        assert json.loads(args.output.read_bytes())['rules'] == expected
+        assert json.loads(args.sources_output.read_bytes())['manual_rules'] == expected
+        assert all(prefix in args.manual_ips.read_text() for prefix in migrated)
+
+    args.full_refresh = False
+    args.manual_ips.write_text('52.208.237.0/24\n')
     run_manual_ips()
     assert json.loads(args.output.read_bytes())['rules'] == [
-        {'ruleTag': 'legacy', 'ip': ['11.0.2.0/24']}, *manual['rules']]
-    assert '52.48.0.0/14' not in args.manual_ips.read_text(), 'Excluded ASN range survived in persisted manual IP list'
+        {'ruleTag': 'legacy', 'ip': ['52.208.237.0/24']}]
     args.manual_ips.write_text('')
     run_manual_ips()
-    assert json.loads(args.output.read_bytes()) == manual
+    assert json.loads(args.output.read_bytes())['rules'] == []
     previous = args.output.read_bytes()
     args.manual_ips.write_text('11.0.2.1/24')
     try:
@@ -238,12 +219,5 @@ with tempfile.TemporaryDirectory() as directory:
     else:
         raise AssertionError('Invalid manual CIDR accepted')
     assert args.output.read_bytes() == previous
-    args.manual_ips.write_text('')
-    args.manual_rules = tmp / 'manual.txt'
-    args.manual_rules.write_text('#### manual.example\n52.208.237.0/24\n')
-    run_manual_ips()
-    assert json.loads(args.output.read_bytes()) == manual
-    assert '#### Локальные подсети' in args.manual_ips.read_text()
-    assert '#### Остальные подсети' in args.manual_ips.read_text()
-print('PASS manual CIDR file: comments, exact collapse, exclusions, removal and invalid input preserves output')
-print('PASS Amazon manual /24 rules survive full and partial refresh and can be removed')
+
+print('PASS ip-manual.txt overrides ASN exclusions, migrates existing state and supports removal')

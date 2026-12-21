@@ -8,7 +8,7 @@
 | --- | --- |
 | [sites.txt](../../source/routing/sites.txt) | Сайты и URL для Chromium-сбора, затем DNS/BGP |
 | [domains.txt](../../source/routing/domains.txt) | Хосты без сайта: только DNS/BGP, без Chromium |
-| [ip-manual.txt](../../source/routing/ip-manual.txt) | Ручные подсети, включая legacy; с учётом ASN-исключений |
+| [ip-manual.txt](../../source/routing/ip-manual.txt) | Ручные подсети в группе legacy поверх ASN-исключений |
 | [domains-manual.txt](../../source/routing/domains-manual.txt) | Ручные общие full:/domain:/keyword: по секциям #### ruleTag |
 | [torrent.txt](../../source/routing/torrent.txt) | Dest /32 torrentBlocked → ruleTag `torrent` DIRECT |
 | [asn.txt](../../source/routing/asn.txt) | ASN для получения всех анонсов |
@@ -17,10 +17,9 @@
 
 `generated/` — собранные правила IP и domains. Не редактировать вручную.
 `state/` — данные для объединения результатов и сохранения DNS-наблюдений.
-`config/manual.txt` — специальные ручные разрешения, включая разрешённые Amazon /24.
 `scripts/` — генератор, фильтры, сборщик конфигурации и публикация.
 
-В ip-manual.txt одна CIDR на строку; пустые строки и комментарии `#` допустимы.
+CIDR из ip-manual.txt разрешены поверх ASN-исключений. Указывайте по одной CIDR на строку. Пустые строки и комментарии `#` допустимы.
 Update перечитывает списки, собирает routing-ru.json и передаёт опубликованный коммит в тест Xray.
 Доменные правила в итоговом routing-ru.json остаются закомментированными.
 
