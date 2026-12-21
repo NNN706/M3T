@@ -10,4 +10,6 @@
 
 `sites.txt` — Chromium + DNS. `domains.txt` — только DNS/BGP (без браузера). Ручные обобщения — `domains-manual.txt`; ручные CIDR — `ip-manual.txt`. `torrent.txt` — Dest `/32` torrentBlocked → `ruleTag: torrent` / DIRECT (IP, не domain).
 
+Генератор маршрутизации ищет IPv4 в локальном индексе `table.jsonl` BGP.tools. Снимок хранится 48 часов. Для IP берутся все origin ASN самого длинного совпавшего префикса, затем применяются существующие правила выбора покрывающих сетей и лимиты ASN. Автономный запуск `SubnetResolve.sh` использует WHOIS.
+
 В [config/prefix-limits.txt](config/prefix-limits.txt) можно задать минимальную длину IPv4-префикса для конкретного origin ASN. Например, при `AS3356 /24` генератор для DNS-адреса `4.1.2.3` внутри BGP-анонса `4.0.0.0/9` добавит `4.1.2.0/24`. Если BGP уже вернул более узкий префикс, генератор сохранит его.

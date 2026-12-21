@@ -54,7 +54,8 @@ if [ -n "$resume_bgp" ]; then parse=0; fi
 # Install only missing tools. Package-manager output must not contaminate JSON.
 ensure_dependencies() {
   local dependency manager package seen existing
-  local missing=() packages=() elevate=() required=(curl jq nc dig mktemp mkdir cat cp mv rm sleep wc tr date)
+  local missing=() packages=() elevate=() required=(curl jq dig mktemp mkdir cat cp mv rm sleep wc tr date)
+  if [ -n "${SUBNET_BGP_LOOKUP:-}" ]; then required+=(python3); else required+=(nc); fi
   if [ "$parse" -eq 1 ]; then required+=(node npm); fi
   for dependency in "${required[@]}"; do
     if ! command -v "$dependency" >/dev/null 2>&1; then
@@ -83,6 +84,8 @@ ensure_dependencies() {
   for dependency in "${missing[@]}"; do
     case "$dependency" in
       curl|jq) package=$dependency ;;
+      python3)
+        if [ "$manager" = brew ]; then package=python; else package=python3; fi ;;
       node|npm)
         if [ "$manager" = brew ]; then package=node
         elif [ "$dependency" = node ]; then package=nodejs
@@ -474,7 +477,7 @@ check_service() {
 }
 bgp_state() {
   local ip_file=$1 table=$2 state=$3
-  jq -n --rawfile wanted "$ip_file" --rawfile raw "$table" '
+  jq -n --arg snapshot "${SUBNET_BGP_LOOKUP:+1}" --rawfile wanted "$ip_file" --rawfile raw "$table" '
     def ipnum: split(".") | map(tonumber) | if length == 4 and all(.[]; . >= 0 and . <= 255 and floor == .) then reduce .[] as $v (0; . * 256 + $v) else error("Invalid IPv4") end;
     def valid:
       length >= 7 and (.[0]|test("^[1-9][0-9]*$")) and
@@ -494,7 +497,10 @@ bgp_state() {
      errors: [$ips[] as $ip | select($valid_set[$ip]!=true) |
        $row_map[$ip] as $row |
        {ip:$ip,error:"Не получены BGP-префикс и ASN",message:
-         (if $row==null then "В ответе WHOIS нет записи для этого IP"
+         (if $snapshot=="1" then
+            (if $row==null then "Не получен результат поиска по снимку BGP.tools"
+             else "В снимке BGP.tools нет анонса для этого IP" end)
+          elif $row==null then "В ответе WHOIS нет записи для этого IP"
           elif ($row[0]=="NA" or $row[0]=="N/A" or $row[0]=="0" or $row[0]=="") and ($row[2]=="NA" or $row[2]=="N/A" or $row[2]=="") then "BGP.tools ответил, но не указал анонсируемую подсеть и ASN для этого IP"
           elif ($row[0]|test("^[1-9][0-9]*$")|not) then "BGP.tools вернул запись без корректного ASN"
           else "BGP.tools вернул некорректный BGP-префикс либо подсеть, не содержащую этот IP" end)}]}
@@ -504,6 +510,14 @@ bgp_exchange() {
   local ip_file=$1 target=$2 mode=${3:-bulk} attempt rc timed_out reply_complete
   local wait_delay=5 wait_left recovering=0 cycle_timeout before_count remaining total
   local began last_data last_size size now transport_reason
+  if [ -n "${SUBNET_BGP_LOOKUP:-}" ]; then
+    if python3 "$SUBNET_BGP_LOOKUP" "$ip_file" > "$batch/bgp-snapshot-results"; then
+      mv "$batch/bgp-snapshot-results" "$target"
+    fi
+    bgp_state "$ip_file" "$target" "$batch/bgp-state.json"
+    jq -e '.errors|length==0' "$batch/bgp-state.json" >/dev/null
+    return $?
+  fi
   : > "$target"
   if [ "$mode" = resume ]; then
     # Retain only usable routes. Missing or invalid replies must be queried again.
@@ -778,6 +792,7 @@ fi
 unset inputs
 stage_name='Этап 3/4: DNS'
 check_bgp_service() {
+  [ -z "${SUBNET_BGP_LOOKUP:-}" ] || return 0
   local probe_ip
   local probes=(1.1.1.1 8.8.8.8)
   if [ "$filter_ipv4" -eq 1 ]; then

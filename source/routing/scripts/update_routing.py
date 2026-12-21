@@ -423,7 +423,7 @@ def incremental_update(args, entries, explicit, collect, exclusion=None, *, tabl
             break
         try:
             with ExitStack() as stack:
-                env = os.environ.copy()
+                env = {**os.environ, 'SUBNET_BGP_LOOKUP': str(Path(__file__).with_name('bgp_lookup.py').resolve())}
                 if ipv4_index is not None:
                     index_file = stack.enter_context(tempfile.NamedTemporaryFile(mode='w', encoding='utf-8'))
                     json.dump(ipv4_index, index_file, separators=(',', ':'))
@@ -704,7 +704,8 @@ def main():
             ['bash', str(args.scanner), '-parse', '-rules', '-s',
              *(['-v'] if args.verbose else []), '--', *[value for _, value in entries]],
             stdout=subprocess.PIPE, text=True, timeout=6600,
-            env={**os.environ, 'SUBNET_BGP_OBSERVATIONS': str(metadata)}
+            env={**os.environ, 'SUBNET_BGP_OBSERVATIONS': str(metadata),
+                 'SUBNET_BGP_LOOKUP': str(Path(__file__).with_name('bgp_lookup.py').resolve())}
         ) if entries else subprocess.CompletedProcess([], 0, '{"rules":[]}')
         observations = json.loads(metadata.read_text()) if metadata.exists() else []
     if args.evidence:

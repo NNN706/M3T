@@ -1,6 +1,6 @@
 """Summarize ASN coverage of the complete published IP.json."""
 import argparse
-from bisect import bisect_left
+from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
 from hashlib import sha256
 import ipaddress
@@ -98,18 +98,31 @@ def read_provenance(ip_path, previous, evidence_dirs):
     return result
 
 
-def write_verbose(output, report, rows, names, prefixes, provenance, explicit_prefixes):
+def write_verbose(output, report, rows, names, prefixes, provenance, explicit_prefixes, rule_domains):
     evidence = defaultdict(list)
     for domain, origins in provenance.items():
         for origin, addresses in origins.items():
             evidence[origin].extend((domain, ipaddress.ip_address(address)) for address in addresses)
     ordered = sorted(prefixes, key=lambda network: (network.version, network))
     families = {v: [network for network in ordered if network.version == v] for v in (4, 6)}
+    domains_by_prefix = {}
+    for version, networks in families.items():
+        observations = sorted((address, domain) for pairs in evidence.values()
+                              for domain, address in pairs if address.version == version)
+        addresses = [address for address, _ in observations]
+        for prefix in networks:
+            start = bisect_left(addresses, prefix.network_address)
+            stop = bisect_right(addresses, prefix.broadcast_address)
+            domains_by_prefix[prefix] = rule_domains.get(prefix, set()) | {
+                domain for _, domain in observations[start:stop]
+            }
     text = ['# Подробный отчёт ASN', *report[1:],
             '',
             'Домены указаны по сохранённым ответам DNS и BGP. '
             'IP должен входить и в анонс этого ASN, и в опубликованную подсеть. '
-            '«Нет наблюдений» означает, что в сохранённых данных такой связи нет.',
+            'Домены покрывающей подсети взяты из правил IP.json и сохранённых ответов DNS. '
+            'Они могут относиться к другой части этой подсети. '
+            '«Нет наблюдений» означает, что домены для строки неизвестны.',
             '']
     matched = set()
     for origin in sorted(rows, key=lambda asn: int(asn[2:])):
@@ -136,6 +149,14 @@ def write_verbose(output, report, rows, names, prefixes, provenance, explicit_pr
                     else:
                         hosts.append(f'Ручное разрешение `{tag}`')
             published_text = ', '.join(f'`{prefix}`' for prefix in published)
+            covered = [
+                f'`{prefix}`: ' + ', '.join(f'`{domain}`' for domain in sorted(domains_by_prefix[prefix]))
+                for prefix in published if domains_by_prefix[prefix] and prefix != network
+            ]
+            if not hosts and not covered:
+                covered = [f'`{domain}`' for domain in sorted(domains_by_prefix.get(network, ()))]
+            if covered:
+                hosts.append('Домены подсети — ' + '; '.join(covered))
             text.append(f'| `{network}` | {published_text} | {", ".join(hosts) or "Нет наблюдений"} |')
         text.append('')
     unmatched = [prefix for prefix in ordered if prefix not in matched]
@@ -195,7 +216,13 @@ def build_report(path, *, verbose_output=None, provenance=None, sources=None):
                     explicit_prefixes.extend((tag, ipaddress.ip_network(prefix)) for prefix in rule['ip'])
             explicit_prefixes.extend((rule['ruleTag'], ipaddress.ip_network(prefix))
                                      for rule in source_data.get('manual_rules', []) for prefix in rule['ip'])
-        write_verbose(verbose_output, report, rows, names, prefixes, provenance or {}, explicit_prefixes)
+        rule_domains = defaultdict(set)
+        for rule in rules:
+            tag = rule.get('ruleTag', '')
+            if re.fullmatch(r'[a-z0-9-]+(?:\.[a-z0-9-]+)+', tag):
+                for prefix in rule['ip']:
+                    rule_domains[ipaddress.ip_network(prefix)].add(tag)
+        write_verbose(verbose_output, report, rows, names, prefixes, provenance or {}, explicit_prefixes, rule_domains)
     return '\n'.join(report) + '\n'
 
 
