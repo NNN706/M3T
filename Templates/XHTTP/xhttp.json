@@ -164,7 +164,7 @@
 /// Ключевая история - XMUX
 {
     "xmux": {
-        "maxConnections": "1-4",
+        "maxConnections": "2-4",
         "hMaxRequestTimes": "600-900",
         "hMaxReusableSecs": "600-1200"
     },
