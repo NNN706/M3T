@@ -375,6 +375,7 @@
         "domain:crm.elama-partner.ru",
         "domain:crm.greatresult.ru",
         "domain:crm.karpitalization.ru",
+        "domain:crm.kupileadbdata.ru",
         "domain:crm.lead-fixer.ru",
         "domain:crm.lead.store",
         "domain:crm.rostmarketingcentr.ru",
@@ -1965,6 +1966,7 @@
     {
       "ruleTag": "yaplakal.com",
       "domain": [
+        "domain:api.vigo.tech",
         "domain:cdn2-1.olnl.net",
         "domain:coub.com",
         "domain:fl.imgsniper.com",
