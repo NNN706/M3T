@@ -2684,6 +2684,7 @@
         "ruleTag": "yaplakal.com",
         "ip": [
           "2.29.15.192/26",
+          "5.35.88.0/21",
           "5.187.1.0/24",
           "5.187.5.0/24",
           "31.172.76.0/24",
@@ -4979,6 +4980,7 @@
       //     "domain:api.vigo.tech",
       //     "domain:cdn2-1.olnl.net",
       //     "domain:coub.com",
+      //     "domain:dmp.mpsuadv.ru",
       //     "domain:fl.imgsniper.com",
       //     "domain:jitsu.roznanie.ru",
       //     "domain:r00.yaplakal.ru",
